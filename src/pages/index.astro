@@ -8,9 +8,9 @@ import PostCard from '../components/PostCard.astro';
 import PhoneIcon from '../components/PhoneIcon.astro';
 import faqData from '../data/faq.json';
 import pricing from '../data/pricing.json';
-import { site, getServices, getPosts, getCategories, servicePath, absUrl } from '../lib';
+import { site, getMainServices, getPosts, getCategories, servicePath, absUrl } from '../lib';
 
-const services = await getServices();
+const services = await getMainServices();
 const posts = await getPosts();
 const cats = await getCategories();
 const featured = [...posts.filter((p) => p.data.featured), ...posts.filter((p) => !p.data.featured)].slice(0, 6);
@@ -44,7 +44,7 @@ const reasons = [
   { t: 'Báo giá rõ ràng', d: 'Giá được báo và thống nhất qua điện thoại trước khi xe đến đón, giúp bạn chủ động chi phí.' },
   { t: 'Tài xế thông thạo đường', d: 'Đội ngũ tài xế nhiều năm kinh nghiệm, quen các tuyến Tam Kỳ – Đà Nẵng – Quảng Nam.' },
   { t: 'Đặt xe nhanh', d: 'Chỉ cần một cuộc gọi tới hotline là được kiểm tra lịch xe và giữ chỗ.' },
-  { t: 'Nhiều hình thức', d: 'Xe ghép, bao xe, taxi, xe hợp đồng, xe đi tỉnh, xe du lịch – chọn đúng nhu cầu của bạn.' },
+  { t: 'Đủ nhu cầu đi lại', d: 'Xe ghép, taxi, tham quan du lịch, cưới hỏi, chở bệnh nhân, đi lễ hội – chọn đúng nhu cầu của bạn.' },
   { t: 'Uy tín – An toàn – Tận tâm', d: 'Định hướng phục vụ xuyên suốt: đúng hẹn, lái xe an toàn và hỗ trợ hành khách chu đáo.' },
 ];
 
@@ -57,6 +57,17 @@ const schema = [
     about: { '@id': absUrl('/#organization', Astro.site!) },
   },
   {
+    '@id': absUrl('/#organization', Astro.site!),
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Dịch vụ của Xe Dịch Vụ Tú Linh',
+      itemListElement: services.map((s) => ({
+        '@type': 'Offer',
+        itemOffered: { '@type': 'Service', name: s.data.menuLabel, url: absUrl(servicePath(s.id), Astro.site!) },
+      })),
+    },
+  },
+  {
     '@type': 'FAQPage',
     mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   },
@@ -64,7 +75,7 @@ const schema = [
 ---
 <Base
   title="Xe Dịch Vụ Tú Linh – Xe ghép Tam Kỳ Đà Nẵng, Taxi Quảng Nam"
-  description="Xe ghép Tam Kỳ – Đà Nẵng, taxi Tam Kỳ, xe đưa đón sân bay Đà Nẵng, xe hợp đồng, xe du lịch. Đón tận nơi. Gọi 0367.016.234 – 0915.442.932."
+  description="Xe ghép Tam Kỳ – Đà Nẵng, taxi, xe tham quan du lịch, xe cưới hỏi, chở bệnh nhân, đi lễ hội. Đón tận nơi. Gọi 0367.016.234 – 0915.442.932."
   schema={schema}
   preloadImage="/images/banner-xe-dich-vu-tu-linh-800.webp"
 >
@@ -80,7 +91,7 @@ const schema = [
       </picture>
       <span class="tag">{site.slogan}</span>
       <h1>XE DỊCH VỤ TÚ LINH <em>– XE GHÉP TAM KỲ ĐÀ NẴNG</em></h1>
-      <p class="lead">Xe ghép, taxi, xe đưa đón sân bay, xe hợp đồng tại Tam Kỳ, Đà Nẵng và khu vực Quảng Nam. Đón trả tận nơi, báo giá trước khi đi.</p>
+      <p class="lead">Xe ghép, taxi, xe tham quan du lịch, xe cưới hỏi, xe chở bệnh nhân, xe đi lễ hội tại Tam Kỳ, Đà Nẵng và Quảng Nam. Đón trả tận nơi, báo giá trước khi đi.</p>
       <div class="hero-actions"><CallButtons where="hero" /></div>
       <ul class="hero-points">
         <li>Đón tận nhà</li><li>Tài xế thạo đường</li><li>Đặt xe qua điện thoại</li>
@@ -92,7 +103,7 @@ const schema = [
     <div class="container two-col">
       <div class="reveal">
         <h2 style="margin-top:0">Xe Dịch Vụ Tú Linh là ai?</h2>
-        <p><strong>Xe Dịch Vụ Tú Linh</strong> cung cấp dịch vụ vận chuyển hành khách trên tuyến <a href="/xe-ghep-tam-ky-da-nang/">xe ghép Tam Kỳ – Đà Nẵng</a>, <a href="/taxi-tam-ky/">taxi Tam Kỳ</a>, <a href="/xe-san-bay-da-nang/">xe đưa đón sân bay Đà Nẵng</a> và các tuyến trong khu vực Quảng Nam như Núi Thành, Phú Ninh, Thăng Bình, Hội An, Chu Lai.</p>
+        <p><strong>Xe Dịch Vụ Tú Linh</strong> cung cấp dịch vụ vận chuyển hành khách trên tuyến <a href="/xe-ghep-tam-ky-da-nang/">xe ghép Tam Kỳ – Đà Nẵng</a>, <a href="/taxi-tam-ky/">taxi Tam Kỳ</a>, <a href="/xe-du-lich/">xe tham quan du lịch</a>, <a href="/xe-cuoi-hoi-tam-ky/">xe cưới hỏi</a>, <a href="/xe-cho-benh-nhan-tam-ky/">xe chở bệnh nhân</a> và <a href="/xe-di-le-hoi-quang-nam/">xe đi lễ hội</a> tại Tam Kỳ và khu vực Quảng Nam như Núi Thành, Phú Ninh, Thăng Bình, Hội An, Chu Lai.</p>
         <p>Chúng tôi theo đuổi tiêu chí <strong>Uy tín – An toàn – Tận tâm</strong>: đón đúng hẹn, lái xe cẩn thận, báo giá minh bạch và luôn sẵn lòng hỗ trợ hành khách, từ sinh viên, người đi làm, người lớn tuổi đến gia đình đi du lịch.</p>
         <a class="btn btn-dark" href="/gioi-thieu/">Tìm hiểu thêm về Tú Linh</a>
       </div>

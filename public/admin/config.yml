@@ -81,6 +81,7 @@ collections:
       - { name: image, label: "Ảnh chính", widget: image }
       - { name: imageAlt, label: "Mô tả ảnh (ALT)", widget: string }
       - { name: order, label: "Thứ tự trên menu", widget: number, value_type: int }
+      - { name: main, label: "Dịch vụ chính (hiện trên menu và trang chủ)", widget: boolean, default: false, required: false }
       - name: faq
         label: "Câu hỏi thường gặp"
         widget: list

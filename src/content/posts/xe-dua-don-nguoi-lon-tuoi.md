@@ -16,6 +16,7 @@ faq:
   - q: "Người lớn tuổi nên đi ghép hay bao xe?"
     a: "Nếu sức khỏe tốt và quãng đường ngắn có thể đi ghép. Nếu cần nghỉ ngơi, dễ mệt hoặc cần dừng nghỉ, nên bao xe."
 relatedServices:
+  - xe-cho-benh-nhan-tam-ky
   - xe-dich-vu-tam-ky
   - xe-san-bay-da-nang
 relatedPosts:

@@ -16,6 +16,7 @@ faq:
   - q: "Đi ngày nào để tránh đông?"
     a: "Nếu có thể, hãy đi sớm hơn hoặc muộn hơn vài ngày so với ngày cao điểm, hoặc chọn khung giờ sáng sớm."
 relatedServices:
+  - xe-di-le-hoi-quang-nam
   - xe-ghep-tam-ky-da-nang
   - xe-ghep-da-nang-tam-ky
 relatedPosts:

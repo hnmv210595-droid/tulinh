@@ -8,7 +8,8 @@ serviceType: "Cho thuê xe hợp đồng có tài xế"
 summary: "Thuê nguyên xe có tài xế theo chuyến hoặc theo ngày: đi tỉnh, công tác, đám cưới, việc gia đình."
 image: "/images/thuc-te/xe-tu-linh-cong-trinh-mien-nui.webp"
 imageAlt: "Xe Tú Linh chở khách công tác đến công trình miền núi"
-order: 7
+order: 15
+main: false
 faq:
   - q: "Xe hợp đồng khác xe ghép như thế nào?"
     a: "Xe hợp đồng là thuê nguyên chiếc xe có tài xế cho riêng bạn hoặc đoàn của bạn, lộ trình và thời gian được thỏa thuận trước. Xe ghép là đi chung với hành khách khác trên một tuyến cố định."
@@ -28,7 +29,7 @@ Khi bạn cần một chiếc xe **riêng**, đi theo **lịch trình riêng**, 
 ## Xe hợp đồng phù hợp với ai?
 
 - **Doanh nghiệp, cơ quan** cần xe đưa đón cán bộ, đối tác.
-- **Gia đình** đi đám cưới, đám giỗ, thăm thân ở tỉnh khác.
+- **Gia đình** đi đám cưới, đám giỗ, thăm thân ở tỉnh khác (xe hoa rước dâu xem [xe cưới hỏi](/xe-cuoi-hoi-tam-ky/)).
 - **Nhóm bạn, đồng nghiệp** đi chơi, đi sự kiện.
 - **Khách cần đi tỉnh** mà không muốn chuyển nhiều chặng xe.
 

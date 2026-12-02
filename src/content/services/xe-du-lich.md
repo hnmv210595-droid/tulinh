@@ -1,14 +1,15 @@
 ---
-title: "Xe du lịch Tam Kỳ – Thuê xe có tài xế đi chơi, tham quan"
-menuLabel: "Xe du lịch"
-metaTitle: "Xe du lịch Tam Kỳ – Thuê xe có tài xế đi chơi | Tú Linh"
+title: "Xe tham quan du lịch Tam Kỳ – Thuê xe có tài xế đi chơi"
+menuLabel: "Xe tham quan du lịch"
+metaTitle: "Xe tham quan du lịch Tam Kỳ có tài xế | Xe Dịch Vụ Tú Linh"
 metaDescription: "Thuê xe du lịch Tam Kỳ có tài xế đi Hội An, Đà Nẵng, biển Quảng Nam và các tỉnh lân cận. Lịch trình linh hoạt. Gọi 0367.016.234 – 0915.442.932."
 keyword: "xe du lịch Tam Kỳ"
 serviceType: "Cho thuê xe du lịch có tài xế"
 summary: "Xe có tài xế cho gia đình, nhóm bạn đi tham quan Hội An, Đà Nẵng, biển Quảng Nam và các điểm du lịch lân cận."
 image: "/images/thuc-te/xe-tu-linh-tra-linh.webp"
 imageAlt: "Xe Tú Linh đến Trà Linh, vùng sâm Ngọc Linh"
-order: 8
+order: 3
+main: true
 faq:
   - q: "Thuê xe du lịch có tài xế có cần lên lịch trình trước không?"
     a: "Bạn nên có lịch trình dự kiến gồm các điểm đến và thời gian để được báo giá sát. Trong chuyến đi có thể điều chỉnh nếu hai bên thống nhất."

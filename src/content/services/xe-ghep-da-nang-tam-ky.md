@@ -8,7 +8,8 @@ serviceType: "Xe ghép liên tỉnh"
 summary: "Từ Đà Nẵng về Tam Kỳ: đón tại nhà, khách sạn, bệnh viện, bến xe hoặc sân bay, trả tận địa chỉ ở Tam Kỳ."
 image: "/images/thuc-te/xe-tu-linh-sau-con-mua.webp"
 imageAlt: "Xe Tú Linh chạy an toàn sau cơn mưa"
-order: 2
+order: 11
+main: false
 faq:
   - q: "Xe ghép Đà Nẵng về Tam Kỳ đón ở những đâu?"
     a: "Xe có thể đón tại nhà riêng, khách sạn, bệnh viện, trường học, bến xe hoặc sân bay trong nội thành Đà Nẵng. Bạn chỉ cần báo địa chỉ chính xác khi đặt xe."

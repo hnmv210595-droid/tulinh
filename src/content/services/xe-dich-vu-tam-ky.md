@@ -8,7 +8,8 @@ serviceType: "Xe dịch vụ chở khách"
 summary: "Xe con có tài xế phục vụ mọi nhu cầu đi lại từ Tam Kỳ: đi Đà Nẵng, sân bay, bệnh viện, công tác, việc gia đình."
 image: "/images/thuc-te/xe-tu-linh-duong-deo.webp"
 imageAlt: "Xe dịch vụ Tú Linh trên cung đường miền núi"
-order: 3
+order: 14
+main: false
 faq:
   - q: "Xe dịch vụ Tam Kỳ khác gì taxi?"
     a: "Xe dịch vụ thường được đặt trước qua điện thoại cho một chuyến cụ thể, giá thỏa thuận trước theo tuyến. Taxi phù hợp cho các chuyến ngắn, cần đi ngay. Tú Linh nhận cả hai hình thức, bạn hãy gọi để được tư vấn."

@@ -58,3 +58,11 @@ export function orgSchema(base: URL | string) {
   if (sameAs.length) schema.sameAs = sameAs;
   return schema;
 }
+
+/** 6 dịch vụ chính (main: true) hiển thị trên menu và trang chủ; các trang còn lại là trang tuyến/khu vực. */
+export async function getMainServices() {
+  return (await getServices()).filter((s) => s.data.main);
+}
+export async function getRouteServices() {
+  return (await getServices()).filter((s) => !s.data.main);
+}

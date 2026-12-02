@@ -24,12 +24,14 @@ Từ việc hỗ trợ xếp hành lý, giúp người lớn tuổi lên xuống
 
 ## Các dịch vụ chính
 
-- [Xe ghép Tam Kỳ – Đà Nẵng](/xe-ghep-tam-ky-da-nang/) và [xe ghép Đà Nẵng – Tam Kỳ](/xe-ghep-da-nang-tam-ky/)
-- [Xe dịch vụ Tam Kỳ](/xe-dich-vu-tam-ky/)
+- [Xe ghép](/xe-ghep-tam-ky-da-nang/) Tam Kỳ – Đà Nẵng và [chiều ngược lại](/xe-ghep-da-nang-tam-ky/)
 - [Taxi Tam Kỳ](/taxi-tam-ky/) và [taxi khu vực Quảng Nam](/taxi-quang-nam/)
-- [Xe đưa đón sân bay Đà Nẵng](/xe-san-bay-da-nang/)
-- [Xe hợp đồng, xe đi tỉnh](/xe-hop-dong-di-tinh/)
-- [Xe du lịch](/xe-du-lich/)
+- [Xe tham quan du lịch](/xe-du-lich/)
+- [Xe cưới hỏi](/xe-cuoi-hoi-tam-ky/)
+- [Xe chở bệnh nhân](/xe-cho-benh-nhan-tam-ky/)
+- [Xe đi lễ hội](/xe-di-le-hoi-quang-nam/)
+
+Ngoài ra, xe còn nhận [đưa đón sân bay Đà Nẵng](/xe-san-bay-da-nang/) và [đi tỉnh theo hợp đồng](/xe-hop-dong-di-tinh/).
 
 ![Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam](/images/thuc-te/xe-tu-linh-mat-truoc-nui.webp "Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam (ảnh thực tế)")
 

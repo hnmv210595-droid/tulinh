@@ -16,6 +16,7 @@ faq:
   - q: "Tôi có thể đặt xe khứ hồi khi đi khám không?"
     a: "Có thể. Vì thời gian khám khó đoán trước, bạn có thể hẹn khung giờ về và gọi lại khi khám xong."
 relatedServices:
+  - xe-cho-benh-nhan-tam-ky
   - xe-dich-vu-tam-ky
   - xe-ghep-da-nang-tam-ky
 relatedPosts:

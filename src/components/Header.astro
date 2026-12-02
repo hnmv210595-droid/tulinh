@@ -1,7 +1,7 @@
 ---
-import { site, getServices, servicePath } from '../lib';
+import { site, getMainServices, servicePath } from '../lib';
 import PhoneIcon from './PhoneIcon.astro';
-const services = await getServices();
+const services = await getMainServices();
 const path = Astro.url.pathname;
 const cur = (href: string) => (path === href ? 'page' : undefined);
 const main = [

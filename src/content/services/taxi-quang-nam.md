@@ -8,7 +8,8 @@ serviceType: "Taxi"
 summary: "Taxi và xe dịch vụ đi lại giữa Tam Kỳ và các địa phương: Núi Thành, Phú Ninh, Thăng Bình, Hội An, Chu Lai."
 image: "/images/thuc-te/xe-tu-linh-mat-truoc-nui.webp"
 imageAlt: "Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam"
-order: 5
+order: 12
+main: false
 faq:
   - q: "Taxi khu vực Quảng Nam của Tú Linh phục vụ những nơi nào?"
     a: "Chúng tôi phục vụ Tam Kỳ, Núi Thành, Phú Ninh, Thăng Bình, Hội An, Chu Lai và các tuyến lân cận. Với địa điểm xa hơn, bạn vui lòng gọi để được tư vấn."

@@ -16,6 +16,7 @@ faq:
   - q: "Hủy chuyến xe hợp đồng có mất phí không?"
     a: "Điều kiện hủy chuyến sẽ được trao đổi khi đặt xe. Bạn nên báo hủy sớm nhất có thể."
 relatedServices:
+  - xe-cuoi-hoi-tam-ky
   - xe-hop-dong-di-tinh
   - xe-du-lich
 relatedPosts:

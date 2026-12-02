@@ -8,7 +8,8 @@ serviceType: "Taxi"
 summary: "Gọi taxi tại Tam Kỳ cho các chuyến trong thành phố, đi các huyện lân cận, ra Đà Nẵng hoặc sân bay."
 image: "/images/thuc-te/xe-tu-linh-dau-xe-bien-so.webp"
 imageAlt: "Đầu xe dịch vụ Tú Linh với biển số 92A-092.60"
-order: 4
+order: 2
+main: true
 faq:
   - q: "Số điện thoại taxi Tam Kỳ của Tú Linh là gì?"
     a: "Bạn gọi 0367.016.234 hoặc 0915.442.932 để đặt taxi tại Tam Kỳ."

@@ -9,6 +9,7 @@ summary: "Đi ghép cùng hành khách khác để tiết kiệm chi phí, xe đ
 image: "/images/thuc-te/xe-tu-linh-cong-chao-phuoc-nang.webp"
 imageAlt: "Xe Tú Linh qua cổng chào xã Phước Năng"
 order: 1
+main: true
 faq:
   - q: "Xe ghép Tam Kỳ – Đà Nẵng có đón tận nhà không?"
     a: "Có. Bạn chỉ cần báo địa chỉ cụ thể khi đặt xe, tài xế sẽ đón tại nhà, cơ quan, trường học hoặc điểm hẹn thuận tiện trong khu vực Tam Kỳ."

@@ -8,7 +8,8 @@ serviceType: "Đưa đón sân bay"
 summary: "Đưa khách từ Tam Kỳ ra sân bay Đà Nẵng và đón từ sân bay về Tam Kỳ, sắp xếp theo giờ bay."
 image: "/images/thuc-te/xe-tu-linh-don-khach-tan-noi.webp"
 imageAlt: "Xe Tú Linh đón khách tận nơi"
-order: 6
+order: 13
+main: false
 faq:
   - q: "Nên đặt xe đi sân bay Đà Nẵng trước bao lâu?"
     a: "Bạn nên đặt ngay khi có vé máy bay, tối thiểu trước một ngày với chuyến sáng sớm. Dịp lễ Tết nên đặt sớm hơn."

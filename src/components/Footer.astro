@@ -1,7 +1,8 @@
 ---
-import { site, getServices, servicePath } from '../lib';
+import { site, getMainServices, getRouteServices, servicePath } from '../lib';
 import PhoneIcon from './PhoneIcon.astro';
-const services = await getServices();
+const services = await getMainServices();
+const routes = await getRouteServices();
 const year = new Date().getFullYear();
 ---
 <footer class="site-footer">
@@ -9,7 +10,7 @@ const year = new Date().getFullYear();
     <div class="footer-grid">
       <div>
         <h2>{site.brandUpper}</h2>
-        <p>Dịch vụ xe ghép, taxi, xe đưa đón khách tại Tam Kỳ, Đà Nẵng và khu vực Quảng Nam. {site.slogan}.</p>
+        <p>Xe ghép, taxi, xe tham quan du lịch, xe cưới hỏi, xe chở bệnh nhân, xe đi lễ hội tại Tam Kỳ, Đà Nẵng và khu vực Quảng Nam. {site.slogan}.</p>
         {site.phones.map((p) => (
           <div><a class="footer-phone" href={`tel:${p.tel}`} data-call={p.tel} data-where="footer"><PhoneIcon class="" /> {p.display}</a></div>
         ))}
@@ -17,11 +18,11 @@ const year = new Date().getFullYear();
       </div>
       <div>
         <h2>Dịch vụ</h2>
-        <ul>{services.slice(0, 5).map((s) => <li><a href={servicePath(s.id)}>{s.data.menuLabel}</a></li>)}</ul>
+        <ul>{services.map((s) => <li><a href={servicePath(s.id)}>{s.data.menuLabel}</a></li>)}</ul>
       </div>
       <div>
-        <h2>Tuyến &amp; loại xe</h2>
-        <ul>{services.slice(5).map((s) => <li><a href={servicePath(s.id)}>{s.data.menuLabel}</a></li>)}</ul>
+        <h2>Tuyến &amp; khu vực</h2>
+        <ul>{routes.map((s) => <li><a href={servicePath(s.id)}>{s.data.menuLabel}</a></li>)}</ul>
       </div>
       <div>
         <h2>Thông tin</h2>

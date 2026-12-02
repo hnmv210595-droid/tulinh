@@ -12,7 +12,7 @@ Hotline: **0367.016.234** – **0915.442.932**.
 
 | Loại | Số lượng | Thư mục |
 |---|---|---|
-| Trang dịch vụ | 8 | `src/content/services/` |
+| Trang dịch vụ | 11 (6 dịch vụ chính + 5 trang tuyến/khu vực) | `src/content/services/` |
 | Bài viết | 30 | `src/content/posts/` |
 | Danh mục bài viết | 6 | `src/content/categories/` |
 | Trang Giới thiệu, Chính sách bảo mật | 2 | `src/content/pages/` |
@@ -115,7 +115,10 @@ npm run images         # (cũ) tạo bộ ảnh minh họa SVG, không còn dùn
 | Xe đưa đón sân bay Đà Nẵng | `/xe-san-bay-da-nang/` |
 | Xe Tam Kỳ đi sân bay Đà Nẵng / Xe sân bay Đà Nẵng về Tam Kỳ | 2 bài riêng theo chiều đi |
 | Xe hợp đồng Tam Kỳ, xe đi tỉnh từ Tam Kỳ | `/xe-hop-dong-di-tinh/` + bài “những điều cần biết”, bài “đi tỉnh” |
-| Xe du lịch Tam Kỳ | `/xe-du-lich/` + bài “thuê xe đi du lịch” (gợi ý lịch trình) |
+| Xe tham quan du lịch Tam Kỳ | `/xe-du-lich/` + bài “thuê xe đi du lịch” (gợi ý lịch trình) |
+| Xe cưới hỏi Tam Kỳ | `/xe-cuoi-hoi-tam-ky/` |
+| Xe chở bệnh nhân Tam Kỳ | `/xe-cho-benh-nhan-tam-ky/` (bài “xe Tam Kỳ đi bệnh viện Đà Nẵng” nhắm tuyến cụ thể) |
+| Xe đi lễ hội Tam Kỳ | `/xe-di-le-hoi-quang-nam/` |
 | Xe đưa đón tận nơi Tam Kỳ | bài “Xe đưa đón tận nhà tại Tam Kỳ” |
 | Xe dịch vụ có tài xế nhiều năm kinh nghiệm | bài cùng tên |
 | Xe Tam Kỳ đi Hội An / Núi Thành / Chu Lai / bệnh viện Đà Nẵng | 4 bài tuyến riêng |

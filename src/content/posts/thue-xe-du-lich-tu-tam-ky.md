@@ -16,6 +16,7 @@ faq:
   - q: "Có thể thay đổi lịch trình trong chuyến đi không?"
     a: "Có thể điều chỉnh nếu hai bên thống nhất. Thay đổi lớn về quãng đường hoặc thời gian có thể làm thay đổi chi phí."
 relatedServices:
+  - xe-di-le-hoi-quang-nam
   - xe-du-lich
   - xe-hop-dong-di-tinh
 relatedPosts:
