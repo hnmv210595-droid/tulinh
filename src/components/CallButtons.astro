@@ -1,0 +1,12 @@
+---
+import { site } from '../lib';
+import PhoneIcon from './PhoneIcon.astro';
+const { where = 'content' } = Astro.props;
+---
+<div class="cta-buttons">
+  {site.phones.map((p) => (
+    <a class="btn btn-call" href={`tel:${p.tel}`} data-call={p.tel} data-where={where}>
+      <PhoneIcon /> GỌI NGAY: {p.display}
+    </a>
+  ))}
+</div>

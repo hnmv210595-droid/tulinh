@@ -1,0 +1,26 @@
+{
+  "brand": "Xe Dịch Vụ Tú Linh",
+  "brandUpper": "XE DỊCH VỤ TÚ LINH",
+  "slogan": "Uy tín – An toàn – Tận tâm",
+  "url": "https://xe-dich-vu-tu-linh.pages.dev",
+  "logo": "/logo.svg",
+  "defaultOgImage": "/images/og-xe-dich-vu-tu-linh.jpg",
+  "phones": [
+    { "label": "Hotline 1", "display": "0367.016.234", "tel": "0367016234", "intl": "+84367016234" },
+    { "label": "Hotline 2", "display": "0915.442.932", "tel": "0915442932", "intl": "+84915442932" }
+  ],
+  "zalo": "",
+  "email": "",
+  "facebook": "",
+  "areas": ["Tam Kỳ", "Đà Nẵng", "Quảng Nam", "Núi Thành", "Phú Ninh", "Thăng Bình", "Hội An", "Chu Lai"],
+  "address": {
+    "street": "",
+    "locality": "",
+    "region": "",
+    "country": "VN"
+  },
+  "googleMapsEmbedUrl": "",
+  "googleBusinessProfileUrl": "",
+  "ga4Id": "",
+  "googleSiteVerification": ""
+}

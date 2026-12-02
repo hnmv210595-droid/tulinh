@@ -1,0 +1,44 @@
+---
+import { site, getServices, servicePath } from '../lib';
+import PhoneIcon from './PhoneIcon.astro';
+const services = await getServices();
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2>{site.brandUpper}</h2>
+        <p>Dịch vụ xe ghép, taxi, xe đưa đón khách tại Tam Kỳ, Đà Nẵng và khu vực Quảng Nam. {site.slogan}.</p>
+        {site.phones.map((p) => (
+          <div><a class="footer-phone" href={`tel:${p.tel}`} data-call={p.tel} data-where="footer"><PhoneIcon class="" /> {p.display}</a></div>
+        ))}
+        {site.email && <p>Email: <a href={`mailto:${site.email}`}>{site.email}</a></p>}
+      </div>
+      <div>
+        <h2>Dịch vụ</h2>
+        <ul>{services.slice(0, 5).map((s) => <li><a href={servicePath(s.id)}>{s.data.menuLabel}</a></li>)}</ul>
+      </div>
+      <div>
+        <h2>Tuyến &amp; loại xe</h2>
+        <ul>{services.slice(5).map((s) => <li><a href={servicePath(s.id)}>{s.data.menuLabel}</a></li>)}</ul>
+      </div>
+      <div>
+        <h2>Thông tin</h2>
+        <ul>
+          <li><a href="/gioi-thieu/">Giới thiệu</a></li>
+          <li><a href="/bang-gia-dat-xe/">Giá cước &amp; đặt xe</a></li>
+          <li><a href="/tin-tuc/">Tin tức &amp; kinh nghiệm</a></li>
+          <li><a href="/cau-hoi-thuong-gap/">Câu hỏi thường gặp</a></li>
+          <li><a href="/lien-he/">Liên hệ</a></li>
+          <li><a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a></li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:24px">Khu vực phục vụ: {site.areas.join(', ')} và các tuyến lân cận.</p>
+    <div class="footer-bottom">
+      <span>© {year} {site.brand}. Hình ảnh trên website là ảnh minh họa, trừ khi có ghi chú khác.</span>
+      <a href="/sitemap-index.xml">Sơ đồ trang</a>
+    </div>
+  </div>
+</footer>

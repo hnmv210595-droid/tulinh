@@ -1,0 +1,215 @@
+---
+import Base from '../layouts/Base.astro';
+import CallButtons from '../components/CallButtons.astro';
+import Cta from '../components/Cta.astro';
+import Faq from '../components/Faq.astro';
+import Img from '../components/Img.astro';
+import PostCard from '../components/PostCard.astro';
+import PhoneIcon from '../components/PhoneIcon.astro';
+import faqData from '../data/faq.json';
+import pricing from '../data/pricing.json';
+import { site, getServices, getPosts, getCategories, servicePath, absUrl } from '../lib';
+
+const services = await getServices();
+const posts = await getPosts();
+const cats = await getCategories();
+const featured = [...posts.filter((p) => p.data.featured), ...posts.filter((p) => !p.data.featured)].slice(0, 6);
+const catName = (id: string) => cats.find((c) => c.id === id)?.data.name;
+const faq = faqData.items.slice(0, 6);
+
+const routes = [
+  { name: 'Tam Kỳ → Đà Nẵng', note: 'Xe ghép, bao xe, đón tận nơi', href: '/xe-ghep-tam-ky-da-nang/' },
+  { name: 'Đà Nẵng → Tam Kỳ', note: 'Đón tại nhà, bến xe, bệnh viện, sân bay', href: '/xe-ghep-da-nang-tam-ky/' },
+  { name: 'Tam Kỳ ⇄ Sân bay Đà Nẵng', note: 'Đưa đón theo giờ bay', href: '/xe-san-bay-da-nang/' },
+  { name: 'Tam Kỳ → Hội An', note: 'Đi phố cổ, du lịch, thăm người thân', href: '/tin-tuc/xe-tam-ky-di-hoi-an/' },
+  { name: 'Tam Kỳ → Núi Thành', note: 'Đi làm, công tác, về quê', href: '/tin-tuc/xe-tam-ky-di-nui-thanh/' },
+  { name: 'Tam Kỳ → Sân bay Chu Lai', note: 'Đón tiễn chuyến bay', href: '/tin-tuc/xe-tam-ky-di-san-bay-chu-lai/' },
+  { name: 'Tam Kỳ → Bệnh viện Đà Nẵng', note: 'Đưa đón người bệnh, người nhà', href: '/tin-tuc/xe-dua-don-benh-nhan-tam-ky-da-nang/' },
+  { name: 'Tam Kỳ → Phú Ninh, Thăng Bình', note: 'Taxi, xe dịch vụ nội vùng', href: '/taxi-quang-nam/' },
+];
+
+const gallery = [
+  { src: '/images/xe-dich-vu-4-cho-minh-hoa.webp', alt: 'Minh họa xe dịch vụ 4 chỗ màu đỏ chạy trên đường lúc hoàng hôn' },
+  { src: '/images/xe-dich-vu-7-cho-minh-hoa.webp', alt: 'Minh họa xe dịch vụ 7 chỗ màu trắng trên đường ven biển Quảng Nam' },
+  { src: '/images/xe-don-khach-san-bay-da-nang-minh-hoa.webp', alt: 'Minh họa xe đón khách tại sân bay Đà Nẵng' },
+  { src: '/images/noi-that-xe-sach-se-minh-hoa.webp', alt: 'Minh họa nội thất xe dịch vụ sạch sẽ, ghế ngồi rộng rãi' },
+];
+
+const reasons = [
+  { t: 'Đón trả tận nơi', d: 'Xe đến tận nhà, khách sạn, bệnh viện hoặc sân bay theo địa chỉ bạn cung cấp, không cần ra bến.' },
+  { t: 'Báo giá rõ ràng', d: 'Giá được báo và thống nhất qua điện thoại trước khi xe đến đón, giúp bạn chủ động chi phí.' },
+  { t: 'Tài xế thông thạo đường', d: 'Đội ngũ tài xế nhiều năm kinh nghiệm, quen các tuyến Tam Kỳ – Đà Nẵng – Quảng Nam.' },
+  { t: 'Đặt xe nhanh', d: 'Chỉ cần một cuộc gọi tới hotline là được kiểm tra lịch xe và giữ chỗ.' },
+  { t: 'Nhiều hình thức', d: 'Xe ghép, bao xe, taxi, xe hợp đồng, xe đi tỉnh, xe du lịch – chọn đúng nhu cầu của bạn.' },
+  { t: 'Uy tín – An toàn – Tận tâm', d: 'Định hướng phục vụ xuyên suốt: đúng hẹn, lái xe an toàn và hỗ trợ hành khách chu đáo.' },
+];
+
+const schema = [
+  {
+    '@type': 'WebPage',
+    '@id': absUrl('/', Astro.site!),
+    name: 'Xe Dịch Vụ Tú Linh – Xe ghép Tam Kỳ Đà Nẵng',
+    inLanguage: 'vi-VN',
+    about: { '@id': absUrl('/#organization', Astro.site!) },
+  },
+  {
+    '@type': 'FAQPage',
+    mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+---
+<Base
+  title="Xe Dịch Vụ Tú Linh – Xe ghép Tam Kỳ Đà Nẵng, Taxi Quảng Nam"
+  description="Xe ghép Tam Kỳ – Đà Nẵng, taxi Tam Kỳ, xe đưa đón sân bay Đà Nẵng, xe hợp đồng, xe du lịch. Đón tận nơi. Gọi 0367.016.234 – 0915.442.932."
+  schema={schema}
+  preloadImage="/images/banner-xe-dich-vu-tu-linh-800.webp"
+>
+  <section class="hero" aria-label="Giới thiệu nhanh">
+    <div class="hero-bg">
+      <img src="/images/banner-xe-dich-vu-tu-linh.webp" srcset="/images/banner-xe-dich-vu-tu-linh-800.webp 800w, /images/banner-xe-dich-vu-tu-linh.webp 1600w" sizes="100vw"
+        alt="Minh họa xe dịch vụ trên tuyến đường Tam Kỳ – Đà Nẵng" width="1600" height="800" fetchpriority="high" decoding="async" />
+    </div>
+    <div class="container">
+      <span class="tag">{site.slogan}</span>
+      <h1>XE DỊCH VỤ TÚ LINH <em>– XE GHÉP TAM KỲ ĐÀ NẴNG</em></h1>
+      <p class="lead">Xe ghép, taxi, xe đưa đón sân bay, xe hợp đồng tại Tam Kỳ, Đà Nẵng và khu vực Quảng Nam. Đón trả tận nơi, báo giá trước khi đi.</p>
+      <div class="hero-actions"><CallButtons where="hero" /></div>
+      <ul class="hero-points">
+        <li>Đón tận nhà</li><li>Tài xế thạo đường</li><li>Đặt xe qua điện thoại</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container two-col">
+      <div class="reveal">
+        <h2 style="margin-top:0">Xe Dịch Vụ Tú Linh là ai?</h2>
+        <p><strong>Xe Dịch Vụ Tú Linh</strong> cung cấp dịch vụ vận chuyển hành khách trên tuyến <a href="/xe-ghep-tam-ky-da-nang/">xe ghép Tam Kỳ – Đà Nẵng</a>, <a href="/taxi-tam-ky/">taxi Tam Kỳ</a>, <a href="/xe-san-bay-da-nang/">xe đưa đón sân bay Đà Nẵng</a> và các tuyến trong khu vực Quảng Nam như Núi Thành, Phú Ninh, Thăng Bình, Hội An, Chu Lai.</p>
+        <p>Chúng tôi theo đuổi tiêu chí <strong>Uy tín – An toàn – Tận tâm</strong>: đón đúng hẹn, lái xe cẩn thận, báo giá minh bạch và luôn sẵn lòng hỗ trợ hành khách, từ sinh viên, người đi làm, người lớn tuổi đến gia đình đi du lịch.</p>
+        <a class="btn btn-dark" href="/gioi-thieu/">Tìm hiểu thêm về Tú Linh</a>
+      </div>
+      <Img src="/images/xe-ghep-hanh-khach-minh-hoa.webp" alt="Minh họa hành khách chuẩn bị lên xe ghép Tam Kỳ – Đà Nẵng" />
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="container">
+      <div class="section-title"><h2>Dịch vụ của chúng tôi</h2><p>Chọn dịch vụ phù hợp, gọi hotline để được tư vấn và báo giá.</p></div>
+      <div class="grid grid-3">
+        {services.map((s) => (
+          <article class="card reveal">
+            <a href={servicePath(s.id)} tabindex="-1" aria-hidden="true"><Img src={s.data.image} alt={s.data.imageAlt} sizes="(max-width: 640px) 100vw, 360px" /></a>
+            <div class="card-body">
+              <h3><a href={servicePath(s.id)}>{s.data.menuLabel}</a></h3>
+              <p>{s.data.summary}</p>
+              <a class="more" href={servicePath(s.id)}>Xem chi tiết →</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title"><h2>Các tuyến xe phổ biến</h2><p>Những tuyến khách thường đặt nhất. Tuyến khác, bạn cứ gọi để được hỗ trợ.</p></div>
+      <div class="grid grid-2">
+        {routes.map((r) => (
+          <a class="route reveal" href={r.href}>
+            <span class="dot"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg></span>
+            <span>{r.name}<small>{r.note}</small></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-title"><h2>Hình ảnh xe dịch vụ</h2><p>Hình ảnh dưới đây là ảnh minh họa. Ảnh thực tế đội xe sẽ được cập nhật.</p></div>
+      <div class="gallery">
+        {gallery.map((g) => (
+          <figure class="reveal"><Img src={g.src} alt={g.alt} sizes="(max-width: 900px) 50vw, 280px" /><figcaption>Ảnh minh họa</figcaption></figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title"><h2>Vì sao nên chọn Xe Dịch Vụ Tú Linh?</h2></div>
+      <div class="grid grid-3">
+        {reasons.map((r) => <div class="feature reveal"><h3>{r.t}</h3><p>{r.d}</p></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="container two-col">
+      <Img src="/images/tai-xe-chuyen-nghiep-minh-hoa.webp" alt="Minh họa tài xế chuyên nghiệp đứng cạnh xe dịch vụ" />
+      <div class="reveal">
+        <h2 style="margin-top:0">Tài xế nhiều năm kinh nghiệm, thông thạo đường đi</h2>
+        <p>Đội ngũ tài xế của Tú Linh có nhiều năm kinh nghiệm cầm lái, quen thuộc các cung đường Tam Kỳ – Đà Nẵng, quốc lộ 1A, cao tốc và đường nội thị ở các địa phương Quảng Nam.</p>
+        <ul class="check-list">
+          <li>Lái xe an toàn, giữ tốc độ hợp lý</li>
+          <li>Thuộc đường, đón trả nhanh, hạn chế đi vòng</li>
+          <li>Lịch sự, hỗ trợ hành lý, quan tâm người già và trẻ nhỏ</li>
+          <li>Đón đúng giờ hẹn, chủ động liên hệ trước khi đến</li>
+        </ul>
+        <a class="btn btn-dark" href="/tin-tuc/xe-dich-vu-tam-ky-tai-xe-nhieu-nam-kinh-nghiem/">Đọc thêm về đội ngũ tài xế</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title"><h2>Hướng dẫn đặt xe qua điện thoại</h2><p>Chỉ 4 bước đơn giản, mất khoảng một phút.</p></div>
+      <ol class="steps">
+        <li class="reveal"><strong>Gọi hotline</strong>0367.016.234 hoặc 0915.442.932.</li>
+        <li class="reveal"><strong>Báo thông tin chuyến</strong>Điểm đón, điểm đến, ngày giờ, số người, hành lý.</li>
+        <li class="reveal"><strong>Nhận báo giá</strong>Tổng đài báo giá và xác nhận lịch xe.</li>
+        <li class="reveal"><strong>Lên xe</strong>Tài xế liên hệ trước và đón bạn đúng hẹn.</li>
+      </ol>
+      <div style="text-align:center;margin-top:28px"><CallButtons where="home-steps" /></div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container two-col">
+      <div class="reveal">
+        <h2 style="margin-top:0">Thông tin giá cước</h2>
+        <p>{pricing.intro}</p>
+        <p>Để nhận giá nhanh, khi gọi bạn hãy cho biết: tuyến đường, điểm đón – trả, giờ đi, số người và muốn đi ghép hay bao xe.</p>
+        <a class="btn btn-outline" href="/bang-gia-dat-xe/">Xem cách tính giá & đặt xe</a>
+      </div>
+      <div class="feature">
+        <h3>Gọi ngay để nhận báo giá</h3>
+        <p style="margin-bottom:14px">Tư vấn miễn phí, báo giá trước khi đi.</p>
+        {site.phones.map((p) => (
+          <p><a class="footer-phone" href={`tel:${p.tel}`} data-call={p.tel} data-where="home-price"><PhoneIcon class="" /> {p.display}</a></p>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title"><h2>Bài viết nổi bật</h2><p>Kinh nghiệm đặt xe và di chuyển Tam Kỳ – Đà Nẵng – Quảng Nam.</p></div>
+      <div class="grid grid-3">{featured.map((p) => <PostCard post={p} catName={catName(p.data.category)} />)}</div>
+      <p style="text-align:center;margin-top:24px"><a class="btn btn-dark" href="/tin-tuc/">Xem tất cả bài viết</a></p>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="container" style="max-width:860px">
+      <Faq items={faq} />
+      <p style="margin-top:16px"><a href="/cau-hoi-thuong-gap/">Xem thêm câu hỏi thường gặp →</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <Cta heading title="Liên hệ Xe Dịch Vụ Tú Linh" text={`Phục vụ ${site.areas.join(', ')} và các tuyến lân cận. Gọi ngay để đặt xe.`} where="home-contact" />
+    </div>
+  </section>
+</Base>

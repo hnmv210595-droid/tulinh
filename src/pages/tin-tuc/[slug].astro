@@ -1,0 +1,106 @@
+---
+import { render, getEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import Cta from '../../components/Cta.astro';
+import Faq from '../../components/Faq.astro';
+import Img from '../../components/Img.astro';
+import Sidebar from '../../components/Sidebar.astro';
+import PostCard from '../../components/PostCard.astro';
+import { site, getPosts, getServices, absUrl, postPath, categoryPath, servicePath, formatDate } from '../../lib';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((p) => ({ params: { slug: p.id }, props: { entry: p } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content, headings } = await render(entry);
+const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const cat = await getEntry('categories', d.category);
+const catName = cat?.data.name ?? 'Tin tức';
+const allPosts = await getPosts();
+let related = d.relatedPosts.map((id: string) => allPosts.find((p) => p.id === id)).filter(Boolean) as typeof allPosts;
+if (related.length < 3) {
+  const more = allPosts.filter((p) => p.id !== entry.id && p.data.category === d.category && !related.includes(p));
+  related = [...related, ...more].slice(0, 4);
+}
+const services = await getServices();
+const relServices = d.relatedServices.map((id: string) => services.find((s) => s.id === id)).filter(Boolean) as typeof services;
+const base = Astro.site!;
+const url = absUrl(postPath(entry.id), base);
+const crumbs = [
+  { name: 'Trang chủ', href: '/' },
+  { name: 'Tin tức', href: '/tin-tuc/' },
+  { name: catName, href: categoryPath(d.category) },
+  { name: d.title, href: postPath(entry.id) },
+];
+const published = d.pubDate.toISOString();
+const modified = (d.updatedDate ?? d.pubDate).toISOString();
+const schema: Record<string, unknown>[] = [
+  {
+    '@type': 'BlogPosting',
+    '@id': url + '#article',
+    headline: d.title,
+    description: d.metaDescription,
+    image: absUrl(d.image, base),
+    datePublished: published,
+    dateModified: modified,
+    inLanguage: 'vi-VN',
+    mainEntityOfPage: url,
+    articleSection: catName,
+    keywords: d.keyword,
+    author: { '@type': 'Organization', name: site.brand, url: absUrl('/', base) },
+    publisher: { '@id': absUrl('/#organization', base) },
+  },
+];
+if (d.faq.length) {
+  schema.push({
+    '@type': 'FAQPage',
+    mainEntity: d.faq.map((f: any) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  });
+}
+---
+<Base title={d.metaTitle} description={d.metaDescription} image={d.image} imageAlt={d.imageAlt} type="article"
+  schema={schema} breadcrumbs={crumbs} publishedTime={published} modifiedTime={modified}>
+  <section class="page-hero">
+    <div class="container">
+      <Breadcrumb items={crumbs} />
+      <h1>{d.title}</h1>
+      <div class="post-meta">
+        <span>Chuyên mục: <a href={categoryPath(d.category)}>{catName}</a></span>
+        <span>Đăng ngày: <time datetime={published}>{formatDate(d.pubDate)}</time></span>
+        {d.updatedDate && <span>Cập nhật: <time datetime={modified}>{formatDate(d.updatedDate)}</time></span>}
+      </div>
+    </div>
+  </section>
+  <div class="container layout-article">
+    <article class="prose">
+      <Img src={d.image} alt={d.imageAlt} eager class="lead-img" />
+      {toc.length >= 4 && (
+        <details class="toc" open>
+          <summary>Mục lục bài viết</summary>
+          <ol>{toc.map((h) => <li class={`lv${h.depth}`}><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </details>
+      )}
+      <Content />
+      <Faq items={d.faq} title="Câu hỏi thường gặp" />
+      {relServices.length > 0 && (
+        <>
+          <h2>Dịch vụ liên quan</h2>
+          <ul>{relServices.map((s) => <li><a href={servicePath(s.id)}>{s.data.title}</a></li>)}</ul>
+        </>
+      )}
+      <Cta title="Cần xe? Gọi ngay Xe Dịch Vụ Tú Linh" where="post-cta" />
+    </article>
+    <Sidebar posts={related.slice(0, 5)} />
+  </div>
+  {related.length > 0 && (
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-title"><h2>Bài viết cùng chủ đề</h2></div>
+        <div class="grid grid-3">{related.slice(0, 3).map((p) => <PostCard post={p} />)}</div>
+      </div>
+    </section>
+  )}
+</Base>

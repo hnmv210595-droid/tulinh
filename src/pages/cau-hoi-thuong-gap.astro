@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Cta from '../components/Cta.astro';
+import Faq from '../components/Faq.astro';
+import Sidebar from '../components/Sidebar.astro';
+import faqData from '../data/faq.json';
+const crumbs = [{ name: 'Trang chủ', href: '/' }, { name: 'Câu hỏi thường gặp', href: '/cau-hoi-thuong-gap/' }];
+const items = faqData.items;
+---
+<Base title="Câu hỏi thường gặp khi đặt xe | Xe Dịch Vụ Tú Linh"
+  description="Giải đáp thắc mắc về đặt xe ghép, taxi, xe sân bay Tam Kỳ – Đà Nẵng: cách đặt, đón tận nơi, giá cước, thời gian đặt trước và thanh toán."
+  breadcrumbs={crumbs}
+  schema={[{ '@type': 'FAQPage', mainEntity: items.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }]}>
+  <section class="page-hero">
+    <div class="container">
+      <Breadcrumb items={crumbs} />
+      <h1>Câu hỏi thường gặp</h1>
+      <p>Những thắc mắc phổ biến của khách hàng khi đặt xe của Xe Dịch Vụ Tú Linh. Nếu chưa tìm thấy câu trả lời, hãy gọi hotline để được hỗ trợ trực tiếp.</p>
+    </div>
+  </section>
+  <div class="container layout-article">
+    <article class="prose">
+      <Faq items={items} title="Giải đáp thắc mắc khi đặt xe" />
+      <h2>Tìm hiểu thêm</h2>
+      <ul>
+        <li><a href="/tin-tuc/cau-hoi-thuong-gap-xe-ghep-tam-ky-da-nang/">Các câu hỏi thường gặp khi đặt xe ghép Tam Kỳ Đà Nẵng</a></li>
+        <li><a href="/tin-tuc/luu-y-khi-dat-xe-di-san-bay-da-nang/">Những lưu ý khi đặt xe đi sân bay Đà Nẵng</a></li>
+        <li><a href="/bang-gia-dat-xe/">Thông tin giá cước và đặt xe</a></li>
+      </ul>
+      <Cta where="faq-cta" />
+    </article>
+    <Sidebar />
+  </div>
+</Base>

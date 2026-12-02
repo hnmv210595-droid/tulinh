@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import CallButtons from '../components/CallButtons.astro';
+import PhoneIcon from '../components/PhoneIcon.astro';
+import { site, absUrl } from '../lib';
+const crumbs = [{ name: 'Trang chủ', href: '/' }, { name: 'Liên hệ', href: '/lien-he/' }];
+const a = site.address;
+const hasAddress = Boolean(a.street && a.locality);
+---
+<Base title="Liên hệ đặt xe Tam Kỳ – Đà Nẵng | Xe Dịch Vụ Tú Linh"
+  description="Liên hệ Xe Dịch Vụ Tú Linh để đặt xe ghép, taxi, xe sân bay, xe hợp đồng. Hotline: 0367.016.234 – 0915.442.932. Phục vụ Tam Kỳ, Đà Nẵng, Quảng Nam."
+  breadcrumbs={crumbs}
+  schema={[{ '@type': 'ContactPage', url: absUrl('/lien-he/', Astro.site!), about: { '@id': absUrl('/#organization', Astro.site!) } }]}>
+  <section class="page-hero">
+    <div class="container">
+      <Breadcrumb items={crumbs} />
+      <h1>Liên hệ Xe Dịch Vụ Tú Linh</h1>
+      <p>Cách nhanh nhất để đặt xe là gọi trực tiếp một trong hai hotline bên dưới.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container prose" style="max-width:860px">
+      <div class="grid grid-2">
+        {site.phones.map((p) => (
+          <div class="feature">
+            <h2 style="margin:0 0 6px;border:0;padding:0;font-size:1.2rem">{p.label}</h2>
+            <p><a class="footer-phone" style="color:var(--red)!important;font-size:1.6rem" href={`tel:${p.tel}`} data-call={p.tel} data-where="contact"><PhoneIcon class="" /> {p.display}</a></p>
+          </div>
+        ))}
+      </div>
+      <h2>Thông tin liên hệ</h2>
+      <ul>
+        <li><strong>Thương hiệu:</strong> {site.brandUpper}</li>
+        <li><strong>Hotline:</strong> {site.phones.map((p) => p.display).join(' – ')}</li>
+        <li><strong>Khu vực phục vụ:</strong> {site.areas.join(', ')} và các tuyến lân cận.</li>
+        {hasAddress && <li><strong>Địa chỉ:</strong> {a.street}, {a.locality}{a.region && `, ${a.region}`}</li>}
+        {site.email && <li><strong>Email:</strong> <a href={`mailto:${site.email}`}>{site.email}</a></li>}
+        {site.zalo && <li><strong>Zalo:</strong> {site.zalo}</li>}
+        {site.facebook && <li><strong>Facebook:</strong> <a href={site.facebook} rel="noopener" target="_blank">Trang Facebook</a></li>}
+      </ul>
+      <h2>Khi gọi đặt xe, bạn chuẩn bị sẵn</h2>
+      <ul>
+        <li>Điểm đón và điểm đến (càng cụ thể càng tốt).</li>
+        <li>Ngày giờ muốn đi, hoặc giờ bay nếu đi sân bay.</li>
+        <li>Số người, hành lý, có trẻ nhỏ hay người lớn tuổi đi cùng không.</li>
+        <li>Muốn đi ghép hay bao xe.</li>
+      </ul>
+      {site.googleMapsEmbedUrl && (
+        <>
+          <h2>Bản đồ</h2>
+          <iframe src={site.googleMapsEmbedUrl} width="100%" height="360" style="border:0;border-radius:12px" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Bản đồ Xe Dịch Vụ Tú Linh"></iframe>
+        </>
+      )}
+      <div class="cta">
+        <p class="cta-title">Gọi ngay để đặt xe</p>
+        <p>Tổng đài sẽ xác nhận chuyến và báo giá trước khi xe đến đón.</p>
+        <CallButtons where="contact-cta" />
+      </div>
+    </div>
+  </section>
+</Base>

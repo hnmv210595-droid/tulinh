@@ -1,0 +1,26 @@
+{
+  "name": "xe-dich-vu-tu-linh",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Website Xe Dịch Vụ Tú Linh – xe ghép, taxi, đưa đón Tam Kỳ – Đà Nẵng – Quảng Nam",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "images": "node scripts/generate-images.mjs",
+    "check:content": "node scripts/check-content.mjs"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.3.10",
+    "@astrojs/sitemap": "3.7.7",
+    "@fontsource/be-vietnam-pro": "^5.3.0",
+    "astro": "7.4.14"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

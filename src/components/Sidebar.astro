@@ -1,0 +1,27 @@
+---
+import { site, getServices, servicePath, postPath } from '../lib';
+import PhoneIcon from './PhoneIcon.astro';
+const { currentService, posts = [], postsTitle = 'Bài viết liên quan' } = Astro.props;
+const services = (await getServices()).filter((s) => s.id !== currentService);
+---
+<aside class="sidebar" aria-label="Thông tin bổ sung">
+  <div class="sidebar-inner">
+    <div class="side-box side-call">
+      <p class="side-title">Gọi đặt xe nhanh</p>
+      <p>Báo điểm đón, điểm đến và giờ đi để được xác nhận chuyến và báo giá.</p>
+      {site.phones.map((p) => (
+        <a class="btn btn-call" href={`tel:${p.tel}`} data-call={p.tel} data-where="sidebar"><PhoneIcon /> {p.display}</a>
+      ))}
+    </div>
+    {posts.length > 0 && (
+      <div class="side-box">
+        <p class="side-title">{postsTitle}</p>
+        <ul>{posts.map((p: any) => <li><a href={postPath(p.id)}>{p.data.title}</a></li>)}</ul>
+      </div>
+    )}
+    <div class="side-box">
+      <p class="side-title">Dịch vụ của Tú Linh</p>
+      <ul>{services.map((s) => <li><a href={servicePath(s.id)}>{s.data.menuLabel}</a></li>)}</ul>
+    </div>
+  </div>
+</aside>

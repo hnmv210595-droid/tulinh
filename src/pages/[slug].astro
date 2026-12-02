@@ -1,0 +1,83 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import CallButtons from '../components/CallButtons.astro';
+import Cta from '../components/Cta.astro';
+import Faq from '../components/Faq.astro';
+import Img from '../components/Img.astro';
+import Sidebar from '../components/Sidebar.astro';
+import { site, getServices, getPosts, absUrl, servicePath } from '../lib';
+
+export async function getStaticPaths() {
+  const services = await getServices();
+  return services.map((s) => ({ params: { slug: s.id }, props: { entry: s } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+const allPosts = await getPosts();
+const related = d.relatedPosts.map((id: string) => allPosts.find((p) => p.id === id)).filter(Boolean);
+const base = Astro.site!;
+const url = absUrl(servicePath(entry.id), base);
+const crumbs = [
+  { name: 'Trang chủ', href: '/' },
+  { name: d.menuLabel, href: servicePath(entry.id) },
+];
+const schema: Record<string, unknown>[] = [
+  {
+    '@type': 'Service',
+    '@id': url + '#service',
+    name: d.title,
+    serviceType: d.serviceType,
+    description: d.metaDescription,
+    url,
+    image: absUrl(d.image, base),
+    provider: { '@id': absUrl('/#organization', base) },
+    areaServed: site.areas.map((name) => ({ '@type': 'Place', name })),
+  },
+  {
+    '@type': 'WebPage',
+    '@id': url,
+    url,
+    name: d.metaTitle,
+    description: d.metaDescription,
+    inLanguage: 'vi-VN',
+    isPartOf: { '@id': absUrl('/#website', base) },
+  },
+];
+if (d.faq.length) {
+  schema.push({
+    '@type': 'FAQPage',
+    mainEntity: d.faq.map((f: any) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  });
+}
+---
+<Base title={d.metaTitle} description={d.metaDescription} image={d.image} imageAlt={d.imageAlt} schema={schema} breadcrumbs={crumbs}>
+  <section class="page-hero">
+    <div class="container">
+      <Breadcrumb items={crumbs} />
+      <h1>{d.title}</h1>
+      <p>{d.summary}</p>
+      <div style="margin-top:18px"><CallButtons where="service-hero" /></div>
+    </div>
+  </section>
+  <div class="container layout-article">
+    <article class="prose">
+      <figure style="margin-top:0">
+        <Img src={d.image} alt={d.imageAlt} eager />
+        <figcaption>{d.imageAlt}</figcaption>
+      </figure>
+      <Content />
+      <Cta title={`Gọi ngay để đặt ${d.menuLabel.toLowerCase()}`} where="service-cta" />
+      <Faq items={d.faq} />
+      {related.length > 0 && (
+        <>
+          <h2>Bài viết hữu ích</h2>
+          <ul>{related.map((p: any) => <li><a href={`/tin-tuc/${p.id}/`}>{p.data.title}</a></li>)}</ul>
+        </>
+      )}
+    </article>
+    <Sidebar currentService={entry.id} posts={related} />
+  </div>
+</Base>

@@ -1,0 +1,15 @@
+---
+import Img from './Img.astro';
+import { postPath, formatDate } from '../lib';
+const { post, catName } = Astro.props;
+const url = postPath(post.id);
+---
+<article class="card reveal">
+  <a href={url} tabindex="-1" aria-hidden="true"><Img src={post.data.image} alt={post.data.imageAlt} sizes="(max-width: 640px) 100vw, 360px" /></a>
+  <div class="card-body">
+    {catName && <span class="meta">{catName}</span>}
+    <h3><a href={url}>{post.data.title}</a></h3>
+    <p>{post.data.excerpt}</p>
+    <a class="more" href={url}>Đọc tiếp →</a>
+  </div>
+</article>

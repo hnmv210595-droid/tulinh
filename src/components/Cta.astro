@@ -1,0 +1,14 @@
+---
+import CallButtons from './CallButtons.astro';
+const {
+  title = 'Đặt xe ngay – gọi là có xe đón',
+  text = 'Gọi hotline Xe Dịch Vụ Tú Linh để được kiểm tra lịch xe, báo giá rõ ràng và giữ chỗ cho chuyến đi của bạn.',
+  where = 'cta',
+  heading = false,
+} = Astro.props;
+---
+<aside class="cta reveal" aria-label="Liên hệ đặt xe">
+  {heading ? <h2>{title}</h2> : <p class="cta-title">{title}</p>}
+  <p>{text}</p>
+  <CallButtons where={where} />
+</aside>

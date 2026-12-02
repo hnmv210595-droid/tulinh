@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import PostCard from '../../components/PostCard.astro';
+import Cta from '../../components/Cta.astro';
+import { getPosts, getCategories, categoryPath, absUrl } from '../../lib';
+const posts = await getPosts();
+const cats = await getCategories();
+const catName = (id: string) => cats.find((c) => c.id === id)?.data.name;
+const crumbs = [{ name: 'Trang chủ', href: '/' }, { name: 'Tin tức', href: '/tin-tuc/' }];
+const schema = [{
+  '@type': 'CollectionPage', name: 'Tin tức và kinh nghiệm đi xe', url: absUrl('/tin-tuc/', Astro.site!),
+  hasPart: posts.slice(0, 30).map((p) => ({ '@type': 'BlogPosting', headline: p.data.title, url: absUrl(`/tin-tuc/${p.id}/`, Astro.site!) })),
+}];
+---
+<Base title="Tin tức & kinh nghiệm đi xe Tam Kỳ – Đà Nẵng | Tú Linh"
+  description="Cẩm nang đi xe ghép, taxi, xe sân bay, xe hợp đồng tại Tam Kỳ, Đà Nẵng, Quảng Nam: kinh nghiệm đặt xe, lưu ý chuyến đi và giải đáp thắc mắc."
+  breadcrumbs={crumbs} schema={schema}>
+  <section class="page-hero">
+    <div class="container">
+      <Breadcrumb items={crumbs} />
+      <h1>Tin tức và kinh nghiệm đi xe</h1>
+      <p>Kinh nghiệm thực tế giúp bạn đặt xe ghép, taxi, xe đưa đón sân bay và xe hợp đồng tại Tam Kỳ – Đà Nẵng – Quảng Nam dễ dàng hơn.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <ul class="tags" aria-label="Danh mục bài viết">
+        <li><a href="/tin-tuc/" aria-current="page">Tất cả</a></li>
+        {cats.map((c) => <li><a href={categoryPath(c.id)}>{c.data.name}</a></li>)}
+      </ul>
+      <div class="grid grid-3">{posts.map((p) => <PostCard post={p} catName={catName(p.data.category)} />)}</div>
+      <Cta where="blog-cta" />
+    </div>
+  </section>
+</Base>

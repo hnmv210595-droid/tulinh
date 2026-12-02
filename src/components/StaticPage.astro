@@ -1,0 +1,31 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Breadcrumb from './Breadcrumb.astro';
+import Cta from './Cta.astro';
+import Img from './Img.astro';
+import Sidebar from './Sidebar.astro';
+import { formatDate } from '../lib';
+const { id, schema = [] } = Astro.props;
+const entry = (await getEntry('pages', id))!;
+const d = entry.data;
+const { Content } = await render(entry);
+const crumbs = [{ name: 'Trang chủ', href: '/' }, { name: d.title, href: `/${id}/` }];
+---
+<Base title={d.metaTitle} description={d.metaDescription} image={d.image} imageAlt={d.imageAlt} breadcrumbs={crumbs} schema={schema}>
+  <section class="page-hero">
+    <div class="container">
+      <Breadcrumb items={crumbs} />
+      <h1>{d.title}</h1>
+      {d.updatedDate && <p>Cập nhật: {formatDate(d.updatedDate)}</p>}
+    </div>
+  </section>
+  <div class="container layout-article">
+    <article class="prose">
+      {d.image && <figure style="margin-top:0"><Img src={d.image} alt={d.imageAlt ?? d.title} eager /><figcaption>{d.imageAlt}</figcaption></figure>}
+      <Content />
+      <Cta where={`${id}-cta`} />
+    </article>
+    <Sidebar />
+  </div>
+</Base>

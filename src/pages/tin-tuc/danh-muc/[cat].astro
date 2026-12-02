@@ -1,0 +1,38 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Breadcrumb from '../../../components/Breadcrumb.astro';
+import PostCard from '../../../components/PostCard.astro';
+import Cta from '../../../components/Cta.astro';
+import { getPosts, getCategories, categoryPath } from '../../../lib';
+export async function getStaticPaths() {
+  const cats = await getCategories();
+  return cats.map((c) => ({ params: { cat: c.id }, props: { cat: c } }));
+}
+const { cat } = Astro.props;
+const cats = await getCategories();
+const posts = (await getPosts()).filter((p) => p.data.category === cat.id);
+const crumbs = [
+  { name: 'Trang chủ', href: '/' },
+  { name: 'Tin tức', href: '/tin-tuc/' },
+  { name: cat.data.name, href: categoryPath(cat.id) },
+];
+---
+<Base title={`${cat.data.name} – Tin tức Xe Dịch Vụ Tú Linh`} description={cat.data.description} breadcrumbs={crumbs} noindex={posts.length === 0}>
+  <section class="page-hero">
+    <div class="container">
+      <Breadcrumb items={crumbs} />
+      <h1>{cat.data.name}</h1>
+      <p>{cat.data.description}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <ul class="tags" aria-label="Danh mục bài viết">
+        <li><a href="/tin-tuc/">Tất cả</a></li>
+        {cats.map((c) => <li><a href={categoryPath(c.id)} aria-current={c.id === cat.id ? 'page' : undefined}>{c.data.name}</a></li>)}
+      </ul>
+      {posts.length ? <div class="grid grid-3">{posts.map((p) => <PostCard post={p} catName={cat.data.name} />)}</div> : <p>Chưa có bài viết trong danh mục này.</p>}
+      <Cta where="category-cta" />
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,6 @@
+---
+import StaticPage from '../components/StaticPage.astro';
+import { absUrl } from '../lib';
+const schema = [{ '@type': 'AboutPage', url: absUrl('/gioi-thieu/', Astro.site!), about: { '@id': absUrl('/#organization', Astro.site!) } }];
+---
+<StaticPage id="gioi-thieu" schema={schema} />

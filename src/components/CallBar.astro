@@ -1,0 +1,12 @@
+---
+import { site } from '../lib';
+import PhoneIcon from './PhoneIcon.astro';
+---
+<nav class="callbar" aria-label="Gọi đặt xe nhanh">
+  {site.phones.map((p) => (
+    <a href={`tel:${p.tel}`} data-call={p.tel} data-where="callbar" aria-label={`Gọi ngay ${p.display}`}>
+      <PhoneIcon />
+      <span><small>GỌI NGAY</small>{p.display}</span>
+    </a>
+  ))}
+</nav>

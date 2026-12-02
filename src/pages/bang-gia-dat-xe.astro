@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import CallButtons from '../components/CallButtons.astro';
+import Cta from '../components/Cta.astro';
+import Faq from '../components/Faq.astro';
+import Img from '../components/Img.astro';
+import Sidebar from '../components/Sidebar.astro';
+import pricing from '../data/pricing.json';
+import { site, absUrl } from '../lib';
+const crumbs = [{ name: 'Trang chủ', href: '/' }, { name: 'Giá cước và đặt xe', href: '/bang-gia-dat-xe/' }];
+const rows = pricing.rows as { route: string; vehicle: string; price: string; note: string }[];
+const faq = [
+  { q: 'Vì sao website không ghi sẵn một mức giá cố định?', a: 'Mỗi chuyến đi có điểm đón – trả, số người và thời điểm khác nhau nên giá cũng khác nhau. Để tránh báo sai, Tú Linh báo giá trực tiếp qua điện thoại cho từng chuyến cụ thể.' },
+  { q: 'Giá báo qua điện thoại có thay đổi khi lên xe không?', a: 'Bạn nên xác nhận lại giá, điểm đón – trả và các khoản phát sinh (nếu có) ngay khi đặt xe. Khi thông tin chuyến đi không thay đổi, giá đã thống nhất là giá áp dụng.' },
+  { q: 'Đi ghép và bao xe khác nhau thế nào về giá?', a: 'Đi ghép là chia sẻ chuyến xe với hành khách khác nên chi phí mỗi người thường tiết kiệm hơn. Bao xe là bạn sử dụng riêng cả xe, chủ động giờ giấc và lộ trình. Tổng đài sẽ báo cả hai phương án để bạn lựa chọn.' },
+];
+---
+<Base title="Giá cước xe ghép, taxi Tam Kỳ – Đà Nẵng & cách đặt xe | Tú Linh"
+  description="Cách nhận báo giá xe ghép, taxi, xe sân bay, xe hợp đồng Tam Kỳ – Đà Nẵng – Quảng Nam. Gọi 0367.016.234 hoặc 0915.442.932 để được báo giá rõ ràng."
+  breadcrumbs={crumbs}
+  schema={[{ '@type': 'WebPage', name: 'Thông tin giá cước và đặt xe', url: absUrl('/bang-gia-dat-xe/', Astro.site!) },
+    { '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }]}>
+  <section class="page-hero">
+    <div class="container">
+      <Breadcrumb items={crumbs} />
+      <h1>Thông tin giá cước và đặt xe</h1>
+      <p>{pricing.intro}</p>
+      <div style="margin-top:18px"><CallButtons where="price-hero" /></div>
+    </div>
+  </section>
+  <div class="container layout-article">
+    <article class="prose">
+      <h2>Bảng giá tham khảo</h2>
+      {rows.length > 0 ? (
+        <table class="price-table">
+          <thead><tr><th>Tuyến / dịch vụ</th><th>Loại xe</th><th>Giá</th><th>Ghi chú</th></tr></thead>
+          <tbody>{rows.map((r) => <tr><td>{r.route}</td><td>{r.vehicle}</td><td><strong>{r.price}</strong></td><td>{r.note}</td></tr>)}</tbody>
+        </table>
+      ) : (
+        <blockquote><p><strong>Giá cước được báo theo từng chuyến.</strong> Gọi <a href={`tel:${site.phones[0].tel}`} data-call={site.phones[0].tel}>{site.phones[0].display}</a> hoặc <a href={`tel:${site.phones[1].tel}`} data-call={site.phones[1].tel}>{site.phones[1].display}</a> để nhận báo giá chính xác cho chuyến đi của bạn.</p></blockquote>
+      )}
+      <p class="note">{pricing.note}</p>
+
+      <h2>Giá cước phụ thuộc vào những yếu tố nào?</h2>
+      <ul>
+        <li><strong>Tuyến đường và quãng đường:</strong> điểm đón, điểm trả cụ thể (trung tâm hay vùng ven, có đi qua điểm dừng nào không).</li>
+        <li><strong>Hình thức đi:</strong> đi ghép cùng hành khách khác hay bao trọn chuyến xe.</li>
+        <li><strong>Số người và hành lý:</strong> giúp tổng đài bố trí loại xe phù hợp.</li>
+        <li><strong>Thời điểm khởi hành:</strong> giờ cao điểm, chuyến sáng sớm, đêm khuya hoặc dịp lễ Tết.</li>
+        <li><strong>Chiều đi:</strong> đi một chiều hay khứ hồi, có cần chờ hay không.</li>
+      </ul>
+      <p>Xem thêm: <a href="/tin-tuc/gia-xe-ghep-tam-ky-da-nang/">Giá xe ghép Tam Kỳ Đà Nẵng phụ thuộc vào những yếu tố nào?</a></p>
+
+      <figure><Img src="/images/dat-xe-qua-dien-thoai-minh-hoa.webp" alt="Minh họa khách hàng gọi điện đặt xe dịch vụ Tú Linh" /><figcaption>Đặt xe nhanh chỉ với một cuộc gọi (ảnh minh họa)</figcaption></figure>
+
+      <h2>Cách nhận báo giá và đặt xe</h2>
+      <ol>
+        <li><strong>Gọi hotline</strong> 0367.016.234 hoặc 0915.442.932.</li>
+        <li><strong>Cung cấp thông tin:</strong> điểm đón, điểm đến, ngày giờ đi, số người, hành lý, đi ghép hay bao xe.</li>
+        <li><strong>Nhận báo giá</strong> và xác nhận chuyến đi.</li>
+        <li><strong>Chờ xe đón</strong> đúng địa điểm, đúng giờ đã hẹn.</li>
+      </ol>
+      <p>Hướng dẫn chi tiết: <a href="/tin-tuc/huong-dan-dat-xe-dich-vu-tu-linh/">Hướng dẫn đặt xe dịch vụ Tú Linh</a>.</p>
+      <Cta where="price-cta" />
+      <Faq items={faq} />
+    </article>
+    <Sidebar />
+  </div>
+</Base>

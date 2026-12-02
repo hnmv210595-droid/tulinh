@@ -1,0 +1,17 @@
+---
+const { items = [], title = 'Câu hỏi thường gặp', level = 2 } = Astro.props;
+const Tag = level === 3 ? 'h3' : 'h2';
+---
+{items.length > 0 && (
+  <section class="faq-block" aria-labelledby="faq-title">
+    <Tag id="faq-title">{title}</Tag>
+    <div class="faq">
+      {items.map((f: { q: string; a: string }) => (
+        <details>
+          <summary>{f.q}</summary>
+          <div class="answer"><p>{f.a}</p></div>
+        </details>
+      ))}
+    </div>
+  </section>
+)}

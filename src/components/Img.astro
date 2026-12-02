@@ -1,0 +1,19 @@
+---
+// Ảnh tối ưu: WebP, lazy loading, srcset bản 640px nếu có
+import { existsSync } from 'node:fs';
+const { src, alt, width = 1200, height = 675, eager = false, class: cls, sizes = '(max-width: 760px) 100vw, 760px' } = Astro.props;
+const small = typeof src === 'string' && src.endsWith('.webp') ? src.replace(/\.webp$/, '-640.webp') : null;
+const hasSmall = small && existsSync(new URL('../../public' + small, import.meta.url));
+---
+<img
+  src={src}
+  alt={alt}
+  width={width}
+  height={height}
+  class={cls}
+  loading={eager ? 'eager' : 'lazy'}
+  fetchpriority={eager ? 'high' : undefined}
+  decoding="async"
+  srcset={hasSmall ? `${small} 640w, ${src} ${width}w` : undefined}
+  sizes={hasSmall ? sizes : undefined}
+/>

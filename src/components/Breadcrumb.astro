@@ -1,0 +1,11 @@
+---
+// items: [{ name, href }] – mục cuối là trang hiện tại
+const { items } = Astro.props;
+---
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <ol>
+    {items.map((it: { name: string; href: string }, i: number) =>
+      i < items.length - 1 ? <li><a href={it.href}>{it.name}</a></li> : <li aria-current="page">{it.name}</li>,
+    )}
+  </ol>
+</nav>
