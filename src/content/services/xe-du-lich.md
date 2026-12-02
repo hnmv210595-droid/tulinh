@@ -6,8 +6,8 @@ metaDescription: "Thuê xe du lịch Tam Kỳ có tài xế đi Hội An, Đà N
 keyword: "xe du lịch Tam Kỳ"
 serviceType: "Cho thuê xe du lịch có tài xế"
 summary: "Xe có tài xế cho gia đình, nhóm bạn đi tham quan Hội An, Đà Nẵng, biển Quảng Nam và các điểm du lịch lân cận."
-image: "/images/xe-du-lich-gia-dinh-minh-hoa.webp"
-imageAlt: "Minh họa xe du lịch chở hành lý của gia đình đi biển"
+image: "/images/thuc-te/xe-tu-linh-tra-linh.webp"
+imageAlt: "Xe Tú Linh đến Trà Linh, vùng sâm Ngọc Linh"
 order: 8
 faq:
   - q: "Thuê xe du lịch có tài xế có cần lên lịch trình trước không?"
@@ -57,7 +57,7 @@ Các bãi biển ven Tam Kỳ, Núi Thành, Thăng Bình hay khu vực hồ Phú
 
 Gợi ý lịch trình chi tiết có trong bài [thuê xe đi du lịch từ Tam Kỳ](/tin-tuc/thue-xe-du-lich-tu-tam-ky/).
 
-![Minh họa xe du lịch đi trên đường ven biển](/images/bien-quang-nam-minh-hoa.webp "Hành trình dọc biển Quảng Nam (ảnh minh họa)")
+![Xe Dịch Vụ Tú Linh đưa khách đến biển Tam Thanh](/images/thuc-te/xe-tu-linh-bien-tam-thanh.webp "Xe Dịch Vụ Tú Linh đưa khách đến biển Tam Thanh (ảnh thực tế)")
 
 ## Một vài mẹo cho chuyến du lịch
 

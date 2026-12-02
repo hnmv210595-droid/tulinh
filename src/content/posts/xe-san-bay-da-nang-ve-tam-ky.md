@@ -55,7 +55,7 @@ Sau khi máy bay hạ cánh và bạn bật lại điện thoại, tài xế s�
 
 Xe đưa bạn về đúng địa chỉ đã đăng ký. Quãng đường khoảng 70 km, thời gian phụ thuộc lộ trình và giao thông.
 
-![Minh họa xe dịch vụ trên đường từ Đà Nẵng về Tam Kỳ](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Hành trình từ sân bay về Tam Kỳ (ảnh minh họa)")
+![Xe dịch vụ Tú Linh đón khách trong khu dân cư](/images/thuc-te/xe-tu-linh-khu-dan-cu.webp "Xe dịch vụ Tú Linh đón khách trong khu dân cư (ảnh thực tế)")
 
 ## Khi chuyến bay bị trễ hoặc đổi giờ
 
@@ -76,7 +76,7 @@ Trễ chuyến là điều khó tránh. Để không ảnh hưởng đến việ
 
 Nếu đi ghép, bạn có thể tham khảo [xe ghép Đà Nẵng – Tam Kỳ](/xe-ghep-da-nang-tam-ky/).
 
-![Minh họa xe đưa đón tận nhà ở Tam Kỳ](/images/xe-dua-don-tan-nha-minh-hoa.webp "Về đến tận nhà sau chuyến bay (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trên đường làng](/images/thuc-te/xe-tu-linh-duong-lang.webp "Xe dịch vụ Tú Linh trên đường làng (ảnh thực tế)")
 
 ## Đón người thân từ sân bay
 

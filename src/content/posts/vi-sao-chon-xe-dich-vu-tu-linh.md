@@ -5,8 +5,8 @@ metaDescription: "Những lý do nên chọn Xe Dịch Vụ Tú Linh: đón tậ
 keyword: "Xe Dịch Vụ Tú Linh"
 category: "taxi"
 pubDate: 2026-12-02
-image: "/images/xe-dich-vu-4-cho-minh-hoa.webp"
-imageAlt: "Minh họa xe dịch vụ Tú Linh trên đường lúc hoàng hôn"
+image: "/images/thuc-te/xe-tu-linh-cong-di-tich.webp"
+imageAlt: "Xe dịch vụ Tú Linh trước cổng khu di tích"
 excerpt: "Đón tận nơi, báo giá trước, tài xế thạo đường, đặt xe chỉ một cuộc gọi – những lý do khách hàng chọn Xe Dịch Vụ Tú Linh."
 featured: true
 faq:
@@ -65,7 +65,7 @@ Chỉ cần lưu hai số hotline, bạn có thể đặt:
 
 Người lớn tuổi, người bệnh, gia đình có trẻ nhỏ đều được hỗ trợ chu đáo: giúp lên xuống xe, xếp hành lý, lái xe êm ái. Xem [xe dịch vụ đưa đón người lớn tuổi](/tin-tuc/xe-dua-don-nguoi-lon-tuoi/).
 
-![Minh họa xe đưa đón tận nhà](/images/xe-dua-don-tan-nha-minh-hoa.webp "Phục vụ tận tâm như người nhà (ảnh minh họa)")
+![Xe Tú Linh đón khách tại khách sạn](/images/thuc-te/xe-tu-linh-don-khach-khach-san.webp "Xe Tú Linh đón khách tại khách sạn (ảnh thực tế)")
 
 ## 8. Uy tín – An toàn – Tận tâm
 

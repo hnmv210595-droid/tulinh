@@ -5,8 +5,8 @@ metaDescription: "Kinh nghiệm đặt xe ghép Tam Kỳ Đà Nẵng: chọn gi�
 keyword: "kinh nghiệm đặt xe ghép Tam Kỳ Đà Nẵng"
 category: "kinh-nghiem"
 pubDate: 2026-11-11
-image: "/images/xe-ghep-hanh-khach-minh-hoa.webp"
-imageAlt: "Minh họa nhóm hành khách chuẩn bị đi xe ghép Tam Kỳ Đà Nẵng"
+image: "/images/thuc-te/xe-tu-linh-duong-deo.webp"
+imageAlt: "Xe dịch vụ Tú Linh trên cung đường miền núi"
 excerpt: "Lần đầu đi xe ghép? Những kinh nghiệm thực tế từ khâu đặt xe, lên xe đến khi xuống xe giúp chuyến đi thoải mái hơn."
 faq:
   - q: "Đi xe ghép có được chọn chỗ ngồi không?"
@@ -81,7 +81,7 @@ Xe ghép là không gian chung, một vài phép lịch sự nhỏ giúp mọi n
 - **Kiểm tra lại chỗ ngồi** trước khi xuống xe.
 - **Lưu số điện thoại tài xế** để liên lạc nếu để quên đồ.
 
-![Minh họa xe dịch vụ chạy an toàn trên quốc lộ](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "An toàn là ưu tiên hàng đầu (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trước cổng khu di tích](/images/thuc-te/xe-tu-linh-cong-di-tich.webp "Xe dịch vụ Tú Linh trước cổng khu di tích (ảnh thực tế)")
 
 ## Kinh nghiệm chống say xe
 

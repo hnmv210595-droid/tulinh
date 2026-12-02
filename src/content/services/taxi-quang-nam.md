@@ -6,8 +6,8 @@ metaDescription: "Taxi khu vực Quảng Nam: đưa đón Tam Kỳ, Núi Thành,
 keyword: "taxi Quảng Nam"
 serviceType: "Taxi"
 summary: "Taxi và xe dịch vụ đi lại giữa Tam Kỳ và các địa phương: Núi Thành, Phú Ninh, Thăng Bình, Hội An, Chu Lai."
-image: "/images/bien-quang-nam-minh-hoa.webp"
-imageAlt: "Minh họa xe taxi trên cung đường ven biển Quảng Nam"
+image: "/images/thuc-te/xe-tu-linh-mat-truoc-nui.webp"
+imageAlt: "Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam"
 order: 5
 faq:
   - q: "Taxi khu vực Quảng Nam của Tú Linh phục vụ những nơi nào?"
@@ -66,7 +66,7 @@ Tuyến kết nối Tam Kỳ với các xã ven biển và các tuyến hướng
 - Đón khách từ ga tàu, sân bay về quê.
 - Đi đám cưới, đám giỗ, lễ hội địa phương.
 
-![Minh họa xe di chuyển trên quốc lộ trong khu vực Quảng Nam](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Taxi liên huyện trong khu vực Quảng Nam (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trước cổng khu di tích](/images/thuc-te/xe-tu-linh-cong-di-tich.webp "Xe dịch vụ Tú Linh trước cổng khu di tích (ảnh thực tế)")
 
 ## Cách đặt taxi khu vực Quảng Nam
 

@@ -5,8 +5,8 @@ metaDescription: "Dịch vụ xe đưa đón tận nơi tại Tam Kỳ: đón t�
 keyword: "xe đưa đón tận nơi Tam Kỳ"
 category: "taxi"
 pubDate: 2026-11-15
-image: "/images/xe-dua-don-tan-nha-minh-hoa.webp"
-imageAlt: "Minh họa xe dịch vụ đưa đón tận nhà tại Tam Kỳ"
+image: "/images/thuc-te/xe-tu-linh-khu-dan-cu.webp"
+imageAlt: "Xe dịch vụ Tú Linh đón khách trong khu dân cư"
 excerpt: "Không cần ra đường đón xe: xe đến tận cửa nhà bạn ở Tam Kỳ và đưa đến đúng địa chỉ cần đến."
 faq:
   - q: "Xe có vào được hẻm nhỏ không?"
@@ -48,7 +48,7 @@ Bạn có thể thoải mái vui vẻ mà không phải lo lái xe về.
 
 Đón ông bà, cha mẹ từ quê lên, đưa con em đi nhập học, đi thi.
 
-![Minh họa xe dừng trước nhà đón khách](/images/xe-dua-don-tan-nha-minh-hoa.webp "Xe đến tận cửa nhà đón khách (ảnh minh họa)")
+![Xe Tú Linh đón khách tận nơi](/images/thuc-te/xe-tu-linh-don-khach-tan-noi.webp "Xe Tú Linh đón khách tận nơi (ảnh thực tế)")
 
 ## Lợi ích của việc đưa đón tận nhà
 
@@ -77,7 +77,7 @@ Khi tài xế gọi, bạn có thể gửi định vị qua ứng dụng nhắn 
 
 Nếu hẻm quá hẹp, hãy chủ động hẹn ở đầu hẻm. Tài xế có thể hỗ trợ mang hành lý ra xe.
 
-![Minh họa đường phố Tam Kỳ](/images/duong-pho-tam-ky-minh-hoa.webp "Xe di chuyển trong khu dân cư Tam Kỳ (ảnh minh họa)")
+![Xe Tú Linh đón khách trước cổng cơ quan](/images/thuc-te/xe-tu-linh-truoc-co-quan.webp "Xe Tú Linh đón khách trước cổng cơ quan (ảnh thực tế)")
 
 ## Quy trình đặt xe đưa đón tận nhà
 

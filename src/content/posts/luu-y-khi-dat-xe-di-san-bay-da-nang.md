@@ -42,7 +42,7 @@ Sân bay Đà Nẵng có **nhà ga quốc nội** và **nhà ga quốc tế** ri
 
 Công thức: giờ đón = giờ cất cánh − thời gian làm thủ tục theo khuyến nghị của hãng − thời gian di chuyển − thời gian dự phòng. Thời gian dự phòng giúp bạn yên tâm trước những bất ngờ như tắc đường, mưa lớn.
 
-![Minh họa xe chạy trên quốc lộ đến sân bay](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Luôn dự phòng thời gian trên đường ra sân bay (ảnh minh họa)")
+![Xe dịch vụ Tú Linh vào tận bản làng miền núi](/images/thuc-te/xe-tu-linh-ban-lang.webp "Xe dịch vụ Tú Linh vào tận bản làng miền núi (ảnh thực tế)")
 
 ## 5. Báo chính xác số người và hành lý
 

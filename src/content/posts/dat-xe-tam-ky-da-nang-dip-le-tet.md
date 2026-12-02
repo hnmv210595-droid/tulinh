@@ -5,8 +5,8 @@ metaDescription: "Kinh nghiệm đặt xe Tam Kỳ Đà Nẵng dịp lễ Tết:
 keyword: "đặt xe Tam Kỳ Đà Nẵng dịp lễ Tết"
 category: "kinh-nghiem"
 pubDate: 2026-11-27
-image: "/images/xe-di-chuyen-tren-duong-quoc-lo.webp"
-imageAlt: "Minh họa xe dịch vụ trên tuyến Tam Kỳ Đà Nẵng dịp lễ Tết"
+image: "/images/thuc-te/xe-tu-linh-duong-que.webp"
+imageAlt: "Xe dịch vụ Tú Linh trên đường quê Quảng Nam"
 excerpt: "Dịp lễ Tết, xe Tam Kỳ – Đà Nẵng luôn kín chỗ. Kinh nghiệm đặt xe sớm, chọn giờ đi hợp lý và chuẩn bị chu đáo."
 faq:
   - q: "Dịp Tết nên đặt xe trước bao lâu?"
@@ -54,7 +54,7 @@ Gọi lại tổng đài một ngày trước để xác nhận giờ đón, đ�
 
 Đi cả nhà với nhiều quà cáp, bao xe giúp bạn chủ động và thoải mái hơn. Hỏi tổng đài báo giá cả hai phương án.
 
-![Minh họa xe chở hành lý về quê dịp Tết](/images/xe-du-lich-gia-dinh-minh-hoa.webp "Về quê ăn Tết cùng gia đình (ảnh minh họa)")
+![Cổng Trời Đông Giang trên hành trình xe du lịch Tú Linh](/images/thuc-te/cong-troi-dong-giang.webp "Cổng Trời Đông Giang trên hành trình xe du lịch Tú Linh (ảnh thực tế)")
 
 ## Về giá cước dịp lễ Tết
 
@@ -73,7 +73,7 @@ Dịp lễ Tết, nhu cầu cao và chi phí vận hành thay đổi (xe chạy 
 - **Giữ tiền, giấy tờ cẩn thận** – dịp Tết bạn thường mang theo nhiều tiền mặt.
 - **Theo dõi thời tiết**: đầu năm có thể có mưa phùn, sương mù sáng sớm.
 
-![Minh họa xe di chuyển trên quốc lộ dịp cao điểm](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Đường đông dịp lễ, nên xuất phát sớm (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trên cung đường miền núi](/images/thuc-te/xe-tu-linh-duong-deo.webp "Xe dịch vụ Tú Linh trên cung đường miền núi (ảnh thực tế)")
 
 ## Đi sân bay dịp Tết
 

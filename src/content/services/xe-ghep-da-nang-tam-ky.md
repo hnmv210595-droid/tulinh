@@ -63,7 +63,7 @@ Hướng dẫn từng bước có trong bài [xe ghép Đà Nẵng Tam Kỳ – 
 
 Xe ghép phù hợp khi bạn đi một hoặc hai người và có thể linh hoạt vài phút về giờ đón. Nếu bạn đi theo nhóm, mang nhiều hành lý, có người già, trẻ nhỏ cần không gian riêng hoặc cần về gấp, hãy cân nhắc bao xe hoặc [taxi Tam Kỳ](/taxi-tam-ky/). Bài viết [nên chọn xe ghép hay taxi khi đi Đà Nẵng](/tin-tuc/nen-chon-xe-ghep-hay-taxi-di-da-nang/) sẽ giúp bạn so sánh cụ thể.
 
-![Minh họa xe dịch vụ chạy trên đường phố Tam Kỳ](/images/duong-pho-tam-ky-minh-hoa.webp "Trả khách tận nơi tại Tam Kỳ (ảnh minh họa)")
+![Xe dịch vụ Tú Linh đón khách trong khu dân cư](/images/thuc-te/xe-tu-linh-khu-dan-cu.webp "Xe dịch vụ Tú Linh đón khách trong khu dân cư (ảnh thực tế)")
 
 ## Lưu ý khi về Tam Kỳ dịp cao điểm
 

@@ -5,8 +5,8 @@ metaDescription: "So sánh xe ghép và taxi bao chuyến từ Tam Kỳ đi Đà
 keyword: "xe ghép hay taxi đi Đà Nẵng"
 category: "kinh-nghiem"
 pubDate: 2026-11-12
-image: "/images/xe-dich-vu-7-cho-minh-hoa.webp"
-imageAlt: "Minh họa so sánh xe ghép và taxi đi Đà Nẵng"
+image: "/images/thuc-te/xe-tu-linh-quang-truong.webp"
+imageAlt: "Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường"
 excerpt: "Xe ghép tiết kiệm, taxi chủ động. Vậy chuyến đi của bạn hợp với lựa chọn nào? Bảng so sánh và gợi ý theo từng tình huống."
 featured: true
 faq:
@@ -48,7 +48,7 @@ Bạn (hoặc nhóm của bạn) sử dụng riêng cả xe. Xe đón bạn và 
 | Hành lý | Hạn chế đồ cồng kềnh | Thoải mái hơn |
 | Phù hợp | 1–2 người, không gấp | Gia đình, nhóm, đi gấp |
 
-![Minh họa xe ghép chở nhiều hành khách](/images/xe-ghep-hanh-khach-minh-hoa.webp "Xe ghép: chia sẻ chi phí cùng hành khách khác (ảnh minh họa)")
+![Xe Tú Linh chạy an toàn sau cơn mưa](/images/thuc-te/xe-tu-linh-sau-con-mua.webp "Xe Tú Linh chạy an toàn sau cơn mưa (ảnh thực tế)")
 
 ## Khi nào nên chọn xe ghép?
 
@@ -69,7 +69,7 @@ Ví dụ: sinh viên ra Đà Nẵng đầu tuần, người đi làm có lịch 
 - **Đi công tác** cần sự riêng tư, có thể làm việc trên xe.
 - **Đi 3–4 người**: tổng chi phí bao xe có khi hợp lý hơn đi ghép từng người.
 
-![Minh họa taxi bao chuyến đưa khách đi công tác](/images/xe-hop-dong-cong-tac-minh-hoa.webp "Bao xe: chủ động và riêng tư (ảnh minh họa)")
+![Xe Tú Linh đưa khách đi tỉnh đến cảng Sa Kỳ, Quảng Ngãi](/images/thuc-te/xe-tu-linh-cang-sa-ky.webp "Xe Tú Linh đưa khách đi tỉnh đến cảng Sa Kỳ, Quảng Ngãi (ảnh thực tế)")
 
 ## Ba tình huống thực tế
 

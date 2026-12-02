@@ -49,7 +49,7 @@ Công thức đơn giản:
 
 Khi bạn báo giờ bay, tổng đài Tú Linh sẽ gợi ý giờ đón phù hợp để bạn không phải tự tính toán.
 
-![Minh họa xe chạy trên quốc lộ ra sân bay Đà Nẵng](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Trên đường từ Tam Kỳ ra sân bay (ảnh minh họa)")
+![Xe Tú Linh chạy an toàn sau cơn mưa](/images/thuc-te/xe-tu-linh-sau-con-mua.webp "Xe Tú Linh chạy an toàn sau cơn mưa (ảnh thực tế)")
 
 ## Đi ghép hay bao xe ra sân bay?
 

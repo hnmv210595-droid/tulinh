@@ -5,8 +5,8 @@ metaDescription: "Tìm hiểu cách xe ghép Tam Kỳ Đà Nẵng đón trả t�
 keyword: "xe ghép Tam Kỳ Đà Nẵng đón tận nơi"
 category: "xe-ghep"
 pubDate: 2026-11-03
-image: "/images/xe-ghep-hanh-khach-minh-hoa.webp"
-imageAlt: "Minh họa hành khách chờ xe ghép Tam Kỳ Đà Nẵng đón tận nơi"
+image: "/images/thuc-te/xe-tu-linh-ban-lang.webp"
+imageAlt: "Xe dịch vụ Tú Linh vào tận bản làng miền núi"
 excerpt: "Xe ghép đón tận nơi hoạt động ra sao, tài xế sắp xếp lộ trình thế nào và bạn cần chuẩn bị gì? Tất cả trong bài viết này."
 featured: true
 faq:
@@ -51,7 +51,7 @@ Trước khi đến điểm đón, tài xế sẽ gọi cho bạn để báo th�
 
 Đến Đà Nẵng, xe lần lượt trả từng hành khách theo địa chỉ đã đăng ký. Bạn xuống xe ngay tại nơi cần đến, không phải chuyển thêm phương tiện.
 
-![Minh họa xe dịch vụ đưa đón tận nhà tại Tam Kỳ](/images/xe-dua-don-tan-nha-minh-hoa.webp "Xe ghép đến tận nhà đón khách (ảnh minh họa)")
+![Xe Tú Linh đón khách tại khách sạn](/images/thuc-te/xe-tu-linh-don-khach-khach-san.webp "Xe Tú Linh đón khách tại khách sạn (ảnh thực tế)")
 
 ## Ai sẽ thấy dịch vụ này hữu ích nhất?
 
@@ -79,7 +79,7 @@ Nếu bạn mang vali lớn, xe đẩy em bé hay đồ cồng kềnh, hãy báo
 
 Tài xế sẽ gọi khi gần đến. Nếu không liên lạc được, chuyến xe có thể bị chậm cho cả những hành khách khác.
 
-![Minh họa xe di chuyển trên quốc lộ từ Tam Kỳ ra Đà Nẵng](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Hành trình khoảng 70 km giữa Tam Kỳ và Đà Nẵng (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trước tòa nhà hành chính](/images/thuc-te/xe-tu-linh-truoc-toa-nha.webp "Xe dịch vụ Tú Linh trước tòa nhà hành chính (ảnh thực tế)")
 
 ## So sánh nhanh với các hình thức khác
 

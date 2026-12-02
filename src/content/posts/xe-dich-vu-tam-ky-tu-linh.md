@@ -5,8 +5,8 @@ metaDescription: "Xe dịch vụ Tú Linh tại Tam Kỳ phục vụ thế nào?
 keyword: "xe dịch vụ Tú Linh"
 category: "taxi"
 pubDate: 2026-11-05
-image: "/images/xe-dich-vu-7-cho-minh-hoa.webp"
-imageAlt: "Minh họa xe dịch vụ Tú Linh tại Tam Kỳ"
+image: "/images/thuc-te/xe-tu-linh-duong-que.webp"
+imageAlt: "Xe dịch vụ Tú Linh trên đường quê Quảng Nam"
 excerpt: "Uy tín – An toàn – Tận tâm không chỉ là khẩu hiệu. Đây là cách Xe Dịch Vụ Tú Linh thực hiện từng chuyến xe cho khách hàng Tam Kỳ."
 faq:
   - q: "Xe Dịch Vụ Tú Linh có những dịch vụ nào?"
@@ -72,7 +72,7 @@ Tài xế hỗ trợ xếp hành lý gọn gàng, giữ đồ dễ vỡ cẩn th
 
 Mỗi góp ý của khách hàng là cơ hội để chúng tôi làm tốt hơn. Nếu có điều gì chưa hài lòng, bạn hãy gọi hotline để phản ánh.
 
-![Minh họa tài xế xe dịch vụ Tú Linh](/images/tai-xe-chuyen-nghiep-minh-hoa.webp "Tài xế lịch sự, tận tâm (ảnh minh họa)")
+![Đầu xe dịch vụ Tú Linh với biển số 92A-092.60](/images/thuc-te/xe-tu-linh-dau-xe-bien-so.webp "Đầu xe dịch vụ Tú Linh với biển số 92A-092.60 (ảnh thực tế)")
 
 ## Đội ngũ tài xế nhiều năm kinh nghiệm
 

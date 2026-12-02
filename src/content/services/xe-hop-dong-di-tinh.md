@@ -6,8 +6,8 @@ metaDescription: "Thuê xe hợp đồng Tam Kỳ đi tỉnh, công tác, việc
 keyword: "xe hợp đồng Tam Kỳ"
 serviceType: "Cho thuê xe hợp đồng có tài xế"
 summary: "Thuê nguyên xe có tài xế theo chuyến hoặc theo ngày: đi tỉnh, công tác, đám cưới, việc gia đình."
-image: "/images/xe-hop-dong-cong-tac-minh-hoa.webp"
-imageAlt: "Minh họa xe hợp đồng đưa khách đi công tác từ Tam Kỳ"
+image: "/images/thuc-te/xe-tu-linh-cong-trinh-mien-nui.webp"
+imageAlt: "Xe Tú Linh chở khách công tác đến công trình miền núi"
 order: 7
 faq:
   - q: "Xe hợp đồng khác xe ghép như thế nào?"
@@ -46,7 +46,7 @@ Xe và tài xế phục vụ bạn trong khung thời gian thỏa thuận, đi n
 
 Dành cho chuyến đi tỉnh, du lịch dài ngày. Xem thêm [xe du lịch](/xe-du-lich/).
 
-![Minh họa xe hợp đồng đón khách tại khu đô thị](/images/xe-hop-dong-cong-tac-minh-hoa.webp "Xe hợp đồng phục vụ công tác (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trước tòa nhà hành chính](/images/thuc-te/xe-tu-linh-truoc-toa-nha.webp "Xe dịch vụ Tú Linh trước tòa nhà hành chính (ảnh thực tế)")
 
 ## Những điều cần thống nhất khi thuê xe hợp đồng
 
@@ -62,7 +62,7 @@ Chi tiết xem bài [xe hợp đồng Tam Kỳ – những điều cần biết]
 
 Ngoài tuyến Đà Nẵng, chúng tôi nhận các chuyến đi tỉnh từ Tam Kỳ và khu vực Quảng Nam theo yêu cầu. Bạn chỉ cần báo điểm đến, ngày đi, số người, tổng đài sẽ kiểm tra lịch xe và báo giá. Tham khảo bài [xe dịch vụ đi tỉnh từ khu vực Quảng Nam](/tin-tuc/xe-di-tinh-tu-quang-nam/).
 
-![Minh họa xe đi tỉnh trên quốc lộ](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Xe đi tỉnh đường dài (ảnh minh họa)")
+![Xe dịch vụ Tú Linh vào tận bản làng miền núi](/images/thuc-te/xe-tu-linh-ban-lang.webp "Xe dịch vụ Tú Linh vào tận bản làng miền núi (ảnh thực tế)")
 
 ## Vì sao chọn Tú Linh?
 

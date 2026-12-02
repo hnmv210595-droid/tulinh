@@ -59,7 +59,7 @@ Bạn có thể kết hợp Hội An với biển An Bàng, Cửa Đại, làng 
 - Khu phố cổ có bán **vé tham quan** cho một số điểm di tích, bạn nên tìm hiểu trước.
 - Mặc trang phục lịch sự khi vào chùa, hội quán.
 
-![Minh họa xe chạy trên đường ven biển từ Tam Kỳ ra Hội An](/images/bien-quang-nam-minh-hoa.webp "Cung đường ven biển hướng ra Hội An (ảnh minh họa)")
+![Xe Dịch Vụ Tú Linh đưa khách đến biển Tam Thanh](/images/thuc-te/xe-tu-linh-bien-tam-thanh.webp "Xe Dịch Vụ Tú Linh đưa khách đến biển Tam Thanh (ảnh thực tế)")
 
 ## Cách đặt xe Tam Kỳ đi Hội An
 

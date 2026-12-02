@@ -55,7 +55,7 @@ Nếu bạn đi một mình, ít hành lý và giờ bay không quá sát, [xe g
 3. Nhận báo giá và giờ đón đề xuất.
 4. Tài xế liên hệ trước khi đón.
 
-![Minh họa xe dịch vụ chạy trên quốc lộ ra sân bay](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Trên đường ra sân bay Đà Nẵng (ảnh minh họa)")
+![Xe Tú Linh qua cổng chào xã Phước Năng](/images/thuc-te/xe-tu-linh-cong-chao-phuoc-nang.webp "Xe Tú Linh qua cổng chào xã Phước Năng (ảnh thực tế)")
 
 ## Lưu ý quan trọng khi đi sân bay
 

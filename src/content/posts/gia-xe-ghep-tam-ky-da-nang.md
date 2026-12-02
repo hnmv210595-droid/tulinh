@@ -5,8 +5,8 @@ metaDescription: "Giải thích các yếu tố ảnh hưởng giá xe ghép Tam
 keyword: "giá xe ghép Tam Kỳ Đà Nẵng"
 category: "xe-ghep"
 pubDate: 2026-11-10
-image: "/images/xe-dich-vu-4-cho-minh-hoa.webp"
-imageAlt: "Minh họa xe ghép Tam Kỳ Đà Nẵng và các yếu tố ảnh hưởng giá cước"
+image: "/images/thuc-te/xe-tu-linh-duong-que.webp"
+imageAlt: "Xe dịch vụ Tú Linh trên đường quê Quảng Nam"
 excerpt: "Vì sao cùng một tuyến mà mỗi chuyến có giá khác nhau? Hiểu rõ các yếu tố để đi xe ghép Tam Kỳ Đà Nẵng tiết kiệm hơn."
 featured: true
 faq:
@@ -57,7 +57,7 @@ Chuyến sáng sớm, đêm muộn, cuối tuần và đặc biệt là **dịp 
 
 Dừng chờ dọc đường, ghé thêm điểm, đón đúng một giờ cố định không thể xê dịch… đều có thể ảnh hưởng đến giá.
 
-![Minh họa xe ghép trên tuyến quốc lộ Tam Kỳ – Đà Nẵng](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Quãng đường và lộ trình ảnh hưởng đến giá (ảnh minh họa)")
+![Xe Tú Linh chạy an toàn sau cơn mưa](/images/thuc-te/xe-tu-linh-sau-con-mua.webp "Xe Tú Linh chạy an toàn sau cơn mưa (ảnh thực tế)")
 
 ## Mẹo đi xe ghép Tam Kỳ Đà Nẵng giá rẻ mà vẫn tiện
 

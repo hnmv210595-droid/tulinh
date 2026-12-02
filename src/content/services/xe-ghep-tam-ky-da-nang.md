@@ -6,8 +6,8 @@ metaDescription: "Xe ghép Tam Kỳ đi Đà Nẵng đón trả tận nơi, báo
 keyword: "xe ghép Tam Kỳ Đà Nẵng"
 serviceType: "Xe ghép liên tỉnh"
 summary: "Đi ghép cùng hành khách khác để tiết kiệm chi phí, xe đón tận nhà ở Tam Kỳ và trả tận nơi tại Đà Nẵng."
-image: "/images/xe-ghep-hanh-khach-minh-hoa.webp"
-imageAlt: "Minh họa hành khách lên xe ghép Tam Kỳ đi Đà Nẵng"
+image: "/images/thuc-te/xe-tu-linh-cong-chao-phuoc-nang.webp"
+imageAlt: "Xe Tú Linh qua cổng chào xã Phước Năng"
 order: 1
 faq:
   - q: "Xe ghép Tam Kỳ – Đà Nẵng có đón tận nhà không?"
@@ -42,7 +42,7 @@ Với tuyến Tam Kỳ – Đà Nẵng dài khoảng 70 km, xe ghép đặc bi�
 - **Người đi sân bay** có ít hành lý và không quá gấp về giờ (với chuyến bay sát giờ, bạn nên chọn [xe đưa đón sân bay Đà Nẵng](/xe-san-bay-da-nang/) bao chuyến).
 - **Người lớn tuổi** không tiện di chuyển ra bến xe.
 
-![Minh họa xe dịch vụ 7 chỗ chạy trên quốc lộ hướng ra Đà Nẵng](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Xe ghép di chuyển trên tuyến Tam Kỳ – Đà Nẵng (ảnh minh họa)")
+![Đầu xe dịch vụ Tú Linh với biển số 92A-092.60](/images/thuc-te/xe-tu-linh-dau-xe-bien-so.webp "Đầu xe dịch vụ Tú Linh với biển số 92A-092.60 (ảnh thực tế)")
 
 ## Ưu điểm khi đi xe ghép cùng Tú Linh
 

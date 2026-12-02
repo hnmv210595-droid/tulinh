@@ -5,8 +5,8 @@ metaDescription: "Giải đáp 15 câu hỏi thường gặp khi đặt xe ghép
 keyword: "câu hỏi xe ghép Tam Kỳ Đà Nẵng"
 category: "xe-ghep"
 pubDate: 2026-12-01
-image: "/images/xe-ghep-hanh-khach-minh-hoa.webp"
-imageAlt: "Minh họa hành khách tìm hiểu dịch vụ xe ghép Tam Kỳ Đà Nẵng"
+image: "/images/thuc-te/xe-tu-linh-quang-truong.webp"
+imageAlt: "Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường"
 excerpt: "Tổng hợp 15 câu hỏi khách hàng hay hỏi nhất về xe ghép Tam Kỳ – Đà Nẵng, kèm câu trả lời ngắn gọn, dễ hiểu."
 faq:
   - q: "Đặt xe ghép Tam Kỳ Đà Nẵng ở đâu?"
@@ -58,7 +58,7 @@ Vì xe đón nhiều hành khách nên giờ đón có thể xê dịch vài ph�
 
 Tuyến Tam Kỳ – Đà Nẵng không quá dài nên thường đi liên tục. Nếu bạn cần dừng vì lý do sức khỏe, hãy báo tài xế.
 
-![Minh họa xe ghép chạy trên quốc lộ](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Hành trình khoảng 70 km giữa Tam Kỳ và Đà Nẵng (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trên đường quê Quảng Nam](/images/thuc-te/xe-tu-linh-duong-que.webp "Xe dịch vụ Tú Linh trên đường quê Quảng Nam (ảnh thực tế)")
 
 ## Nhóm câu hỏi về giá và thanh toán
 
@@ -88,7 +88,7 @@ Vì đi chung với hành khách khác, bạn cần hỏi trước khi đặt xe
 
 Hãy đề nghị chỗ ngồi phía trước khi đặt xe. Tổng đài và tài xế sẽ cố gắng sắp xếp khi điều kiện cho phép.
 
-![Minh họa hành khách đi xe ghép](/images/xe-ghep-hanh-khach-minh-hoa.webp "Đi chung chuyến, chia sẻ chi phí (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trên cung đường miền núi](/images/thuc-te/xe-tu-linh-duong-deo.webp "Xe dịch vụ Tú Linh trên cung đường miền núi (ảnh thực tế)")
 
 ## Nhóm câu hỏi về thay đổi và an toàn
 

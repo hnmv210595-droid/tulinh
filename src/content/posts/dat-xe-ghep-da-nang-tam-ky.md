@@ -74,7 +74,7 @@ Hãy báo số hiệu chuyến bay và giờ hạ cánh dự kiến. Nếu chuy�
 
 Nhu cầu tăng rất cao, bạn nên đặt trước nhiều ngày. Đọc thêm [đặt xe Tam Kỳ Đà Nẵng dịp lễ Tết](/tin-tuc/dat-xe-tam-ky-da-nang-dip-le-tet/).
 
-![Minh họa đường phố Tam Kỳ nơi xe ghép trả khách](/images/duong-pho-tam-ky-minh-hoa.webp "Xe trả khách tận nơi tại Tam Kỳ (ảnh minh họa)")
+![Xe dịch vụ Tú Linh đón khách trong khu dân cư](/images/thuc-te/xe-tu-linh-khu-dan-cu.webp "Xe dịch vụ Tú Linh đón khách trong khu dân cư (ảnh thực tế)")
 
 ## Những lỗi thường gặp khi đặt xe và cách tránh
 

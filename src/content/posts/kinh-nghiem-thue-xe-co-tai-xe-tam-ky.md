@@ -5,8 +5,8 @@ metaDescription: "Kinh nghiệm thuê xe có tài xế tại Tam Kỳ: chọn đ
 keyword: "thuê xe có tài xế Tam Kỳ"
 category: "thue-xe"
 pubDate: 2026-11-25
-image: "/images/tai-xe-chuyen-nghiep-minh-hoa.webp"
-imageAlt: "Minh họa tài xế và xe cho thuê tại Tam Kỳ"
+image: "/images/thuc-te/xe-tu-linh-dau-xe-bien-so.webp"
+imageAlt: "Đầu xe dịch vụ Tú Linh với biển số 92A-092.60"
 excerpt: "Lần đầu thuê xe có tài xế? Những kinh nghiệm giúp bạn chọn đúng đơn vị, hỏi đúng câu và có chuyến đi như ý."
 faq:
   - q: "Thuê xe có tài xế khác gì thuê xe tự lái?"
@@ -88,7 +88,7 @@ Lịch trình càng rõ, báo giá càng chính xác:
 - **Thúc giục tài xế chạy nhanh** – vừa nguy hiểm, vừa không cần thiết nếu xuất phát sớm.
 - **Để quên đồ** trên xe – hãy kiểm tra trước khi xuống.
 
-![Minh họa xe di chuyển an toàn trên quốc lộ](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "An toàn quan trọng hơn tốc độ (ảnh minh họa)")
+![Xe dịch vụ Tú Linh vào tận bản làng miền núi](/images/thuc-te/xe-tu-linh-ban-lang.webp "Xe dịch vụ Tú Linh vào tận bản làng miền núi (ảnh thực tế)")
 
 ## 7. Lưu lại thông tin
 

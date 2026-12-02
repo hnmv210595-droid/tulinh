@@ -6,8 +6,8 @@ metaDescription: "Đặt xe dịch vụ Tam Kỳ: đưa đón tận nơi, đi Đ
 keyword: "xe dịch vụ Tam Kỳ"
 serviceType: "Xe dịch vụ chở khách"
 summary: "Xe con có tài xế phục vụ mọi nhu cầu đi lại từ Tam Kỳ: đi Đà Nẵng, sân bay, bệnh viện, công tác, việc gia đình."
-image: "/images/xe-dich-vu-7-cho-minh-hoa.webp"
-imageAlt: "Minh họa xe dịch vụ 7 chỗ tại Tam Kỳ"
+image: "/images/thuc-te/xe-tu-linh-duong-deo.webp"
+imageAlt: "Xe dịch vụ Tú Linh trên cung đường miền núi"
 order: 3
 faq:
   - q: "Xe dịch vụ Tam Kỳ khác gì taxi?"
@@ -49,7 +49,7 @@ Tài xế liên hệ trước khi đến và đón bạn ngay tại nhà, cơ qu
 
 Bạn biết rõ chi phí trước khi đi. Tổng đài sẽ báo giá dựa trên lộ trình, thời gian và hình thức đi.
 
-![Minh họa tài xế xe dịch vụ Tam Kỳ đứng cạnh xe](/images/tai-xe-chuyen-nghiep-minh-hoa.webp "Tài xế lịch sự, thạo đường (ảnh minh họa)")
+![Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam](/images/thuc-te/xe-tu-linh-mat-truoc-nui.webp "Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam (ảnh thực tế)")
 
 ## Đặt xe dịch vụ Tam Kỳ như thế nào?
 
@@ -66,7 +66,7 @@ Xem chi tiết tại [hướng dẫn đặt xe dịch vụ Tú Linh](/tin-tuc/hu
 
 Tùy số người và hành lý, tổng đài sẽ tư vấn loại xe phù hợp với chuyến đi. Khi gọi đặt xe, bạn hãy cho biết chính xác số người lớn, trẻ em và lượng hành lý để được bố trí đúng xe, tránh chật chội.
 
-![Minh họa xe đưa đón tận nhà tại Tam Kỳ](/images/xe-dua-don-tan-nha-minh-hoa.webp "Xe đến tận nhà đón khách (ảnh minh họa)")
+![Xe Tú Linh đón khách tại thôn miền núi](/images/thuc-te/xe-tu-linh-thon-mien-nui.webp "Xe Tú Linh đón khách tại thôn miền núi (ảnh thực tế)")
 
 ## Câu chuyện của sự tiện lợi
 

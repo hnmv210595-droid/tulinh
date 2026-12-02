@@ -5,8 +5,8 @@ metaDescription: "Sinh viên đi lại Tam Kỳ – Đà Nẵng: vì sao nên ch
 keyword: "xe ghép sinh viên Tam Kỳ Đà Nẵng"
 category: "xe-ghep"
 pubDate: 2026-11-26
-image: "/images/xe-ghep-hanh-khach-minh-hoa.webp"
-imageAlt: "Minh họa sinh viên đi xe ghép Tam Kỳ Đà Nẵng"
+image: "/images/thuc-te/xe-tu-linh-cong-di-tich.webp"
+imageAlt: "Xe dịch vụ Tú Linh trước cổng khu di tích"
 excerpt: "Về quê cuối tuần, lên trường đầu tuần: kinh nghiệm đi xe ghép Tam Kỳ – Đà Nẵng tiết kiệm và an toàn cho sinh viên."
 faq:
   - q: "Sinh viên có được ưu đãi khi đi xe ghép không?"
@@ -53,7 +53,7 @@ Nếu nhà trọ ở trong hẻm sâu, hẹn ra đầu hẻm hoặc cổng ký t
 
 Tìm hiểu thêm về cách tính giá: [giá xe ghép Tam Kỳ Đà Nẵng phụ thuộc vào những yếu tố nào](/tin-tuc/gia-xe-ghep-tam-ky-da-nang/).
 
-![Minh họa nhóm hành khách trẻ đi xe ghép](/images/xe-ghep-hanh-khach-minh-hoa.webp "Rủ bạn cùng đi để tiết kiệm (ảnh minh họa)")
+![Đầu xe dịch vụ Tú Linh với biển số 92A-092.60](/images/thuc-te/xe-tu-linh-dau-xe-bien-so.webp "Đầu xe dịch vụ Tú Linh với biển số 92A-092.60 (ảnh thực tế)")
 
 ## Đầu năm học và cuối năm học
 
@@ -74,7 +74,7 @@ Lượng sinh viên về quê tăng vọt vào dịp nghỉ lễ, nghỉ Tết. 
 - **Giữ đồ có giá trị bên người**: điện thoại, laptop, ví.
 - **Kiểm tra lại chỗ ngồi** trước khi xuống xe.
 
-![Minh họa xe chạy trên tuyến Tam Kỳ – Đà Nẵng](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Về quê cuối tuần an toàn (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trên đường làng](/images/thuc-te/xe-tu-linh-duong-lang.webp "Xe dịch vụ Tú Linh trên đường làng (ảnh thực tế)")
 
 ## Phép lịch sự trên xe ghép
 

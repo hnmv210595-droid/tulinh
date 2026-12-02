@@ -5,8 +5,8 @@ metaDescription: "Những điều cần biết khi thuê xe hợp đồng Tam K�
 keyword: "xe hợp đồng Tam Kỳ cần biết"
 category: "thue-xe"
 pubDate: 2026-11-23
-image: "/images/xe-hop-dong-cong-tac-minh-hoa.webp"
-imageAlt: "Minh họa xe hợp đồng Tam Kỳ đón khách"
+image: "/images/thuc-te/xe-hoa-tu-linh.webp"
+imageAlt: "Xe Tú Linh trang trí hoa phục vụ đám cưới"
 excerpt: "Trước khi thuê xe hợp đồng, bạn cần thống nhất những gì để tránh hiểu nhầm và phát sinh chi phí? Danh sách kiểm tra đầy đủ."
 faq:
   - q: "Xe hợp đồng có cần ký giấy tờ không?"
@@ -42,7 +42,7 @@ relatedPosts:
 - **Doanh nghiệp** đưa đón đối tác, nhân viên.
 - **Du lịch** gia đình, nhóm bạn.
 
-![Minh họa xe hợp đồng phục vụ công tác](/images/xe-hop-dong-cong-tac-minh-hoa.webp "Xe hợp đồng đưa đón khách (ảnh minh họa)")
+![Xe Tú Linh đưa khách đi tỉnh đến cảng Sa Kỳ, Quảng Ngãi](/images/thuc-te/xe-tu-linh-cang-sa-ky.webp "Xe Tú Linh đưa khách đi tỉnh đến cảng Sa Kỳ, Quảng Ngãi (ảnh thực tế)")
 
 ## Danh sách 8 điều cần thống nhất
 
@@ -82,7 +82,7 @@ Tên và số điện thoại người phụ trách đoàn để tài xế trao 
 
 Với chuyến đi đơn giản trong ngày, xác nhận qua điện thoại là đủ. Với chuyến lớn, nhiều ngày hoặc cho doanh nghiệp, bạn có thể đề nghị lập **văn bản thỏa thuận** ghi rõ các điều trên để hai bên cùng thuận tiện theo dõi.
 
-![Minh họa xe đi tỉnh đường dài](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Xe hợp đồng đi tỉnh (ảnh minh họa)")
+![Xe Tú Linh đón khách tại thôn miền núi](/images/thuc-te/xe-tu-linh-thon-mien-nui.webp "Xe Tú Linh đón khách tại thôn miền núi (ảnh thực tế)")
 
 ## Quyền lợi và trách nhiệm của hành khách
 

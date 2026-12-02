@@ -5,8 +5,8 @@ metaDescription: "8 tiêu chí chọn taxi, xe dịch vụ uy tín tại Tam K�
 keyword: "taxi uy tín Tam Kỳ"
 category: "taxi"
 pubDate: 2026-11-30
-image: "/images/xe-dich-vu-4-cho-minh-hoa.webp"
-imageAlt: "Minh họa xe taxi uy tín tại Tam Kỳ"
+image: "/images/thuc-te/xe-tu-linh-sau-con-mua.webp"
+imageAlt: "Xe Tú Linh chạy an toàn sau cơn mưa"
 excerpt: "Làm sao biết một hãng taxi, xe dịch vụ có đáng tin hay không? 8 tiêu chí đơn giản giúp bạn lựa chọn đúng."
 faq:
   - q: "Dấu hiệu nào cho thấy một số taxi không đáng tin?"
@@ -38,7 +38,7 @@ Bạn nên được báo giá **trước khi đi**, đặc biệt với chuyến
 
 Tài xế gọi trước khi đến, đến đúng giờ hẹn, thông báo ngay nếu có sự cố trên đường. Sự đúng giờ thể hiện tôn trọng khách hàng.
 
-![Minh họa tài xế chuyên nghiệp](/images/tai-xe-chuyen-nghiep-minh-hoa.webp "Tài xế chuyên nghiệp, đúng giờ (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trên cung đường miền núi](/images/thuc-te/xe-tu-linh-duong-deo.webp "Xe dịch vụ Tú Linh trên cung đường miền núi (ảnh thực tế)")
 
 ## 4. Tài xế có kinh nghiệm, lái xe an toàn
 

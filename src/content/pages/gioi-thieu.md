@@ -2,8 +2,8 @@
 title: "Giới thiệu Xe Dịch Vụ Tú Linh"
 metaTitle: "Giới thiệu Xe Dịch Vụ Tú Linh – Uy tín, An toàn, Tận tâm"
 metaDescription: "Xe Dịch Vụ Tú Linh cung cấp xe ghép, taxi, xe đưa đón sân bay, xe hợp đồng tại Tam Kỳ, Đà Nẵng, Quảng Nam. Hotline 0367.016.234 – 0915.442.932."
-image: "/images/xe-dich-vu-4-cho-minh-hoa.webp"
-imageAlt: "Minh họa xe dịch vụ Tú Linh trên đường Tam Kỳ – Đà Nẵng"
+image: "/images/thuc-te/xe-tu-linh-quang-truong.webp"
+imageAlt: "Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường"
 ---
 
 **Xe Dịch Vụ Tú Linh** là thương hiệu vận chuyển hành khách tại Tam Kỳ, phục vụ các tuyến đi Đà Nẵng và khu vực Quảng Nam. Chúng tôi mang đến cho khách hàng những chuyến đi thuận tiện: đặt xe nhanh qua điện thoại, đón trả tận nơi và báo giá rõ ràng trước khi khởi hành.
@@ -31,7 +31,7 @@ Từ việc hỗ trợ xếp hành lý, giúp người lớn tuổi lên xuống
 - [Xe hợp đồng, xe đi tỉnh](/xe-hop-dong-di-tinh/)
 - [Xe du lịch](/xe-du-lich/)
 
-![Minh họa tài xế chuyên nghiệp của Xe Dịch Vụ Tú Linh](/images/tai-xe-chuyen-nghiep-minh-hoa.webp "Tài xế phục vụ tận tâm (ảnh minh họa)")
+![Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam](/images/thuc-te/xe-tu-linh-mat-truoc-nui.webp "Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam (ảnh thực tế)")
 
 ## Đội ngũ tài xế
 
@@ -54,4 +54,4 @@ Tam Kỳ, Đà Nẵng, Núi Thành, Phú Ninh, Thăng Bình, Hội An, Chu Lai v
 
 Hotline: **0367.016.234** – **0915.442.932**. Xem thêm trang [liên hệ](/lien-he/) hoặc [câu hỏi thường gặp](/cau-hoi-thuong-gap/).
 
-*Hình ảnh trên website hiện là ảnh minh họa. Hình ảnh thực tế của đội xe sẽ được cập nhật.*
+*Các ảnh xe trên website là ảnh thực tế của Xe Dịch Vụ Tú Linh, trừ những ảnh có ghi chú “minh họa”.*

@@ -5,8 +5,8 @@ metaDescription: "Đặt xe Tam Kỳ đi Núi Thành đón tận nơi: đi làm 
 keyword: "xe Tam Kỳ đi Núi Thành"
 category: "tuyen-xe"
 pubDate: 2026-11-18
-image: "/images/xe-di-chuyen-tren-duong-quoc-lo.webp"
-imageAlt: "Minh họa xe dịch vụ trên quốc lộ từ Tam Kỳ đi Núi Thành"
+image: "/images/thuc-te/xe-tu-linh-quang-truong.webp"
+imageAlt: "Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường"
 excerpt: "Tuyến Tam Kỳ – Núi Thành phục vụ người đi làm, đi bệnh viện và về quê. Cách đặt xe và các hình thức phù hợp."
 faq:
   - q: "Từ Tam Kỳ đi Núi Thành bao xa?"
@@ -38,7 +38,7 @@ Núi Thành nằm ở phía nam Tam Kỳ, là nơi có khu kinh tế, các khu c
 
 Từ trung tâm Tam Kỳ đến Núi Thành khoảng **30 km**, chủ yếu theo quốc lộ 1. Thời gian di chuyển phụ thuộc điểm đón, điểm đến cụ thể và tình hình giao thông. Lưu ý đoạn quốc lộ có nhiều xe tải, xe container ra vào khu công nghiệp vào giờ cao điểm.
 
-![Minh họa xe trên quốc lộ đi Núi Thành](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Tuyến quốc lộ Tam Kỳ – Núi Thành (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trên đường quê Quảng Nam](/images/thuc-te/xe-tu-linh-duong-que.webp "Xe dịch vụ Tú Linh trên đường quê Quảng Nam (ảnh thực tế)")
 
 ## Các hình thức đặt xe phù hợp
 

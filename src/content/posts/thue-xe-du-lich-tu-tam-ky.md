@@ -5,8 +5,8 @@ metaDescription: "Kinh nghiệm thuê xe có tài xế đi du lịch từ Tam K�
 keyword: "thuê xe đi du lịch từ Tam Kỳ"
 category: "thue-xe"
 pubDate: 2026-11-22
-image: "/images/xe-du-lich-gia-dinh-minh-hoa.webp"
-imageAlt: "Minh họa gia đình thuê xe du lịch từ Tam Kỳ đi biển"
+image: "/images/thuc-te/xe-tu-linh-xa-tra-leng.webp"
+imageAlt: "Xe Tú Linh trên hành trình đến xã Trà Leng"
 excerpt: "Gợi ý lịch trình và kinh nghiệm thuê xe có tài xế cho chuyến du lịch gia đình, nhóm bạn xuất phát từ Tam Kỳ."
 faq:
   - q: "Thuê xe du lịch cần báo những gì?"
@@ -72,7 +72,7 @@ Nếu muốn đi xa hơn, bạn có thể kết hợp các điểm ở tỉnh l�
 - **Kiểm tra thời tiết** trước ngày đi, nhất là mùa mưa bão cuối năm.
 - **Lưu số tài xế** và thống nhất điểm đón sau mỗi điểm tham quan.
 
-![Minh họa xe du lịch trên đường ven biển](/images/bien-quang-nam-minh-hoa.webp "Hành trình dọc biển miền Trung (ảnh minh họa)")
+![Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam](/images/thuc-te/xe-tu-linh-mat-truoc-nui.webp "Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam (ảnh thực tế)")
 
 ## Ước lượng chi phí thế nào?
 

@@ -5,8 +5,8 @@ metaDescription: "Hướng dẫn gọi taxi đưa đón khách trong khu vực Q
 keyword: "taxi khu vực Quảng Nam đưa đón khách"
 category: "taxi"
 pubDate: 2026-11-07
-image: "/images/bien-quang-nam-minh-hoa.webp"
-imageAlt: "Minh họa taxi chạy trên đường ven biển khu vực Quảng Nam"
+image: "/images/thuc-te/xe-tu-linh-bien-tam-thanh.webp"
+imageAlt: "Xe Dịch Vụ Tú Linh đưa khách đến biển Tam Thanh"
 excerpt: "Đi lại giữa Tam Kỳ và các địa phương trong khu vực Quảng Nam bằng taxi: tuyến phổ biến, cách đặt và lưu ý khi đón ở thôn, xã."
 faq:
   - q: "Taxi có vào đón ở thôn, xã xa trung tâm không?"
@@ -70,7 +70,7 @@ Nếu bạn cần tài xế chờ để đưa về, hãy báo ngay khi đặt. T
 
 Chuyến đi trước 6 giờ sáng cần được sắp xếp từ tối hôm trước để tài xế chủ động thời gian.
 
-![Minh họa xe chạy trên quốc lộ trong khu vực](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Chuyến taxi liên huyện (ảnh minh họa)")
+![Xe Tú Linh qua cổng chào xã Phước Năng](/images/thuc-te/xe-tu-linh-cong-chao-phuoc-nang.webp "Xe Tú Linh qua cổng chào xã Phước Năng (ảnh thực tế)")
 
 ## Ưu điểm khi đi taxi với tài xế địa phương
 

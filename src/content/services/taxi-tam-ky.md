@@ -6,8 +6,8 @@ metaDescription: "Taxi Tam Kỳ đón nhanh trong thành phố và đi các huy�
 keyword: "taxi Tam Kỳ"
 serviceType: "Taxi"
 summary: "Gọi taxi tại Tam Kỳ cho các chuyến trong thành phố, đi các huyện lân cận, ra Đà Nẵng hoặc sân bay."
-image: "/images/xe-dich-vu-4-cho-minh-hoa.webp"
-imageAlt: "Minh họa xe taxi 4 chỗ màu đỏ tại Tam Kỳ"
+image: "/images/thuc-te/xe-tu-linh-dau-xe-bien-so.webp"
+imageAlt: "Đầu xe dịch vụ Tú Linh với biển số 92A-092.60"
 order: 4
 faq:
   - q: "Số điện thoại taxi Tam Kỳ của Tú Linh là gì?"
@@ -47,7 +47,7 @@ Trước mỗi chuyến, bạn có thể hỏi giá để biết chi phí. Với
 
 Tài xế quen thuộc đường phố Tam Kỳ và các tuyến trong khu vực Quảng Nam, giúp bạn đến nơi nhanh và an toàn.
 
-![Minh họa taxi chạy trên đường phố Tam Kỳ](/images/duong-pho-tam-ky-minh-hoa.webp "Taxi di chuyển trong thành phố Tam Kỳ (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trên đường làng](/images/thuc-te/xe-tu-linh-duong-lang.webp "Xe dịch vụ Tú Linh trên đường làng (ảnh thực tế)")
 
 ## Bảng so sánh nhanh: taxi, xe ghép và xe dịch vụ
 

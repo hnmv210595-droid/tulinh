@@ -29,8 +29,11 @@ const tail = [
 <header class="site-header">
   <div class="container">
     <a class="brand" href="/" aria-label={`${site.brand} – Trang chủ`}>
-      <img src={site.logo} alt={`Logo ${site.brand}`} width="48" height="48" />
-      <span class="brand-text"><strong>XE DỊCH VỤ <span>TÚ LINH</span></strong><small>{site.slogan}</small></span>
+      <picture>
+        <source type="image/webp" srcset="/logo-tu-linh.webp 1x, /logo-tu-linh@2x.webp 2x" />
+        <img src={site.logo} alt={`Logo ${site.brand}`} width="168" height="112" class="brand-logo" />
+      </picture>
+      <span class="brand-text"><strong class="visually-hidden">{site.brandUpper}</strong><small>{site.slogan}</small></span>
     </a>
     <nav class="nav" aria-label="Menu chính">
       <ul>

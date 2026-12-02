@@ -5,8 +5,8 @@ metaDescription: "Thuê xe dịch vụ đi công tác từ Tam Kỳ: theo chuy�
 keyword: "thuê xe đi công tác từ Tam Kỳ"
 category: "thue-xe"
 pubDate: 2026-11-16
-image: "/images/xe-hop-dong-cong-tac-minh-hoa.webp"
-imageAlt: "Minh họa xe dịch vụ đưa khách đi công tác từ Tam Kỳ"
+image: "/images/thuc-te/xe-tu-linh-cong-trinh-mien-nui.webp"
+imageAlt: "Xe Tú Linh chở khách công tác đến công trình miền núi"
 excerpt: "Đi công tác bằng xe có tài xế giúp bạn tiết kiệm sức lực, làm việc trên đường và đến cuộc hẹn đúng giờ."
 faq:
   - q: "Thuê xe đi công tác nên chọn theo chuyến hay theo ngày?"
@@ -44,7 +44,7 @@ Sau buổi tiệc tiếp khách, bạn không phải tự lái xe về. Đây l�
 
 Chi phí được thống nhất trước, dễ dàng cho việc quyết toán công tác phí.
 
-![Minh họa xe dịch vụ đón khách công tác tại khu văn phòng](/images/xe-hop-dong-cong-tac-minh-hoa.webp "Xe đón khách công tác (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trước tòa nhà hành chính](/images/thuc-te/xe-tu-linh-truoc-toa-nha.webp "Xe dịch vụ Tú Linh trước tòa nhà hành chính (ảnh thực tế)")
 
 ## Thuê theo chuyến hay theo ngày?
 
@@ -73,7 +73,7 @@ Mẹo: nên dự phòng thời gian giữa các cuộc hẹn, vì họp hành th
 - **Tam Kỳ – sân bay**: đón tiễn đối tác, đi công tác xa.
 - **Tam Kỳ – các tỉnh lân cận**: xem [xe dịch vụ đi tỉnh từ khu vực Quảng Nam](/tin-tuc/xe-di-tinh-tu-quang-nam/).
 
-![Minh họa xe dịch vụ trên quốc lộ đi công tác](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Hành trình công tác liên tỉnh (ảnh minh họa)")
+![Xe Tú Linh tại thôn Trà Cang, xã Trà Tập](/images/thuc-te/xe-tu-linh-tra-cang-tra-tap.webp "Xe Tú Linh tại thôn Trà Cang, xã Trà Tập (ảnh thực tế)")
 
 ## Lưu ý cho doanh nghiệp
 

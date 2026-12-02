@@ -5,8 +5,8 @@ metaDescription: "Thuê xe dịch vụ đi tỉnh từ Tam Kỳ và khu vực Qu
 keyword: "xe đi tỉnh từ Tam Kỳ"
 category: "thue-xe"
 pubDate: 2026-11-24
-image: "/images/xe-di-chuyen-tren-duong-quoc-lo.webp"
-imageAlt: "Minh họa xe dịch vụ đi tỉnh trên quốc lộ từ Quảng Nam"
+image: "/images/thuc-te/xe-tu-linh-duong-dat-do.webp"
+imageAlt: "Xe Tú Linh trên đường đất đỏ miền núi"
 excerpt: "Đi tỉnh bằng xe riêng có tài xế: phù hợp khi nào, lên lịch trình ra sao và cần chuẩn bị gì cho chuyến đường dài."
 faq:
   - q: "Xe dịch vụ Tú Linh có đi tỉnh xa không?"
@@ -48,7 +48,7 @@ Chuyến đường dài cần tính thêm thời gian dừng nghỉ, ăn uống.
 
 Nếu muốn ghé thăm người thân, tham quan hay ăn đặc sản dọc đường, hãy báo trước để được tính vào lịch trình.
 
-![Minh họa xe chạy đường dài qua vùng núi](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Hành trình đi tỉnh đường dài (ảnh minh họa)")
+![Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam](/images/thuc-te/xe-tu-linh-mat-truoc-nui.webp "Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam (ảnh thực tế)")
 
 ## Chuẩn bị cho chuyến đường dài
 
@@ -75,7 +75,7 @@ Nếu muốn ghé thăm người thân, tham quan hay ăn đặc sản dọc đ�
 
 Xem chi tiết trong bài [xe hợp đồng Tam Kỳ – những điều cần biết](/tin-tuc/xe-hop-dong-tam-ky-nhung-dieu-can-biet/).
 
-![Minh họa xe hợp đồng đi tỉnh](/images/xe-hop-dong-cong-tac-minh-hoa.webp "Xe hợp đồng phục vụ chuyến đi tỉnh (ảnh minh họa)")
+![Xe Tú Linh đón khách trước cổng cơ quan](/images/thuc-te/xe-tu-linh-truoc-co-quan.webp "Xe Tú Linh đón khách trước cổng cơ quan (ảnh thực tế)")
 
 ## An toàn trên chuyến đường dài
 

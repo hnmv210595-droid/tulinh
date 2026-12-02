@@ -63,7 +63,7 @@ Gọi **0367.016.234** hoặc **0915.442.932** ngay khi có vé, đặc biệt v
 
 Bạn báo số hiệu chuyến bay và giờ hạ cánh. Sau khi hạ cánh, tài xế sẽ liên hệ để hẹn điểm đón. Nếu chuyến bay đổi giờ, hãy gọi ngay để cập nhật.
 
-![Minh họa xe chạy trên quốc lộ hướng Chu Lai](/images/xe-di-chuyen-tren-duong-quoc-lo.webp "Trên đường đến sân bay Chu Lai (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trên cung đường miền núi](/images/thuc-te/xe-tu-linh-duong-deo.webp "Xe dịch vụ Tú Linh trên cung đường miền núi (ảnh thực tế)")
 
 ## Lưu ý khi bay từ sân bay Chu Lai
 

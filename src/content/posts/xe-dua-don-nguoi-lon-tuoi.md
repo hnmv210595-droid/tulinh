@@ -5,8 +5,8 @@ metaDescription: "Đặt xe đưa đón ông bà, cha mẹ lớn tuổi tại Ta
 keyword: "xe đưa đón người lớn tuổi Tam Kỳ"
 category: "kinh-nghiem"
 pubDate: 2026-11-21
-image: "/images/xe-dua-don-tan-nha-minh-hoa.webp"
-imageAlt: "Minh họa tài xế hỗ trợ người lớn tuổi lên xe dịch vụ"
+image: "/images/thuc-te/xe-tu-linh-thon-mien-nui.webp"
+imageAlt: "Xe Tú Linh đón khách tại thôn miền núi"
 excerpt: "Ông bà, cha mẹ cần đi khám bệnh, thăm con cháu hay đi sân bay? Cách đặt xe và chuẩn bị để người lớn tuổi đi lại an toàn, dễ chịu."
 faq:
   - q: "Tôi có thể đặt xe cho cha mẹ khi tôi không đi cùng không?"
@@ -51,7 +51,7 @@ Con cái đi làm xa, ông bà ở quê cần đi khám bệnh, lên thăm cháu
 
 Những chuyến đi ngắn trong khu vực.
 
-![Minh họa xe dừng trước nhà đón người lớn tuổi](/images/xe-dua-don-tan-nha-minh-hoa.webp "Xe đến tận nhà đón ông bà (ảnh minh họa)")
+![Xe dịch vụ Tú Linh đỗ trước nhà khách hàng](/images/thuc-te/xe-tu-linh-truoc-nha-dan.webp "Xe dịch vụ Tú Linh đỗ trước nhà khách hàng (ảnh thực tế)")
 
 ## Chọn hình thức đi phù hợp
 

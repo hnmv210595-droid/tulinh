@@ -47,7 +47,7 @@ Khi cần xe gấp, bạn sẽ không có thời gian tìm kiếm trên mạng. 
 
 Tạo liên hệ mới với tên “Taxi Tam Kỳ Tú Linh”, thêm cả hai số vào cùng một liên hệ. Với cha mẹ lớn tuổi, bạn có thể đặt liên hệ này vào mục yêu thích hoặc gọi nhanh.
 
-![Minh họa taxi Tam Kỳ chạy trong thành phố](/images/duong-pho-tam-ky-minh-hoa.webp "Taxi di chuyển trong thành phố Tam Kỳ (ảnh minh họa)")
+![Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường](/images/thuc-te/xe-tu-linh-quang-truong.webp "Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường (ảnh thực tế)")
 
 ## Gọi taxi Tam Kỳ: nói gì để có xe nhanh nhất?
 
@@ -74,7 +74,7 @@ Bạn cần đi ngay hay hẹn giờ? Với chuyến sáng sớm hoặc đêm mu
 - Đi **đám cưới, sự kiện** cần đến đúng giờ.
 - Đi vào **dịp lễ Tết**, khi nhu cầu đi lại tăng cao.
 
-![Minh họa xe taxi 4 chỗ](/images/xe-dich-vu-4-cho-minh-hoa.webp "Taxi phục vụ khách tại Tam Kỳ (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trên cung đường miền núi](/images/thuc-te/xe-tu-linh-duong-deo.webp "Xe dịch vụ Tú Linh trên cung đường miền núi (ảnh thực tế)")
 
 ## Taxi Tú Linh phục vụ những chuyến nào?
 

@@ -77,7 +77,7 @@ Khi bạn đồng ý, chuyến đi được xác nhận. Hãy ghi nhớ thời g
 
 Trước giờ đón, tài xế gọi cho bạn. Chuẩn bị sẵn hành lý, ra điểm hẹn đúng giờ. Khi lên xe, hãy thắt dây an toàn và tận hưởng chuyến đi.
 
-![Minh họa xe đến đón khách tận nhà](/images/xe-dua-don-tan-nha-minh-hoa.webp "Tài xế đón khách tận nhà (ảnh minh họa)")
+![Xe dịch vụ Tú Linh đỗ trước nhà khách hàng](/images/thuc-te/xe-tu-linh-truoc-nha-dan.webp "Xe dịch vụ Tú Linh đỗ trước nhà khách hàng (ảnh thực tế)")
 
 ## Đổi hoặc hủy chuyến
 

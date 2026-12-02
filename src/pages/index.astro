@@ -29,10 +29,14 @@ const routes = [
 ];
 
 const gallery = [
-  { src: '/images/xe-dich-vu-4-cho-minh-hoa.webp', alt: 'Minh họa xe dịch vụ 4 chỗ màu đỏ chạy trên đường lúc hoàng hôn' },
-  { src: '/images/xe-dich-vu-7-cho-minh-hoa.webp', alt: 'Minh họa xe dịch vụ 7 chỗ màu trắng trên đường ven biển Quảng Nam' },
-  { src: '/images/xe-don-khach-san-bay-da-nang-minh-hoa.webp', alt: 'Minh họa xe đón khách tại sân bay Đà Nẵng' },
-  { src: '/images/noi-that-xe-sach-se-minh-hoa.webp', alt: 'Minh họa nội thất xe dịch vụ sạch sẽ, ghế ngồi rộng rãi' },
+  { src: '/images/thuc-te/xe-tu-linh-bien-tam-thanh.webp', alt: 'Xe Dịch Vụ Tú Linh đưa khách đến biển Tam Thanh' },
+  { src: '/images/thuc-te/xe-tu-linh-mat-truoc-nui.webp', alt: 'Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam' },
+  { src: '/images/thuc-te/xe-tu-linh-cang-sa-ky.webp', alt: 'Xe Tú Linh đưa khách đi tỉnh đến cảng Sa Kỳ, Quảng Ngãi' },
+  { src: '/images/thuc-te/xe-tu-linh-di-tich-khu-v.webp', alt: 'Xe Tú Linh đưa khách tham quan khu di tích căn cứ cách mạng' },
+  { src: '/images/thuc-te/xe-tu-linh-tra-cang-tra-tap.webp', alt: 'Xe Tú Linh tại thôn Trà Cang, xã Trà Tập' },
+  { src: '/images/thuc-te/xe-tu-linh-don-khach-khach-san.webp', alt: 'Xe Tú Linh đón khách tại khách sạn' },
+  { src: '/images/thuc-te/xe-tu-linh-xa-tra-leng.webp', alt: 'Xe Tú Linh trên hành trình đến xã Trà Leng' },
+  { src: '/images/thuc-te/xe-hoa-tu-linh.webp', alt: 'Xe Tú Linh trang trí hoa phục vụ đám cưới' },
 ];
 
 const reasons = [
@@ -67,9 +71,13 @@ const schema = [
   <section class="hero" aria-label="Giới thiệu nhanh">
     <div class="hero-bg">
       <img src="/images/banner-xe-dich-vu-tu-linh.webp" srcset="/images/banner-xe-dich-vu-tu-linh-800.webp 800w, /images/banner-xe-dich-vu-tu-linh.webp 1600w" sizes="100vw"
-        alt="Minh họa xe dịch vụ trên tuyến đường Tam Kỳ – Đà Nẵng" width="1600" height="800" fetchpriority="high" decoding="async" />
+        alt="Xe dịch vụ Tú Linh trên đường" width="1600" height="800" fetchpriority="high" decoding="async" />
     </div>
     <div class="container">
+      <picture>
+        <source type="image/webp" srcset="/logo-tu-linh.webp 1x, /logo-tu-linh@2x.webp 2x" />
+        <img class="hero-logo" src="/logo-tu-linh.png" alt="Logo Xe Dịch Vụ Tú Linh" width="168" height="112" fetchpriority="high" />
+      </picture>
       <span class="tag">{site.slogan}</span>
       <h1>XE DỊCH VỤ TÚ LINH <em>– XE GHÉP TAM KỲ ĐÀ NẴNG</em></h1>
       <p class="lead">Xe ghép, taxi, xe đưa đón sân bay, xe hợp đồng tại Tam Kỳ, Đà Nẵng và khu vực Quảng Nam. Đón trả tận nơi, báo giá trước khi đi.</p>
@@ -88,7 +96,7 @@ const schema = [
         <p>Chúng tôi theo đuổi tiêu chí <strong>Uy tín – An toàn – Tận tâm</strong>: đón đúng hẹn, lái xe cẩn thận, báo giá minh bạch và luôn sẵn lòng hỗ trợ hành khách, từ sinh viên, người đi làm, người lớn tuổi đến gia đình đi du lịch.</p>
         <a class="btn btn-dark" href="/gioi-thieu/">Tìm hiểu thêm về Tú Linh</a>
       </div>
-      <Img src="/images/xe-ghep-hanh-khach-minh-hoa.webp" alt="Minh họa hành khách chuẩn bị lên xe ghép Tam Kỳ – Đà Nẵng" />
+      <Img src="/images/thuc-te/xe-tu-linh-quang-truong.webp" alt="Xe dịch vụ 4 chỗ của Tú Linh" />
     </div>
   </section>
 
@@ -126,10 +134,10 @@ const schema = [
 
   <section class="section section-dark">
     <div class="container">
-      <div class="section-title"><h2>Hình ảnh xe dịch vụ</h2><p>Hình ảnh dưới đây là ảnh minh họa. Ảnh thực tế đội xe sẽ được cập nhật.</p></div>
+      <div class="section-title"><h2>Hình ảnh xe dịch vụ Tú Linh</h2><p>Ảnh thực tế xe của Tú Linh trên những chuyến đưa đón khách khắp Quảng Nam và các tỉnh lân cận.</p></div>
       <div class="gallery">
         {gallery.map((g) => (
-          <figure class="reveal"><Img src={g.src} alt={g.alt} sizes="(max-width: 900px) 50vw, 280px" /><figcaption>Ảnh minh họa</figcaption></figure>
+          <figure class="reveal"><Img src={g.src} alt={g.alt} sizes="(max-width: 900px) 50vw, 280px" /><figcaption>{g.alt}</figcaption></figure>
         ))}
       </div>
     </div>
@@ -146,7 +154,7 @@ const schema = [
 
   <section class="section section-soft">
     <div class="container two-col">
-      <Img src="/images/tai-xe-chuyen-nghiep-minh-hoa.webp" alt="Minh họa tài xế chuyên nghiệp đứng cạnh xe dịch vụ" />
+      <Img src="/images/thuc-te/xe-tu-linh-duong-deo.webp" alt="Xe Tú Linh trên cung đường miền núi" />
       <div class="reveal">
         <h2 style="margin-top:0">Tài xế nhiều năm kinh nghiệm, thông thạo đường đi</h2>
         <p>Đội ngũ tài xế của Tú Linh có nhiều năm kinh nghiệm cầm lái, quen thuộc các cung đường Tam Kỳ – Đà Nẵng, quốc lộ 1A, cao tốc và đường nội thị ở các địa phương Quảng Nam.</p>

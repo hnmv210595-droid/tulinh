@@ -20,7 +20,7 @@ Hotline: **0367.016.234** – **0915.442.932**.
 | Cài đặt chung (tên, số điện thoại, GA4, địa chỉ…) | – | `src/data/site.json` |
 | Bảng giá / Câu hỏi thường gặp | – | `src/data/pricing.json`, `src/data/faq.json` |
 
-**Hình ảnh:** toàn bộ ảnh trong `public/images/` là **ảnh minh họa** dạng đồ họa (có nhãn “Ảnh minh họa”), không phải ảnh đội xe thực tế. Khi có ảnh xe thật, tải lên qua `/admin` hoặc thay file cùng tên (WebP, 1200×675). Logo hiện là logo tạm (`public/logo.svg`), thay bằng logo chính thức khi có.
+**Hình ảnh:** ảnh xe thực tế của Tú Linh nằm trong `public/images/thuc-te/` (WebP 1200×675 kèm bản 640px). Một số cảnh riêng (sân bay, bệnh viện, gọi điện, nội thất, Hội An, cầu Rồng) vẫn là ảnh minh họa và có ghi chú “minh họa”. Logo chính thức: `public/logo-tu-linh.png` / `.webp`; favicon: `favicon.ico`, `apple-touch-icon.png`, `icon-192/512.png`.
 
 **Không tự tạo thông tin:** website không có đánh giá khách hàng, số năm kinh nghiệm cụ thể, bảng giá, địa chỉ văn phòng hay thông tin xe chưa được xác nhận. Địa chỉ, Google Maps, bảng giá chỉ hiển thị khi được điền trong trang quản trị.
 
