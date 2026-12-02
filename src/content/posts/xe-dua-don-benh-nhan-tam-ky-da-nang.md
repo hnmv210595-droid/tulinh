@@ -90,6 +90,12 @@ Báo cho tổng đài **tình trạng người bệnh** (đi lại được khô
 
 Thời gian khám ở bệnh viện lớn thường khó đoán. Bạn có thể đặt trước khung giờ về và gọi lại khi khám xong để chốt giờ đón. Nếu đi ghép chiều về, xem [xe ghép Đà Nẵng – Tam Kỳ](/xe-ghep-da-nang-tam-ky/).
 
+## Một số bệnh viện khách thường đến tại Đà Nẵng
+
+Khách từ Tam Kỳ thường đặt xe đến các cơ sở như Bệnh viện Đà Nẵng, Bệnh viện C Đà Nẵng, Bệnh viện Phụ sản – Nhi Đà Nẵng, Bệnh viện Ung bướu Đà Nẵng hay các phòng khám chuyên khoa. Mỗi bệnh viện có nhiều cổng và khu khám khác nhau, vì vậy khi đặt xe bạn nên nói rõ **khoa khám** hoặc **cổng cần đến** để tài xế đưa đến điểm gần nhất, giúp người bệnh đi bộ ít hơn.
+
+Nếu lần đầu đến khám, bạn có thể hỏi trước bệnh viện về giờ nhận bệnh, thủ tục đăng ký khám và giấy tờ cần mang. Đến sớm giúp bạn có số thứ tự sớm và về Tam Kỳ kịp trong ngày.
+
 ## Kết luận
 
 Một chuyến xe êm ái, đúng giờ giúp người bệnh bớt mệt và người nhà an tâm hơn. Gọi Tú Linh để được tư vấn hình thức phù hợp. Nếu người đi là ông bà, cha mẹ lớn tuổi, đọc thêm bài [xe dịch vụ đưa đón người lớn tuổi](/tin-tuc/xe-dua-don-nguoi-lon-tuoi/).

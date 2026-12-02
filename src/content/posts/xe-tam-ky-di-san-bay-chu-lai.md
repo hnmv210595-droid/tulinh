@@ -78,6 +78,12 @@ Tham khảo thêm [những lưu ý khi đặt xe đi sân bay Đà Nẵng](/tin-
 
 Nếu bạn đến Chu Lai để công tác tại khu kinh tế, có thể kết hợp thuê xe theo ngày để vừa đi sân bay, vừa đi các điểm làm việc. Xem bài [xe Tam Kỳ đi Núi Thành](/tin-tuc/xe-tam-ky-di-nui-thanh/).
 
+## Câu chuyện chọn sân bay của nhiều gia đình
+
+Nhiều gia đình ở Tam Kỳ có thói quen so sánh hai phương án mỗi khi mua vé: bay từ Chu Lai để rút ngắn quãng đường ra sân bay, hoặc bay từ Đà Nẵng để có nhiều giờ bay và hãng bay lựa chọn hơn. Không có đáp án chung cho mọi trường hợp. Nếu bạn đi công tác ngắn ngày và chuyến bay từ Chu Lai phù hợp giờ, đó là lựa chọn tiết kiệm thời gian. Nếu bạn đi cả gia đình, cần giờ bay đẹp hoặc bay quốc tế, Đà Nẵng thường linh hoạt hơn.
+
+Dù chọn sân bay nào, việc đặt xe trước theo giờ bay vẫn là cách giúp bạn yên tâm nhất.
+
 ## Kết luận
 
 Sân bay Chu Lai là lựa chọn tiện lợi cho người ở Tam Kỳ khi lịch bay phù hợp. Gọi Tú Linh để đặt xe đưa đón theo giờ bay, hoặc xem dịch vụ [xe đưa đón sân bay Đà Nẵng](/xe-san-bay-da-nang/) nếu bạn bay từ Đà Nẵng.

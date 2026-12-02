@@ -1,0 +1,194 @@
+# Cấu hình trang quản trị /admin (Sveltia CMS – tương thích Decap CMS)
+# Đăng nhập: GitHub. Xem hướng dẫn trong README.md, mục "Trang quản trị".
+backend:
+  name: github
+  repo: hnmv210595-droid/tulinh
+  branch: main
+  commit_messages:
+    create: "Thêm {{collection}} “{{slug}}”"
+    update: "Cập nhật {{collection}} “{{slug}}”"
+    delete: "Xóa {{collection}} “{{slug}}”"
+    uploadMedia: "Tải ảnh “{{path}}”"
+    deleteMedia: "Xóa ảnh “{{path}}”"
+  # Nếu dùng nút "Đăng nhập với GitHub" qua máy chủ OAuth (sveltia-cms-auth), bỏ dấu # dòng dưới:
+  # base_url: https://sveltia-cms-auth.<tai-khoan>.workers.dev
+
+site_url: https://xe-dich-vu-tu-linh.pages.dev
+display_url: https://xe-dich-vu-tu-linh.pages.dev
+locale: vi
+media_folder: public/images/uploads
+public_folder: /images/uploads
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+
+collections:
+  - name: posts
+    label: "Bài viết"
+    label_singular: "bài viết"
+    folder: src/content/posts
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    summary: "{{title}} – {{pubDate}}"
+    sortable_fields: [pubDate, title]
+    fields:
+      - { name: title, label: "Tiêu đề bài viết (H1)", widget: string }
+      - { name: metaTitle, label: "Meta Title (≤ 70 ký tự)", widget: string, pattern: ['^.{1,70}$', 'Tối đa 70 ký tự'] }
+      - { name: metaDescription, label: "Meta Description (≤ 170 ký tự)", widget: text, pattern: ['^.{1,170}$', 'Tối đa 170 ký tự'] }
+      - { name: keyword, label: "Từ khóa chính (mỗi bài một từ khóa khác nhau)", widget: string }
+      - { name: category, label: "Danh mục", widget: relation, collection: categories, value_field: "{{slug}}", search_fields: [name], display_fields: [name] }
+      - { name: pubDate, label: "Ngày đăng", widget: datetime, time_format: false, format: "YYYY-MM-DD" }
+      - { name: updatedDate, label: "Ngày cập nhật", widget: datetime, time_format: false, format: "YYYY-MM-DD", required: false }
+      - { name: image, label: "Ảnh đại diện (nên dùng WebP, 1200×675)", widget: image }
+      - { name: imageAlt, label: "Mô tả ảnh (ALT)", widget: string }
+      - { name: excerpt, label: "Tóm tắt ngắn", widget: text }
+      - { name: featured, label: "Bài nổi bật (hiện ở trang chủ)", widget: boolean, default: false }
+      - { name: draft, label: "Bản nháp (chưa đăng)", widget: boolean, default: false }
+      - name: faq
+        label: "Câu hỏi thường gặp"
+        widget: list
+        required: false
+        fields:
+          - { name: q, label: "Câu hỏi", widget: string }
+          - { name: a, label: "Trả lời", widget: text }
+      - { name: relatedServices, label: "Trang dịch vụ liên quan", widget: relation, collection: services, value_field: "{{slug}}", search_fields: [title], display_fields: [menuLabel], multiple: true, required: false }
+      - { name: relatedPosts, label: "Bài viết liên quan", widget: relation, collection: posts, value_field: "{{slug}}", search_fields: [title], display_fields: [title], multiple: true, required: false }
+      - { name: body, label: "Nội dung", widget: markdown }
+
+  - name: services
+    label: "Trang dịch vụ"
+    label_singular: "trang dịch vụ"
+    folder: src/content/services
+    extension: md
+    format: frontmatter
+    create: true
+    delete: false
+    slug: "{{slug}}"
+    summary: "{{order}}. {{menuLabel}}"
+    sortable_fields: [order, title]
+    fields:
+      - { name: title, label: "Tiêu đề trang (H1)", widget: string }
+      - { name: menuLabel, label: "Tên hiển thị trên menu", widget: string }
+      - { name: metaTitle, label: "Meta Title (≤ 70 ký tự)", widget: string, pattern: ['^.{1,70}$', 'Tối đa 70 ký tự'] }
+      - { name: metaDescription, label: "Meta Description (≤ 170 ký tự)", widget: text, pattern: ['^.{1,170}$', 'Tối đa 170 ký tự'] }
+      - { name: keyword, label: "Từ khóa chính", widget: string }
+      - { name: serviceType, label: "Loại dịch vụ (Schema)", widget: string }
+      - { name: summary, label: "Mô tả ngắn", widget: text }
+      - { name: image, label: "Ảnh chính", widget: image }
+      - { name: imageAlt, label: "Mô tả ảnh (ALT)", widget: string }
+      - { name: order, label: "Thứ tự trên menu", widget: number, value_type: int }
+      - name: faq
+        label: "Câu hỏi thường gặp"
+        widget: list
+        required: false
+        fields:
+          - { name: q, label: "Câu hỏi", widget: string }
+          - { name: a, label: "Trả lời", widget: text }
+      - { name: relatedPosts, label: "Bài viết liên quan", widget: relation, collection: posts, value_field: "{{slug}}", search_fields: [title], display_fields: [title], multiple: true, required: false }
+      - { name: body, label: "Nội dung", widget: markdown }
+
+  - name: categories
+    label: "Danh mục bài viết"
+    label_singular: "danh mục"
+    folder: src/content/categories
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    identifier_field: name
+    summary: "{{name}}"
+    fields:
+      - { name: name, label: "Tên danh mục", widget: string }
+      - { name: description, label: "Mô tả (dùng làm Meta Description)", widget: text }
+      - { name: order, label: "Thứ tự", widget: number, value_type: int, default: 99 }
+
+  - name: pages
+    label: "Trang thông tin"
+    files:
+      - name: gioi-thieu
+        label: "Giới thiệu"
+        file: src/content/pages/gioi-thieu.md
+        fields: &pageFields
+          - { name: title, label: "Tiêu đề (H1)", widget: string }
+          - { name: metaTitle, label: "Meta Title", widget: string }
+          - { name: metaDescription, label: "Meta Description", widget: text }
+          - { name: image, label: "Ảnh", widget: image, required: false }
+          - { name: imageAlt, label: "Mô tả ảnh (ALT)", widget: string, required: false }
+          - { name: updatedDate, label: "Ngày cập nhật", widget: datetime, time_format: false, format: "YYYY-MM-DD", required: false }
+          - { name: body, label: "Nội dung", widget: markdown }
+      - name: chinh-sach-bao-mat
+        label: "Chính sách bảo mật"
+        file: src/content/pages/chinh-sach-bao-mat.md
+        fields: *pageFields
+
+  - name: settings
+    label: "Cài đặt chung"
+    files:
+      - name: site
+        label: "Thông tin thương hiệu, số điện thoại, Google"
+        file: src/data/site.json
+        format: json
+        fields:
+          - { name: brand, label: "Tên thương hiệu", widget: string }
+          - { name: brandUpper, label: "Tên thương hiệu (chữ in hoa)", widget: string }
+          - { name: slogan, label: "Khẩu hiệu", widget: string }
+          - { name: url, label: "Tên miền website (https://...)", widget: string }
+          - { name: logo, label: "Logo", widget: image }
+          - { name: defaultOgImage, label: "Ảnh chia sẻ mạng xã hội mặc định (1200×630)", widget: image }
+          - name: phones
+            label: "Số điện thoại hotline"
+            widget: list
+            min: 1
+            fields:
+              - { name: label, label: "Tên (vd: Hotline 1)", widget: string }
+              - { name: display, label: "Số hiển thị (vd: 0367.016.234)", widget: string }
+              - { name: tel, label: "Số để gọi, viết liền (vd: 0367016234)", widget: string }
+              - { name: intl, label: "Số quốc tế (vd: +84367016234)", widget: string }
+          - { name: zalo, label: "Zalo (để trống nếu chưa có)", widget: string, required: false }
+          - { name: email, label: "Email (để trống nếu chưa có)", widget: string, required: false }
+          - { name: facebook, label: "Link Facebook", widget: string, required: false }
+          - { name: areas, label: "Khu vực phục vụ", widget: list }
+          - name: address
+            label: "Địa chỉ (chỉ điền khi đã xác minh – dùng cho Schema LocalBusiness)"
+            widget: object
+            fields:
+              - { name: street, label: "Số nhà, đường", widget: string, required: false }
+              - { name: locality, label: "Phường/xã, thành phố", widget: string, required: false }
+              - { name: region, label: "Tỉnh/thành", widget: string, required: false }
+              - { name: country, label: "Quốc gia", widget: string, default: "VN" }
+          - { name: googleMapsEmbedUrl, label: "Link nhúng Google Maps (src của iframe)", widget: string, required: false }
+          - { name: googleBusinessProfileUrl, label: "Link Google Business Profile", widget: string, required: false }
+          - { name: ga4Id, label: "Mã Google Analytics 4 (G-XXXXXXX)", widget: string, required: false }
+          - { name: googleSiteVerification, label: "Mã xác minh Google Search Console (thẻ meta)", widget: string, required: false }
+      - name: pricing
+        label: "Bảng giá"
+        file: src/data/pricing.json
+        format: json
+        fields:
+          - { name: intro, label: "Đoạn giới thiệu", widget: text }
+          - name: rows
+            label: "Bảng giá (để trống nếu chỉ báo giá qua điện thoại)"
+            widget: list
+            required: false
+            fields:
+              - { name: route, label: "Tuyến / dịch vụ", widget: string }
+              - { name: vehicle, label: "Loại xe", widget: string }
+              - { name: price, label: "Giá", widget: string }
+              - { name: note, label: "Ghi chú", widget: string, required: false }
+          - { name: note, label: "Ghi chú cuối bảng", widget: text }
+      - name: faq
+        label: "Câu hỏi thường gặp (trang Hỏi đáp & trang chủ)"
+        file: src/data/faq.json
+        format: json
+        fields:
+          - name: items
+            label: "Danh sách câu hỏi"
+            widget: list
+            fields:
+              - { name: q, label: "Câu hỏi", widget: string }
+              - { name: a, label: "Trả lời", widget: text }

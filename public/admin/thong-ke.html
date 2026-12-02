@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Thống kê lượt gọi – Xe Dịch Vụ Tú Linh</title>
+<style>
+  :root { --red:#d71920; --ink:#1f1f1f; --line:#e5e5e5; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin:0; background:#f6f6f6; color:var(--ink); }
+  header { background:#111; color:#fff; padding:16px; border-bottom:4px solid var(--red); }
+  header h1 { margin:0; font-size:1.2rem; }
+  main { max-width:960px; margin:0 auto; padding:16px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:16px; }
+  form { display:flex; flex-wrap:wrap; gap:8px; }
+  input, select, button { font:inherit; padding:10px 12px; border-radius:8px; border:1px solid #ccc; }
+  button { background:var(--red); color:#fff; border:0; font-weight:700; cursor:pointer; }
+  table { width:100%; border-collapse:collapse; font-size:.95rem; }
+  th, td { text-align:left; padding:8px; border-bottom:1px solid var(--line); }
+  th { background:#111; color:#fff; }
+  .big { font-size:2rem; font-weight:800; color:var(--red); }
+  .grid { display:grid; gap:16px; } @media (min-width:760px){ .grid { grid-template-columns:1fr 1fr; } }
+  .bar { height:10px; background:var(--red); border-radius:5px; }
+  .muted { color:#666; font-size:.9rem; }
+</style>
+</head>
+<body>
+<header><h1>Thống kê lượt nhấn gọi điện</h1></header>
+<main>
+  <div class="card">
+    <form id="f">
+      <input id="k" type="password" placeholder="Mã truy cập (STATS_KEY)" required autocomplete="current-password" />
+      <select id="d"><option value="7">7 ngày</option><option value="30" selected>30 ngày</option><option value="90">90 ngày</option><option value="365">365 ngày</option></select>
+      <button>Xem thống kê</button>
+    </form>
+    <p class="muted">Số liệu đếm mỗi lần khách nhấn nút gọi trên website (không phải số cuộc gọi thành công). Sự kiện cũng được gửi lên Google Analytics 4 với tên <code>click_call</code> nếu đã cấu hình mã GA4.</p>
+  </div>
+  <div id="out"></div>
+</main>
+<script>
+const $ = (s) => document.querySelector(s);
+try { $('#k').value = sessionStorage.getItem('statsKey') || ''; } catch (_) {}
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' }[c]));
+const fmt = (p) => p === '0367016234' ? '0367.016.234' : p === '0915442932' ? '0915.442.932' : p;
+function table(obj, head) {
+  const rows = Object.entries(obj).sort((a, b) => b[1] - a[1]);
+  const max = Math.max(1, ...rows.map((r) => r[1]));
+  return `<table><tr><th>${head}</th><th>Lượt</th><th style="width:35%"></th></tr>${rows.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v}</td><td><div class="bar" style="width:${(v / max) * 100}%"></div></td></tr>`).join('') || '<tr><td colspan="3">Chưa có dữ liệu</td></tr>'}</table>`;
+}
+$('#f').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const key = $('#k').value;
+  try { sessionStorage.setItem('statsKey', key); } catch (_) {}
+  $('#out').innerHTML = '<div class="card">Đang tải…</div>';
+  const r = await fetch(`/api/stats?key=${encodeURIComponent(key)}&days=${$('#d').value}`);
+  const j = await r.json().catch(() => ({ error: 'Không đọc được dữ liệu' }));
+  if (!r.ok || j.error) { $('#out').innerHTML = `<div class="card">⚠ ${esc(j.error || r.status)}</div>`; return; }
+  const byPhone = {};
+  for (const d of Object.values(j.byDay)) for (const [p, n] of Object.entries(d)) byPhone[fmt(p)] = (byPhone[fmt(p)] || 0) + n;
+  const days = Object.keys(j.byDay).sort().reverse();
+  $('#out').innerHTML = `
+    <div class="grid">
+      <div class="card"><div class="muted">Tổng lượt nhấn gọi (${j.days} ngày)</div><div class="big">${j.total}</div></div>
+      <div class="card"><b>Theo số hotline</b>${table(byPhone, 'Hotline')}</div>
+    </div>
+    <div class="card"><b>Theo ngày</b><table><tr><th>Ngày</th><th>0367.016.234</th><th>0915.442.932</th></tr>
+      ${days.map((d) => `<tr><td>${d}</td><td>${j.byDay[d]['0367016234'] || 0}</td><td>${j.byDay[d]['0915442932'] || 0}</td></tr>`).join('') || '<tr><td colspan="3">Chưa có dữ liệu</td></tr>'}</table></div>
+    <div class="grid">
+      <div class="card"><b>Theo vị trí nút</b>${table(j.byLocation, 'Vị trí')}</div>
+      <div class="card"><b>Theo trang</b>${table(j.byPage, 'Trang')}</div>
+    </div>`;
+});
+</script>
+</body>
+</html>
