@@ -1,0 +1,45 @@
+name: Deploy lên Cloudflare Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: write
+    env:
+      PROJECT_NAME: xe-dich-vu-tu-linh
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Cài đặt thư viện
+        run: npm ci
+
+      - name: Build website
+        run: npm run build
+
+      - name: Kiểm tra liên kết, H1, canonical
+        run: npm run check:content
+
+      - name: Deploy lên Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          # Tạo dự án Pages nếu chưa có (bỏ qua lỗi nếu đã tồn tại)
+          preCommands: npx wrangler pages project create ${{ env.PROJECT_NAME }} --production-branch=main || true
+          command: pages deploy dist --project-name=${{ env.PROJECT_NAME }} --branch=main --commit-dirty=true
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
