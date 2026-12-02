@@ -20,7 +20,7 @@ Hotline: **0367.016.234** – **0915.442.932**.
 | Cài đặt chung (tên, số điện thoại, GA4, địa chỉ…) | – | `src/data/site.json` |
 | Bảng giá / Câu hỏi thường gặp | – | `src/data/pricing.json`, `src/data/faq.json` |
 
-**Hình ảnh:** ảnh xe thực tế của Tú Linh nằm trong `public/images/thuc-te/` (WebP 1200×675 kèm bản 640px). Một số cảnh riêng (sân bay, bệnh viện, gọi điện, nội thất, Hội An, cầu Rồng) vẫn là ảnh minh họa và có ghi chú “minh họa”. Logo chính thức: `public/logo-tu-linh.png` / `.webp`; favicon: `favicon.ico`, `apple-touch-icon.png`, `icon-192/512.png`.
+**Hình ảnh:** ảnh xe thực tế của Tú Linh nằm trong `public/images/thuc-te/` (WebP 1200×675 kèm bản 640px). Logo chính thức: `public/logo-tu-linh.png` / `.webp`; favicon: `favicon.ico`, `apple-touch-icon.png`, `icon-192/512.png`.
 
 **Không tự tạo thông tin:** website không có đánh giá khách hàng, số năm kinh nghiệm cụ thể, bảng giá, địa chỉ văn phòng hay thông tin xe chưa được xác nhận. Địa chỉ, Google Maps, bảng giá chỉ hiển thị khi được điền trong trang quản trị.
 
@@ -89,7 +89,7 @@ npm install
 npm run dev            # http://localhost:4321
 npm run build          # build ra thư mục dist/
 npm run check:content  # kiểm tra liên kết hỏng, H1, canonical, title/description trùng
-npm run images         # tạo lại bộ ảnh minh họa
+npm run images         # (cũ) tạo bộ ảnh minh họa SVG, không còn dùng
 ```
 
 ## 6. SEO kỹ thuật đã có

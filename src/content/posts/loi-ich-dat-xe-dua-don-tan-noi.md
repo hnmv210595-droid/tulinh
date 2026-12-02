@@ -58,7 +58,7 @@ Bạn hẹn giờ, tài xế gọi trước khi đến. Không phụ thuộc l�
 
 Giá được thống nhất trước khi đi, gói gọn cả chặng từ cửa đến cửa. Bạn không phải trả thêm tiền xe ôm, taxi từ bến về nhà như khi đi xe khách.
 
-![Minh họa nội thất xe sạch sẽ](/images/noi-that-xe-sach-se-minh-hoa.webp "Thoải mái suốt hành trình (ảnh minh họa)")
+![Xe Tú Linh chạy an toàn sau cơn mưa](/images/thuc-te/xe-tu-linh-sau-con-mua.webp "Xe Tú Linh chạy an toàn sau cơn mưa (ảnh thực tế)")
 
 ## So sánh tổng thể
 

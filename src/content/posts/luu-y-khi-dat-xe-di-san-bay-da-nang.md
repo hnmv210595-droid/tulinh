@@ -5,8 +5,8 @@ metaDescription: "10 lưu ý khi đặt xe đi sân bay Đà Nẵng: thời đi�
 keyword: "lưu ý đặt xe đi sân bay Đà Nẵng"
 category: "san-bay"
 pubDate: 2026-11-28
-image: "/images/xe-don-khach-san-bay-da-nang-minh-hoa.webp"
-imageAlt: "Minh họa hành khách đến sân bay Đà Nẵng bằng xe dịch vụ"
+image: "/images/thuc-te/xe-tu-linh-sau-con-mua.webp"
+imageAlt: "Xe Tú Linh chạy an toàn sau cơn mưa"
 excerpt: "10 lưu ý nhỏ nhưng quan trọng giúp bạn đặt xe đi sân bay Đà Nẵng đúng giờ, đủ chỗ và không phát sinh rắc rối."
 faq:
   - q: "Sân bay Đà Nẵng có mấy nhà ga hành khách?"
@@ -71,7 +71,7 @@ Nếu bạn đã biết ngày về, hãy đặt luôn xe đón từ sân bay v�
 
 Sạc đầy pin, bật chuông. Với chuyến quốc tế về, đảm bảo số điện thoại vẫn liên lạc được khi hạ cánh hoặc cung cấp số người thân để tài xế liên hệ.
 
-![Minh họa đón khách tại nhà ga sân bay](/images/xe-don-khach-san-bay-da-nang-minh-hoa.webp "Hẹn điểm đón rõ ràng tại sân bay (ảnh minh họa)")
+![Xe Tú Linh đón khách tại khách sạn](/images/thuc-te/xe-tu-linh-don-khach-khach-san.webp "Xe Tú Linh đón khách tại khách sạn (ảnh thực tế)")
 
 ## Lưu ý khi đặt xe đón người thân
 

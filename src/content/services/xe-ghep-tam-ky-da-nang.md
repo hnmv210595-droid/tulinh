@@ -71,7 +71,7 @@ Chỉ cần gọi một cuộc là được kiểm tra chuyến còn chỗ và g
 
 Muốn đặt xe theo chiều ngược lại? Xem trang [xe ghép Đà Nẵng – Tam Kỳ](/xe-ghep-da-nang-tam-ky/).
 
-![Minh họa nội thất xe sạch sẽ cho hành khách đi ghép](/images/noi-that-xe-sach-se-minh-hoa.webp "Không gian xe gọn gàng cho hành khách (ảnh minh họa)")
+![Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam](/images/thuc-te/xe-tu-linh-mat-truoc-nui.webp "Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam (ảnh thực tế)")
 
 ## Giá xe ghép Tam Kỳ – Đà Nẵng
 

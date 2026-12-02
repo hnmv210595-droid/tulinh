@@ -62,7 +62,7 @@ Lịch trình càng rõ, báo giá càng chính xác:
 - Đi nhiều ngày thì **chi phí ăn ở của tài xế** ra sao?
 - **Thanh toán** khi nào, bằng cách nào?
 
-![Minh họa khách gọi điện hỏi giá thuê xe](/images/dat-xe-qua-dien-thoai-minh-hoa.webp "Hỏi rõ giá và các khoản bao gồm (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trên đường làng](/images/thuc-te/xe-tu-linh-duong-lang.webp "Xe dịch vụ Tú Linh trên đường làng (ảnh thực tế)")
 
 ## 4. Chọn hình thức thuê phù hợp
 

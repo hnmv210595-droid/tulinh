@@ -50,7 +50,7 @@ Tuyến kết nối Tam Kỳ với các xã ven biển và các tuyến hướng
 
 Đi phố cổ, đi làm, đưa đón khách du lịch. Xem [xe Tam Kỳ đi Hội An](/tin-tuc/xe-tam-ky-di-hoi-an/).
 
-![Minh họa phố cổ Hội An, điểm đến phổ biến của taxi Quảng Nam](/images/pho-co-hoi-an-minh-hoa.webp "Đưa đón khách đi Hội An (ảnh minh họa)")
+![Xe Dịch Vụ Tú Linh đưa khách đến biển Tam Thanh](/images/thuc-te/xe-tu-linh-bien-tam-thanh.webp "Xe Dịch Vụ Tú Linh đưa khách đến biển Tam Thanh (ảnh thực tế)")
 
 ## Ưu điểm của taxi Tú Linh trong khu vực
 

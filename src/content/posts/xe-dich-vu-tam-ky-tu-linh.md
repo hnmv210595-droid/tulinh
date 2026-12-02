@@ -56,7 +56,7 @@ Tài xế giữ tốc độ phù hợp, tuân thủ luật giao thông và khôn
 
 Một chiếc xe sạch sẽ, gọn gàng là điều tối thiểu để hành khách thấy thoải mái, đặc biệt trên quãng đường khoảng 70 km giữa Tam Kỳ và Đà Nẵng.
 
-![Minh họa nội thất xe dịch vụ sạch sẽ](/images/noi-that-xe-sach-se-minh-hoa.webp "Không gian xe sạch sẽ, gọn gàng (ảnh minh họa)")
+![Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường](/images/thuc-te/xe-tu-linh-quang-truong.webp "Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường (ảnh thực tế)")
 
 ## Tận tâm: phục vụ như người nhà
 

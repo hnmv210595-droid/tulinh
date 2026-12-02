@@ -60,7 +60,7 @@ Chào hỏi, hỗ trợ hành lý, lắng nghe yêu cầu của khách (lái ch�
 
 Đón đúng điểm, trả đúng nơi đã thống nhất. Không tự ý đổi lộ trình gây phát sinh chi phí mà không hỏi ý khách.
 
-![Minh họa nội thất xe sạch sẽ](/images/noi-that-xe-sach-se-minh-hoa.webp "Xe sạch sẽ là dấu hiệu của sự chuyên nghiệp (ảnh minh họa)")
+![Đầu xe dịch vụ Tú Linh với biển số 92A-092.60](/images/thuc-te/xe-tu-linh-dau-xe-bien-so.webp "Đầu xe dịch vụ Tú Linh với biển số 92A-092.60 (ảnh thực tế)")
 
 ## 8. Có kênh tiếp nhận phản ánh
 

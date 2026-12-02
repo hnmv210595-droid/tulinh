@@ -69,7 +69,7 @@ Khi đưa người bệnh đi khám tại Bệnh viện Trung ương Quảng Nam
 
 Tham khảo thêm bài [xe dịch vụ đưa đón người lớn tuổi](/tin-tuc/xe-dua-don-nguoi-lon-tuoi/).
 
-![Minh họa xe đưa đón bệnh nhân đến bệnh viện](/images/xe-dua-don-benh-vien-minh-hoa.webp "Đưa đón người bệnh đi khám (ảnh minh họa)")
+![Xe Tú Linh đón khách trước cổng cơ quan](/images/thuc-te/xe-tu-linh-truoc-co-quan.webp "Xe Tú Linh đón khách trước cổng cơ quan (ảnh thực tế)")
 
 ## Cách đặt xe Tam Kỳ đi Núi Thành
 

@@ -5,8 +5,8 @@ metaDescription: "Đặt xe Tam Kỳ đi sân bay Chu Lai đón tận nhà, sắ
 keyword: "xe Tam Kỳ đi Chu Lai"
 category: "san-bay"
 pubDate: 2026-11-19
-image: "/images/xe-don-khach-san-bay-da-nang-minh-hoa.webp"
-imageAlt: "Minh họa xe đưa khách từ Tam Kỳ đến sân bay Chu Lai"
+image: "/images/thuc-te/xe-tu-linh-sau-con-mua.webp"
+imageAlt: "Xe Tú Linh chạy an toàn sau cơn mưa"
 excerpt: "Sân bay Chu Lai gần Tam Kỳ hơn sân bay Đà Nẵng. Cách đặt xe đi và về sân bay Chu Lai đúng giờ, thuận tiện."
 faq:
   - q: "Từ Tam Kỳ đến sân bay Chu Lai bao xa?"
@@ -41,7 +41,7 @@ Sân bay Chu Lai nằm tại khu vực Núi Thành, phía nam Tam Kỳ, cách tr
 
 Lời khuyên: hãy so sánh **lịch bay, giá vé và tổng thời gian** (bao gồm di chuyển ra sân bay) trước khi chọn. Nếu bay từ Đà Nẵng, xem bài [xe Tam Kỳ đi sân bay Đà Nẵng](/tin-tuc/xe-tam-ky-di-san-bay-da-nang/).
 
-![Minh họa sân bay và máy bay cất cánh](/images/xe-don-khach-san-bay-da-nang-minh-hoa.webp "Đưa đón khách tại sân bay (ảnh minh họa)")
+![Xe Tú Linh đón khách tại khách sạn](/images/thuc-te/xe-tu-linh-don-khach-khach-san.webp "Xe Tú Linh đón khách tại khách sạn (ảnh thực tế)")
 
 ## Đặt xe đi sân bay Chu Lai
 

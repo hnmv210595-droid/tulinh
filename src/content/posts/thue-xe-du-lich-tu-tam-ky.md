@@ -54,7 +54,7 @@ Buổi sáng tắm biển ở các bãi biển ven Tam Kỳ, Núi Thành; buổi
 
 Nếu muốn đi xa hơn, bạn có thể kết hợp các điểm ở tỉnh lân cận. Xem [xe dịch vụ đi tỉnh từ khu vực Quảng Nam](/tin-tuc/xe-di-tinh-tu-quang-nam/).
 
-![Minh họa phố cổ Hội An trong lịch trình du lịch](/images/pho-co-hoi-an-minh-hoa.webp "Hội An – điểm dừng không thể thiếu (ảnh minh họa)")
+![Xe Tú Linh đón khách tại khách sạn](/images/thuc-te/xe-tu-linh-don-khach-khach-san.webp "Xe Tú Linh đón khách tại khách sạn (ảnh thực tế)")
 
 ## Những điều cần trao đổi khi thuê xe
 

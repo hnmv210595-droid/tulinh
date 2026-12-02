@@ -54,4 +54,4 @@ Tam Kỳ, Đà Nẵng, Núi Thành, Phú Ninh, Thăng Bình, Hội An, Chu Lai v
 
 Hotline: **0367.016.234** – **0915.442.932**. Xem thêm trang [liên hệ](/lien-he/) hoặc [câu hỏi thường gặp](/cau-hoi-thuong-gap/).
 
-*Các ảnh xe trên website là ảnh thực tế của Xe Dịch Vụ Tú Linh, trừ những ảnh có ghi chú “minh họa”.*
+*Các ảnh xe trên website là ảnh thực tế của Xe Dịch Vụ Tú Linh.*

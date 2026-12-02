@@ -5,8 +5,8 @@ metaDescription: "Hướng dẫn đặt xe dịch vụ Tam Kỳ với Tú Linh: 
 keyword: "đặt xe dịch vụ Tam Kỳ"
 category: "kinh-nghiem"
 pubDate: 2026-11-14
-image: "/images/dat-xe-qua-dien-thoai-minh-hoa.webp"
-imageAlt: "Minh họa hướng dẫn gọi điện đặt xe dịch vụ Tú Linh"
+image: "/images/thuc-te/xe-tu-linh-don-khach-tan-noi.webp"
+imageAlt: "Xe Tú Linh đón khách tận nơi"
 excerpt: "Từng bước đặt xe dịch vụ Tú Linh qua điện thoại: chuẩn bị gì, nói gì, xác nhận ra sao, đổi hoặc hủy chuyến thế nào."
 featured: true
 faq:
@@ -59,7 +59,7 @@ Ghi sẵn ra giấy hoặc điện thoại:
 
 Gọi **0367.016.234** hoặc **0915.442.932**. Trên điện thoại, bạn có thể bấm trực tiếp vào nút **GỌI NGAY** ở cuối màn hình website.
 
-![Minh họa nút gọi điện đặt xe trên điện thoại](/images/dat-xe-qua-dien-thoai-minh-hoa.webp "Bấm GỌI NGAY trên website để đặt xe (ảnh minh họa)")
+![Xe dịch vụ Tú Linh đón khách trong khu dân cư](/images/thuc-te/xe-tu-linh-khu-dan-cu.webp "Xe dịch vụ Tú Linh đón khách trong khu dân cư (ảnh thực tế)")
 
 ## Bước 4: Trao đổi và nhận báo giá
 

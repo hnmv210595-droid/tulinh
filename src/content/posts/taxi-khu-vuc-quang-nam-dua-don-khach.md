@@ -46,7 +46,7 @@ Tuyến phía bắc, kết nối Tam Kỳ với các xã ven biển và hướng
 
 Tuyến du lịch và công việc. Xem [xe Tam Kỳ đi Hội An – hướng dẫn đặt xe](/tin-tuc/xe-tam-ky-di-hoi-an/).
 
-![Minh họa phố cổ Hội An](/images/pho-co-hoi-an-minh-hoa.webp "Hội An – một trong những điểm đến phổ biến (ảnh minh họa)")
+![Xe Tú Linh đón khách tại khách sạn](/images/thuc-te/xe-tu-linh-don-khach-khach-san.webp "Xe Tú Linh đón khách tại khách sạn (ảnh thực tế)")
 
 ## Ai thường đặt taxi liên huyện?
 

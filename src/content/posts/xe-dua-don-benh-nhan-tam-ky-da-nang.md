@@ -5,8 +5,8 @@ metaDescription: "Đặt xe Tam Kỳ đi bệnh viện Đà Nẵng cho người 
 keyword: "xe Tam Kỳ đi bệnh viện Đà Nẵng"
 category: "tuyen-xe"
 pubDate: 2026-11-20
-image: "/images/xe-dua-don-benh-vien-minh-hoa.webp"
-imageAlt: "Minh họa xe dịch vụ đưa người bệnh từ Tam Kỳ đến bệnh viện Đà Nẵng"
+image: "/images/thuc-te/xe-tu-linh-truoc-toa-nha.webp"
+imageAlt: "Xe dịch vụ Tú Linh trước tòa nhà hành chính"
 excerpt: "Đưa người thân đi khám bệnh ở Đà Nẵng: chọn hình thức xe, chuẩn bị giấy tờ và những lưu ý giúp chuyến đi nhẹ nhàng."
 faq:
   - q: "Xe dịch vụ có phải là xe cấp cứu không?"
@@ -50,7 +50,7 @@ Nên chọn khi:
 - Có **nhiều người nhà** đi cùng hoặc mang theo nhiều đồ dùng.
 - Cần **về trong ngày** theo giờ chủ động.
 
-![Minh họa xe đưa đón đến bệnh viện](/images/xe-dua-don-benh-vien-minh-hoa.webp "Xe đưa người bệnh đến cổng bệnh viện (ảnh minh họa)")
+![Xe Tú Linh đón khách tận nơi](/images/thuc-te/xe-tu-linh-don-khach-tan-noi.webp "Xe Tú Linh đón khách tận nơi (ảnh thực tế)")
 
 ## Chuẩn bị trước chuyến đi
 
@@ -84,7 +84,7 @@ Báo cho tổng đài **tình trạng người bệnh** (đi lại được khô
 - **Dừng nghỉ** khi cần thiết.
 - Điều chỉnh **điều hòa** phù hợp, tránh để gió thổi trực tiếp vào người bệnh.
 
-![Minh họa nội thất xe sạch sẽ](/images/noi-that-xe-sach-se-minh-hoa.webp "Không gian xe sạch sẽ, thoải mái cho người bệnh (ảnh minh họa)")
+![Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường](/images/thuc-te/xe-tu-linh-quang-truong.webp "Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường (ảnh thực tế)")
 
 ## Về Tam Kỳ sau khi khám
 

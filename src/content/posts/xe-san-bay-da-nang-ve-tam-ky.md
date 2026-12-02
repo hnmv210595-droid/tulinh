@@ -5,8 +5,8 @@ metaDescription: "Đặt xe sân bay Đà Nẵng về Tam Kỳ: báo số hiệu
 keyword: "xe sân bay Đà Nẵng về Tam Kỳ"
 category: "san-bay"
 pubDate: 2026-11-09
-image: "/images/xe-don-khach-san-bay-da-nang-minh-hoa.webp"
-imageAlt: "Minh họa tài xế đón khách tại sân bay Đà Nẵng về Tam Kỳ"
+image: "/images/thuc-te/xe-tu-linh-quang-truong.webp"
+imageAlt: "Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường"
 excerpt: "Vừa hạ cánh đã có xe chờ đưa về Tam Kỳ: cách đặt xe, hẹn điểm đón tại sân bay và xử lý khi chuyến bay bị trễ."
 faq:
   - q: "Tôi cần báo gì khi đặt xe đón ở sân bay Đà Nẵng?"

@@ -5,8 +5,8 @@ metaDescription: "Số điện thoại taxi Tam Kỳ của Xe Dịch Vụ Tú Li
 keyword: "số điện thoại taxi Tam Kỳ"
 category: "taxi"
 pubDate: 2026-11-06
-image: "/images/dat-xe-qua-dien-thoai-minh-hoa.webp"
-imageAlt: "Minh họa điện thoại đang gọi số taxi Tam Kỳ"
+image: "/images/thuc-te/xe-tu-linh-don-khach-tan-noi.webp"
+imageAlt: "Xe Tú Linh đón khách tận nơi"
 excerpt: "Lưu ngay số điện thoại taxi Tam Kỳ của Tú Linh và nắm cách gọi xe nhanh nhất khi bạn cần đi gấp."
 faq:
   - q: "Số điện thoại taxi Tam Kỳ của Tú Linh là bao nhiêu?"

@@ -71,7 +71,7 @@ Dừng chờ dọc đường, ghé thêm điểm, đón đúng một giờ cố 
 
 Một mức giá thấp bất thường có thể đi kèm những bất tiện: chờ đợi rất lâu để đủ khách, xe không đảm bảo, đón trả không đúng thỏa thuận. Khi chọn xe, hãy cân nhắc cả **sự an toàn, đúng giờ và minh bạch**, không chỉ con số. Tham khảo [những tiêu chí lựa chọn taxi uy tín tại Tam Kỳ](/tin-tuc/tieu-chi-chon-taxi-uy-tin-tam-ky/).
 
-![Minh họa khách gọi điện hỏi giá xe ghép](/images/dat-xe-qua-dien-thoai-minh-hoa.webp "Gọi điện để nhận báo giá chính xác (ảnh minh họa)")
+![Đầu xe dịch vụ Tú Linh với biển số 92A-092.60](/images/thuc-te/xe-tu-linh-dau-xe-bien-so.webp "Đầu xe dịch vụ Tú Linh với biển số 92A-092.60 (ảnh thực tế)")
 
 ## Cách nhận báo giá chính xác
 

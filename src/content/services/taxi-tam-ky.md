@@ -66,7 +66,7 @@ Tài xế quen thuộc đường phố Tam Kỳ và các tuyến trong khu vực
 
 Mẹo: lưu sẵn hai số vào danh bạ với tên “Taxi Tam Kỳ Tú Linh” để gọi nhanh. Xem thêm bài [taxi Tam Kỳ – số điện thoại đặt xe nhanh](/tin-tuc/so-dien-thoai-taxi-tam-ky/).
 
-![Minh họa khách gọi điện đặt taxi Tam Kỳ](/images/dat-xe-qua-dien-thoai-minh-hoa.webp "Gọi điện đặt taxi chỉ trong một phút (ảnh minh họa)")
+![Xe dịch vụ Tú Linh đỗ trước nhà khách hàng](/images/thuc-te/xe-tu-linh-truoc-nha-dan.webp "Xe dịch vụ Tú Linh đỗ trước nhà khách hàng (ảnh thực tế)")
 
 ## Lựa chọn taxi uy tín
 

@@ -56,7 +56,7 @@ Giá đã bao gồm những gì? Thanh toán thế nào? Dự kiến mấy giờ
 
 Nếu bạn hay say xe, đi cùng người lớn tuổi hoặc trẻ nhỏ, hãy nói trước. Tổng đài sẽ cố gắng sắp xếp khi điều kiện cho phép.
 
-![Minh họa nội thất xe dành cho hành khách đi ghép](/images/noi-that-xe-sach-se-minh-hoa.webp "Chỗ ngồi thoải mái trên xe ghép (ảnh minh họa)")
+![Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam](/images/thuc-te/xe-tu-linh-mat-truoc-nui.webp "Xe dịch vụ Tú Linh 4 chỗ, phía sau là núi rừng Quảng Nam (ảnh thực tế)")
 
 ## Kinh nghiệm trước giờ đón
 

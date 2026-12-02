@@ -6,8 +6,8 @@ metaDescription: "Xe ghép Đà Nẵng về Tam Kỳ đón tại nhà, bệnh vi
 keyword: "xe ghép Đà Nẵng Tam Kỳ"
 serviceType: "Xe ghép liên tỉnh"
 summary: "Từ Đà Nẵng về Tam Kỳ: đón tại nhà, khách sạn, bệnh viện, bến xe hoặc sân bay, trả tận địa chỉ ở Tam Kỳ."
-image: "/images/cau-rong-da-nang-minh-hoa.webp"
-imageAlt: "Minh họa xe dịch vụ đi qua cầu ở Đà Nẵng về Tam Kỳ"
+image: "/images/thuc-te/xe-tu-linh-sau-con-mua.webp"
+imageAlt: "Xe Tú Linh chạy an toàn sau cơn mưa"
 order: 2
 faq:
   - q: "Xe ghép Đà Nẵng về Tam Kỳ đón ở những đâu?"
@@ -48,7 +48,7 @@ Sau khi hạ cánh, bạn có thể đi ghép về Tam Kỳ nếu giờ bay kh�
 
 Chỉ cần báo địa chỉ cụ thể, tài xế sẽ đến đón đúng nơi.
 
-![Minh họa xe đón khách tại sân bay Đà Nẵng về Tam Kỳ](/images/xe-don-khach-san-bay-da-nang-minh-hoa.webp "Đón khách tại sân bay Đà Nẵng (ảnh minh họa)")
+![Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường](/images/thuc-te/xe-tu-linh-quang-truong.webp "Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường (ảnh thực tế)")
 
 ## Cách đặt xe ghép Đà Nẵng – Tam Kỳ
 

@@ -5,8 +5,8 @@ metaDescription: "Các bước đặt xe ghép Đà Nẵng Tam Kỳ nhanh: chu�
 keyword: "đặt xe ghép Đà Nẵng Tam Kỳ"
 category: "xe-ghep"
 pubDate: 2026-11-04
-image: "/images/cau-rong-da-nang-minh-hoa.webp"
-imageAlt: "Minh họa xe ghép rời Đà Nẵng về Tam Kỳ buổi tối"
+image: "/images/thuc-te/xe-tu-linh-quang-truong.webp"
+imageAlt: "Xe dịch vụ 4 chỗ của Tú Linh trên quảng trường"
 excerpt: "Chỉ cần chuẩn bị đúng 5 thông tin và một cuộc gọi, bạn đã có chỗ trên chuyến xe ghép từ Đà Nẵng về Tam Kỳ."
 faq:
   - q: "Đặt xe ghép Đà Nẵng về Tam Kỳ cần những thông tin gì?"
@@ -54,7 +54,7 @@ Tổng đài báo giá cho chuyến của bạn. Nếu đồng ý, chỗ của b
 
 Trước giờ đón, tài xế sẽ gọi cho bạn. Hãy để ý điện thoại và có mặt tại điểm hẹn khi được báo.
 
-![Minh họa khách hàng gọi điện đặt xe ghép](/images/dat-xe-qua-dien-thoai-minh-hoa.webp "Đặt xe ghép chỉ với một cuộc gọi (ảnh minh họa)")
+![Đầu xe dịch vụ Tú Linh với biển số 92A-092.60](/images/thuc-te/xe-tu-linh-dau-xe-bien-so.webp "Đầu xe dịch vụ Tú Linh với biển số 92A-092.60 (ảnh thực tế)")
 
 ## Mẹo đặt xe theo từng tình huống
 

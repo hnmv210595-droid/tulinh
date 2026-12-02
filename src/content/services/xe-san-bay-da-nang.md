@@ -6,8 +6,8 @@ metaDescription: "Xe đưa đón sân bay Đà Nẵng đi và về Tam Kỳ theo
 keyword: "xe đưa đón sân bay Đà Nẵng"
 serviceType: "Đưa đón sân bay"
 summary: "Đưa khách từ Tam Kỳ ra sân bay Đà Nẵng và đón từ sân bay về Tam Kỳ, sắp xếp theo giờ bay."
-image: "/images/xe-don-khach-san-bay-da-nang-minh-hoa.webp"
-imageAlt: "Minh họa xe đưa đón khách tại sân bay Đà Nẵng"
+image: "/images/thuc-te/xe-tu-linh-don-khach-tan-noi.webp"
+imageAlt: "Xe Tú Linh đón khách tận nơi"
 order: 6
 faq:
   - q: "Nên đặt xe đi sân bay Đà Nẵng trước bao lâu?"
@@ -35,7 +35,7 @@ Tài xế đón tại nhà, khách sạn hoặc cơ quan ở Tam Kỳ, đưa th�
 
 Bạn báo số hiệu chuyến bay và giờ hạ cánh, tài xế sẽ chủ động liên hệ và hẹn điểm đón tại sân bay. Xem bài [xe đưa đón từ sân bay Đà Nẵng về Tam Kỳ](/tin-tuc/xe-san-bay-da-nang-ve-tam-ky/).
 
-![Minh họa hành khách kéo vali ra xe tại sân bay Đà Nẵng](/images/xe-don-khach-san-bay-da-nang-minh-hoa.webp "Đón khách tại sân bay (ảnh minh họa)")
+![Đầu xe dịch vụ Tú Linh với biển số 92A-092.60](/images/thuc-te/xe-tu-linh-dau-xe-bien-so.webp "Đầu xe dịch vụ Tú Linh với biển số 92A-092.60 (ảnh thực tế)")
 
 ## Vì sao nên đặt xe sân bay trước?
 

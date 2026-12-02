@@ -39,7 +39,7 @@ Biển Mỹ Khê, bán đảo Sơn Trà, Bà Nà, Ngũ Hành Sơn – những đ
 
 Các bãi biển ven Tam Kỳ, Núi Thành, Thăng Bình hay khu vực hồ Phú Ninh là lựa chọn cho chuyến đi ngắn cuối tuần.
 
-![Minh họa phố cổ Hội An với đèn lồng](/images/pho-co-hoi-an-minh-hoa.webp "Hội An – điểm đến quen thuộc từ Tam Kỳ (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trên đường quê Quảng Nam](/images/thuc-te/xe-tu-linh-duong-que.webp "Xe dịch vụ Tú Linh trên đường quê Quảng Nam (ảnh thực tế)")
 
 ## Lợi ích khi thuê xe du lịch có tài xế
 

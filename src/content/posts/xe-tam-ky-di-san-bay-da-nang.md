@@ -5,8 +5,8 @@ metaDescription: "Đặt xe Tam Kỳ đi sân bay Đà Nẵng: cách tính giờ
 keyword: "xe Tam Kỳ đi sân bay Đà Nẵng"
 category: "san-bay"
 pubDate: 2026-11-08
-image: "/images/xe-don-khach-san-bay-da-nang-minh-hoa.webp"
-imageAlt: "Minh họa xe đưa khách từ Tam Kỳ đến sân bay Đà Nẵng"
+image: "/images/thuc-te/xe-tu-linh-don-khach-tan-noi.webp"
+imageAlt: "Xe Tú Linh đón khách tận nơi"
 excerpt: "Khởi hành lúc mấy giờ, đi ghép hay bao xe, cần chuẩn bị gì? Hướng dẫn đầy đủ để đi từ Tam Kỳ ra sân bay Đà Nẵng đúng giờ."
 featured: true
 faq:
@@ -78,7 +78,7 @@ Xem dịch vụ [xe đưa đón sân bay Đà Nẵng](/xe-san-bay-da-nang/).
 4. Tối hôm trước, kiểm tra lại điện thoại và giấy tờ.
 5. Tài xế gọi trước khi đến đón.
 
-![Minh họa hành khách kéo vali tại sân bay Đà Nẵng](/images/xe-don-khach-san-bay-da-nang-minh-hoa.webp "Đến sân bay đúng giờ, thoải mái làm thủ tục (ảnh minh họa)")
+![Đầu xe dịch vụ Tú Linh với biển số 92A-092.60](/images/thuc-te/xe-tu-linh-dau-xe-bien-so.webp "Đầu xe dịch vụ Tú Linh với biển số 92A-092.60 (ảnh thực tế)")
 
 ## Danh sách chuẩn bị trước chuyến đi
 

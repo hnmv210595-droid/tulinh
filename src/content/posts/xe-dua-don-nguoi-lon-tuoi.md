@@ -82,7 +82,7 @@ Nếu người thân không tiện nghe máy, bạn có thể cung cấp thêm s
 - **Đồ ăn nhẹ, nước uống**.
 - **Số điện thoại người thân** ghi ra giấy, để trong túi.
 
-![Minh họa nội thất xe thoải mái cho người lớn tuổi](/images/noi-that-xe-sach-se-minh-hoa.webp "Chỗ ngồi rộng rãi, thoải mái (ảnh minh họa)")
+![Đầu xe dịch vụ Tú Linh với biển số 92A-092.60](/images/thuc-te/xe-tu-linh-dau-xe-bien-so.webp "Đầu xe dịch vụ Tú Linh với biển số 92A-092.60 (ảnh thực tế)")
 
 ## Tài xế hỗ trợ những gì?
 

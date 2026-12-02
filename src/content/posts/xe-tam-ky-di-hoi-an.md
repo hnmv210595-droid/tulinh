@@ -5,8 +5,8 @@ metaDescription: "Hướng dẫn đặt xe Tam Kỳ đi Hội An: quãng đườ
 keyword: "xe Tam Kỳ đi Hội An"
 category: "tuyen-xe"
 pubDate: 2026-11-17
-image: "/images/pho-co-hoi-an-minh-hoa.webp"
-imageAlt: "Minh họa phố cổ Hội An với đèn lồng, điểm đến từ Tam Kỳ"
+image: "/images/thuc-te/xe-tu-linh-cong-di-tich.webp"
+imageAlt: "Xe dịch vụ Tú Linh trước cổng khu di tích"
 excerpt: "Từ Tam Kỳ đi Hội An chơi trong ngày hay nghỉ lại? Lộ trình, thời điểm đẹp và cách đặt xe đón tận nơi."
 faq:
   - q: "Từ Tam Kỳ đi Hội An bao xa?"
@@ -44,7 +44,7 @@ Phù hợp khi bạn đi chơi trong ngày. Bạn thống nhất giờ đón v�
 
 Bạn có thể kết hợp Hội An với biển An Bàng, Cửa Đại, làng rau Trà Quế hay ghé Đà Nẵng. Khi đó, thuê xe theo ngày sẽ linh hoạt hơn. Xem dịch vụ [xe du lịch](/xe-du-lich/).
 
-![Minh họa phố cổ Hội An](/images/pho-co-hoi-an-minh-hoa.webp "Phố cổ Hội An với những dãy nhà mái ngói (ảnh minh họa)")
+![Xe dịch vụ Tú Linh trên đường quê Quảng Nam](/images/thuc-te/xe-tu-linh-duong-que.webp "Xe dịch vụ Tú Linh trên đường quê Quảng Nam (ảnh thực tế)")
 
 ## Thời điểm đẹp để đi Hội An
 

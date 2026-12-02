@@ -40,7 +40,7 @@ Xe đến tận nhà, cơ quan, trường học, bệnh viện hay khách sạn 
 
 Chúng tôi không niêm yết những mức giá chung chung dễ gây hiểu nhầm. Thay vào đó, mỗi chuyến được **báo giá cụ thể** dựa trên lộ trình, số người và thời điểm. Khi thông tin chuyến không thay đổi, giá đã thống nhất là giá bạn trả.
 
-![Minh họa khách gọi điện nhận báo giá](/images/dat-xe-qua-dien-thoai-minh-hoa.webp "Báo giá rõ ràng qua điện thoại (ảnh minh họa)")
+![Xe dịch vụ Tú Linh đỗ trước nhà khách hàng](/images/thuc-te/xe-tu-linh-truoc-nha-dan.webp "Xe dịch vụ Tú Linh đỗ trước nhà khách hàng (ảnh thực tế)")
 
 ## 4. Tài xế nhiều năm kinh nghiệm
 
