@@ -36,6 +36,10 @@ Hotline: **0367.016.234** – **0915.442.932**.
 4. Đặt tên dự án là `xe-dich-vu-tu-linh` để có địa chỉ `https://xe-dich-vu-tu-linh.pages.dev`.
 5. Bấm **Save and Deploy**. Từ nay, mỗi lần có thay đổi trên GitHub (kể cả từ trang quản trị), Cloudflare tự build lại và cập nhật sitemap.
 
+### Tự động deploy bằng GitHub Actions (đang dùng)
+
+File `.github/workflows/deploy.yml` tự build và deploy lên Cloudflare Pages (dự án `xe-dich-vu-tu-linh`) mỗi khi có commit mới trên `main`. Cần 2 secret trong GitHub → Settings → Secrets and variables → Actions: `CLOUDFLARE_API_TOKEN` (quyền Cloudflare Pages: Edit) và `CLOUDFLARE_ACCOUNT_ID`. Muốn deploy lại thủ công: GitHub → Actions → “Deploy lên Cloudflare Pages” → **Run workflow**.
+
 ### Gắn tên miền riêng
 
 Trong dự án Pages → **Custom domains** → thêm tên miền (HTTPS được cấp tự động). Sau đó **đổi tên miền** ở 2 nơi:
