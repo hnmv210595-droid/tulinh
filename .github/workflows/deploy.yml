@@ -34,6 +34,23 @@ jobs:
       - name: Kiểm tra liên kết, H1, canonical
         run: npm run check:content
 
+      - name: Gắn KV namespace CALLS (bộ đếm lượt gọi)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          KV_TITLE: tulinh-calls
+        run: |
+          # Tìm id của KV namespace "tulinh-calls" rồi khai báo binding CALLS trong wrangler.toml,
+          # để chắc chắn bản deploy production luôn có KV (secret STATS_KEY vẫn lấy từ dashboard).
+          JSON=$(npx --yes wrangler@4 kv namespace list 2>/dev/null || true)
+          ID=$(printf '%s' "$JSON" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{const a=JSON.parse(s.slice(s.indexOf("[")));const n=a.find(x=>x.title===process.env.KV_TITLE);if(n)process.stdout.write(n.id)}catch{}})')
+          if [ -n "$ID" ]; then
+            printf 'name = "%s"\npages_build_output_dir = "dist"\ncompatibility_date = "2024-09-23"\n\n[[kv_namespaces]]\nbinding = "CALLS"\nid = "%s"\n' "$PROJECT_NAME" "$ID" > wrangler.toml
+            echo "Đã gắn CALLS -> $KV_TITLE ($ID)"
+          else
+            echo "::warning::Không tìm thấy KV namespace '$KV_TITLE' (hoặc token thiếu quyền Workers KV Storage: Read). Dùng binding trong dashboard."
+          fi
+
       - name: Deploy lên Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
